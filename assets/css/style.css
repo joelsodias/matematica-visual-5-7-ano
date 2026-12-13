@@ -161,6 +161,23 @@ sup, sub { font-size: .68em; }
 .solution ol { margin: .4em 0 .8em; padding-left: 1.4em; }
 .solution .why { display: block; color: var(--ink-soft); font-size: .94rem; }
 
+/* Barras de igualdade (operacao igual dos dois lados) */
+.eqbars { max-width: 640px; margin: 10px auto; text-align: left; }
+.eqrow { display: grid; grid-template-columns: 118px 1fr auto 1fr; align-items: center; gap: 8px; margin: 10px 0; }
+.eqrow .op { font-weight: 800; color: var(--ink-soft); font-size: .92rem; text-align: right; }
+.eqbar { display: flex; height: 30px; }
+.eqbar .seg {
+  border: 2px solid #22304a; display: grid; place-items: center; font-size: .82rem; font-weight: 700;
+  background: #dbeafe; overflow: hidden; white-space: nowrap;
+}
+.eqbar .seg.alt { background: #ffe3ec; }
+.eqbar .seg.add { background: #dcf2e3; }
+.eqbar .seg.out {
+  background: repeating-linear-gradient(45deg, #f3f4f6 0 6px, #d1d5db 6px 12px);
+  color: #6b7280;
+}
+.eqrow .eqsign { font-size: 1.3rem; font-weight: 800; }
+
 /* Navegacao entre materias */
 .lesson-nav { display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; margin: 26px 0; }
 .lesson-nav a {

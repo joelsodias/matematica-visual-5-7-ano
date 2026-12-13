@@ -30,10 +30,28 @@
   <section class="topic unit-algebra" id="igualdade-balanca">
     <div class="topic-head"><span class="chip">5º ano</span><span class="chip">Álgebra</span><span class="chip bncc">BNCC EF05MA10</span></div>
     <h2>1. A igualdade: os dois lados pesam igual</h2>
-    <div class="formula">
-      Se <strong>A = B</strong>, então A + C = B + C, A − C = B − C, A × C = B × C e A ÷ C = B ÷ C.
-      <span class="what">A mesma operação, nos dois membros, mantém a igualdade. É por isso que dá para “passar” um número para o outro lado fazendo a operação inversa.</span>
+    <p><strong>A regra da balança em uma frase:</strong> colocou (ou tirou) o mesmo peso dos dois lados? A balança continua equilibrada. Veja nas barrinhas — os dois lados continuam do mesmo tamanho:</p>
+    <div class="eqbars" role="img" aria-label="Barrinhas mostram a mesma operação dos dois lados da igualdade: somar dois, tirar dois e dobrar mantêm os dois lados do mesmo tamanho">
+      <div class="eqrow">
+        <span class="op">somar +2</span>
+        <span class="eqbar"><span class="seg" style="flex:5">5</span><span class="seg alt" style="flex:3">3</span><span class="seg add" style="flex:2">+2</span></span>
+        <span class="eqsign">=</span>
+        <span class="eqbar"><span class="seg" style="flex:8">8</span><span class="seg add" style="flex:2">+2</span></span>
+      </div>
+      <div class="eqrow">
+        <span class="op">tirar −2</span>
+        <span class="eqbar"><span class="seg" style="flex:5">5</span><span class="seg alt" style="flex:1">1</span><span class="seg out" style="flex:2">−2 sai</span></span>
+        <span class="eqsign">=</span>
+        <span class="eqbar"><span class="seg" style="flex:6">6</span><span class="seg out" style="flex:2">−2 sai</span></span>
+      </div>
+      <div class="eqrow">
+        <span class="op">dobrar ×2</span>
+        <span class="eqbar"><span class="seg" style="flex:5">5</span><span class="seg alt" style="flex:3">3</span><span class="seg" style="flex:5">5</span><span class="seg alt" style="flex:3">3</span></span>
+        <span class="eqsign">=</span>
+        <span class="eqbar"><span class="seg" style="flex:8">8</span><span class="seg alt" style="flex:8">8</span></span>
+      </div>
     </div>
+    <p>Repare: somar, tirar ou dobrar <strong>sempre dos dois lados ao mesmo tempo</strong> não quebra a igualdade. É exatamente essa regra que permite “passar um número para o outro lado” fazendo a operação inversa nas equações.</p>
     <figure class="visual">
       <svg viewBox="0 0 460 200" width="460" height="200" role="img" aria-label="Balança equilibrada: de um lado um saco de valor desconhecido mais sete quilos, do outro um peso de doze quilos">
         <line x1="230" y1="52" x2="230" y2="150" stroke="#22304a" stroke-width="4"/>
@@ -42,7 +60,7 @@
         <line x1="60" y1="58" x2="105" y2="104" stroke="#22304a" stroke-width="2"/>
         <line x1="60" y1="58" x2="15" y2="104" stroke="#22304a" stroke-width="2"/>
         <path d="M15 104 A45 22 0 0 0 105 104 Z" fill="#ffe3ec" stroke="#22304a" stroke-width="2"/>
-        <rect x="38" y="72" width="34" height="40" rx="6" fill="#146c3e"/><text x="55" y="98" font-size="20" fill="#fff" text-anchor="middle">?</text>
+        <rect x="38" y="72" width="34" height="40" rx="6" fill="#146c3e"/><text x="55" y="100" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">x</text>
         <rect x="76" y="88" width="26" height="24" rx="4" fill="#47597a"/><text x="89" y="105" font-size="13" fill="#fff" text-anchor="middle">7</text>
         <line x1="400" y1="58" x2="355" y2="104" stroke="#22304a" stroke-width="2"/>
         <line x1="400" y1="58" x2="445" y2="104" stroke="#22304a" stroke-width="2"/>
@@ -51,11 +69,11 @@
         <text x="60" y="160" font-size="15" fill="#47597a">saco + 7 kg</text>
         <text x="345" y="160" font-size="15" fill="#47597a">12 kg</text>
       </svg>
-      <figcaption>O saco mais 7 quilos equilibram 12 quilos: o que está nos dois lados pode ser retirado sem tombar a balança.</figcaption>
+      <figcaption>O saco — que daqui para frente chamamos de <strong>x</strong> — mais 7 quilos equilibram 12 quilos: o que está nos dois lados pode ser retirado sem tombar a balança.</figcaption>
     </figure>
     <ol class="steps">
-      <li>Leio a balança como uma igualdade: <strong>saco + 7 = 12</strong>.<span class="why">Por quê: pratos na mesma altura significam quantidades iguais nos dois membros.</span></li>
-      <li>Retiro 7 dos dois lados (a mesma operação): sobra <strong>saco = 12 − 7 = 5</strong>.<span class="why">Acelerador “operação inversa”: o que entrou somando sai subtraindo — e a balança continua equilibrada.</span></li>
+      <li>Leio a balança como uma igualdade: <strong>x + 7 = 12</strong> (o saco ganhou nome de letra: <strong>x</strong> é o número escondido).<span class="why">Por quê: pratos na mesma altura significam quantidades iguais nos dois membros.</span></li>
+      <li>Retiro 7 dos dois lados (a mesma operação): sobra <strong>x = 12 − 7 = 5</strong>.<span class="why">Acelerador “operação inversa”: o que entrou somando sai subtraindo — e a balança continua equilibrada.</span></li>
       <li>Confiro colocando o saco de volta: 5 + 7 = 12 ✓.<span class="why">Verificação é parte do método, não enfeite: substituiu, bateu, está certo.</span></li>
     </ol>
     <div class="trap">
