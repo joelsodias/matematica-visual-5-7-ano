@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Igualdade e sequências — 5º ano · Matemática Visual</title>
+<meta name="description" content="Álgebra no 5º ano (BNCC): igualdade na balança, sentença com incógnita, proporcionalidade direta e partilha em partes desiguais — com desenho, exemplo explicado, aceleradores, pegadinha e treino.">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="../index.html">Matemática Visual<small>Revisão BNCC · 5º, 6º e 7º ano</small></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Abrir o menu">Menu ☰</button>
+    <nav class="main-nav" aria-label="Principal">
+      <a href="../index.html">Capa</a>
+      <a href="index.html" aria-current="page">5º ano</a>
+      <span class="disabled" aria-disabled="true">6º ano · em breve</span>
+      <span class="disabled" aria-disabled="true">7º ano · em breve</span>
+    </nav>
+  </div>
+</header>
+
+<main class="container" data-ano="5" data-unidade="algebra">
+  <p class="crumbs"><a href="../index.html">Capa</a> › <a href="index.html">5º ano</a> › <strong>Álgebra: igualdade e partilha</strong></p>
+  <h1>Álgebra: a balança da igualdade</h1>
+  <p class="lead">Letra e quadradinho escondem um número. Nesta página você aprende a regra que sustenta todas as equações: mexer igual nos dois lados mantém o equilíbrio — e a desfazer operações para achar o número escondido.</p>
+  <p><button type="button" class="btn secondary print-btn">Imprimir esta página</button></p>
+
+  <section class="topic unit-algebra" id="igualdade-balanca">
+    <div class="topic-head"><span class="chip">5º ano</span><span class="chip">Álgebra</span><span class="chip bncc">BNCC EF05MA10</span></div>
+    <h2>1. A igualdade: os dois lados pesam igual</h2>
+    <div class="formula">
+      Se <strong>A = B</strong>, então A + C = B + C, A − C = B − C, A × C = B × C e A ÷ C = B ÷ C.
+      <span class="what">A mesma operação, nos dois membros, mantém a igualdade. É por isso que dá para “passar” um número para o outro lado fazendo a operação inversa.</span>
+    </div>
+    <figure class="visual">
+      <svg viewBox="0 0 460 200" width="460" height="200" role="img" aria-label="Balança equilibrada com um saco de valor desconhecido e sete pesos de um quilo de um lado e doze pesos do outro">
+        <line x1="230" y1="52" x2="230" y2="150" stroke="#22304a" stroke-width="4"/>
+        <path d="M200 168 L230 118 L260 168 Z" fill="#22304a"/>
+        <line x1="60" y1="58" x2="400" y2="58" stroke="#22304a" stroke-width="4"/>
+        <line x1="60" y1="58" x2="105" y2="104" stroke="#22304a" stroke-width="2"/>
+        <line x1="60" y1="58" x2="15" y2="104" stroke="#22304a" stroke-width="2"/>
+        <path d="M15 104 A45 22 0 0 0 105 104 Z" fill="#ffe3ec" stroke="#22304a" stroke-width="2"/>
+        <rect x="45" y="76" width="34" height="40" rx="6" fill="#3aa655"/><text x="62" y="102" font-size="20" fill="#fff" text-anchor="middle">?</text>
+        <line x1="400" y1="58" x2="355" y2="104" stroke="#22304a" stroke-width="2"/>
+        <line x1="400" y1="58" x2="445" y2="104" stroke="#22304a" stroke-width="2"/>
+        <path d="M355 104 A45 22 0 0 0 445 104 Z" fill="#dbeafe" stroke="#22304a" stroke-width="2"/>
+        <g font-size="13" fill="#22304a" text-anchor="middle">
+          <text x="362" y="124">7</text><text x="378" y="124">7</text><text x="394" y="124">7</text><text x="410" y="124">7</text><text x="426" y="124">7</text>
+        </g>
+        <text x="60" y="160" font-size="15" fill="#47597a">saco + 7 kg</text>
+        <text x="345" y="160" font-size="15" fill="#47597a">12 kg</text>
+      </svg>
+      <figcaption>O saco mais 7 quilos equilibram 12 quilos: o que está nos dois lados pode ser retirado sem tombar a balança.</figcaption>
+    </figure>
+    <ol class="steps">
+      <li>Leio a balança como uma igualdade: <strong>saco + 7 = 12</strong>.<span class="why">Por quê: pratos na mesma altura significam quantidades iguais nos dois membros.</span></li>
+      <li>Retiro 7 dos dois lados (a mesma operação): sobra <strong>saco = 12 − 7 = 5</strong>.<span class="why">Acelerador “operação inversa”: o que entrou somando sai subtraindo — e a balança continua equilibrada.</span></li>
+      <li>Confiro colocando o saco de volta: 5 + 7 = 12 ✓.<span class="why">Verificação é parte do método, não enfeite: substituiu, bateu, está certo.</span></li>
+    </ol>
+    <div class="trap">
+      <h3>Pegadinha</h3>
+      <p><strong>Mexer só num lado derruba a balança.</strong> Em x + 7 = 12, subtrair 7 só da esquerda deixa x = 12 — errado. A conta só vale se a operação for nos <strong>dois membros</strong>.</p>
+    </div>
+  </section>
+
+  <section class="topic unit-algebra" id="incognita-sentenca">
+    <div class="topic-head"><span class="chip">5º ano</span><span class="chip">Álgebra</span><span class="chip bncc">BNCC EF05MA11</span></div>
+    <h2>2. Sentença com incógnita: achar o número escondido</h2>
+    <div class="formula">
+      □ + 7 = 15 &nbsp;→&nbsp; □ = 15 − 7 = <span class="result">8</span>
+      <span class="what">Incógnita é o número desconhecido (devemos pesquisar). Desfazemos a operação que foi feita com ela, na ordem inversa.</span>
+    </div>
+    <figure class="visual">
+      <svg viewBox="0 0 460 150" width="460" height="150" role="img" aria-label="Esquema que desfaz a soma: caixa mais sete igual a quinze, seta de menos sete dos dois lados, resultado caixa igual a oito">
+        <rect x="16" y="48" width="130" height="52" rx="8" fill="#eef3fb" stroke="#22304a" stroke-width="2"/>
+        <text x="81" y="82" font-size="24" fill="#22304a" text-anchor="middle">□ + 7 = 15</text>
+        <path d="M156 74 L226 74" stroke="#c0392b" stroke-width="3" marker-end="url(#setaAlg)"/>
+        <defs><marker id="setaAlg" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#c0392b"/></marker></defs>
+        <text x="191" y="62" font-size="15" fill="#c0392b" text-anchor="middle">− 7 dos dois lados</text>
+        <rect x="236" y="48" width="110" height="52" rx="8" fill="#dcf2e3" stroke="#22304a" stroke-width="2"/>
+        <text x="291" y="82" font-size="24" fill="#22304a" text-anchor="middle">□ = 8</text>
+        <text x="16" y="132" font-size="14" fill="#47597a">a operação inversa desmonta a conta na ordem contrária</text>
+      </svg>
+      <figcaption>Desfazer somando vira subtraindo: tiro 7 dos dois lados e o quadradinho aparece.</figcaption>
+    </figure>
+    <h3>Exemplo passo a passo — quanto falta para 15?</h3>
+    <ol class="steps">
+      <li>O número escondido está <strong>somando</strong> com o 7 para dar 15, então a operação inversa é <strong>subtrair</strong>: □ = 15 − 7.<span class="why">Acelerador “operação inversa”: desfazemos o último movimento, como desmontar a conta.</span></li>
+      <li>Calculo: 15 − 7 = <span class="result">8</span>.<span class="why">O resultado bruto antes da conferência — ainda não é a resposta final sem testar.</span></li>
+      <li>Verifico substituindo na sentença original: 8 + 7 = 15 ✓ — fecha exatamente.<span class="why">Conferência: se a soma não batesse com o 15 do enunciado, o valor estaria errado.</span></li>
+    </ol>
+  </section>
+
+  <section class="topic unit-algebra" id="proporcionalidade-direta">
+    <div class="topic-head"><span class="chip">5º ano</span><span class="chip">Álgebra</span><span class="chip bncc">BNCC EF05MA12</span></div>
+    <h2>3. Proporcionalidade direta: dobrou um, dobrou o outro</h2>
+    <div class="formula">
+      <span class="frac" role="img" aria-label="preco sobre quantidade"><span class="num">preço</span><span class="den">quantidade</span></span> se mantém igual
+      <span class="what">Quando duas grandezas crescem juntas na mesma proporção (preço e quantidade, ingredientes e colheres), o valor de uma continua valendo para a outra.</span>
+    </div>
+    <figure class="visual">
+      <svg viewBox="0 0 460 170" width="460" height="170" role="img" aria-label="Tabela que liga tres macas a seis reais, uma maca a dois reais e cinco macas a dez reais">
+        <g font-size="17" fill="#22304a">
+          <rect x="20" y="20" width="200" height="42" fill="#ffe3ec" stroke="#22304a" stroke-width="2"/>
+          <rect x="240" y="20" width="200" height="42" fill="#dbeafe" stroke="#22304a" stroke-width="2"/>
+          <text x="40" y="48">3 maçãs</text><text x="262" y="48">R$ 6,00</text>
+          <rect x="20" y="74" width="200" height="42" fill="#ffe3ec" stroke="#22304a" stroke-width="2"/>
+          <rect x="240" y="74" width="200" height="42" fill="#dbeafe" stroke="#22304a" stroke-width="2"/>
+          <text x="40" y="102">1 maçã</text><text x="262" y="102">R$ 2,00</text>
+          <rect x="20" y="128" width="200" height="42" fill="#ffe3ec" stroke="#22304a" stroke-width="2"/>
+          <rect x="240" y="128" width="200" height="42" fill="#dbeafe" stroke="#22304a" stroke-width="2"/>
+          <text x="40" y="156">5 maçãs</text><text x="262" y="156">R$ 10,00</text>
+        </g>
+        <text x="20" y="12" font-size="14" fill="#47597a">quantidade</text>
+        <text x="240" y="12" font-size="14" fill="#47597a">preço</text>
+      </svg>
+      <figcaption>Se 3 maçãs custam 6 reais, cada maçã custa 2 reais — e 5 maçãs custam 10 reais. A razão preço por maçã não muda.</figcaption>
+    </figure>
+    <ol class="steps">
+      <li>Acho o preço de <strong>uma</strong> maçã: 6 ÷ 3 = <strong>R$ 2,00</strong>.<span class="why">Acelerador “ache o valor de um”: é ele que mantém a proporção em qualquer quantidade.</span></li>
+      <li>Multiplico pela quantidade pedida: 5 × 2 = <strong>R$ 10,00</strong>.<span class="why">Por quê: o preço de cada maçã não muda quando a quantidade muda — só o total.</span></li>
+      <li>Confiro no dado original: 3 maçãs pelo mesmo caminho dão 3 × 2 = 6 reais, exatamente o enunciado.<span class="why">Conferência: se o valor de um estivesse errado, a volta para o caso conhecido denunciaria.</span></li>
+    </ol>
+    <div class="boosters">
+      <h3>Aceleradores — técnicas para resolver mais fácil</h3>
+      <ul>
+        <li><strong>Dobre, meta mais um, volte.</strong> <em>Quando:</em> a quantidade pedida é o dobro (ou metade) da conhecida. <em>Por quê:</em> proporcionalidade direta multiplica os dois lados pelo mesmo fator. <em>Ganho:</em> sabendo que 4 cadernos custam R$ 20, 8 cadernos custam R$ 40 — uma dobra, sem dividir nada.</li>
+        <li><strong>Conte as partes.</strong> <em>Quando:</em> dividir uma quantidade em partes desiguais (dobro, triplo). <em>Por quê:</em> o total vira um número de partes iguais (dobro = 1 + 2 = 3 partes). <em>Ganho:</em> dividir 30 no dobro vira “30 em 3 partes de 10” — uma conta só.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="topic unit-algebra" id="partilha-desigual">
+    <div class="topic-head"><span class="chip">5º ano</span><span class="chip">Álgebra</span><span class="chip bncc">BNCC EF05MA13</span></div>
+    <h2>4. Partilha em partes desiguais (razão)</h2>
+    <div class="formula">
+      Ana fica com o dobro de Bruno: partes = 2 + 1 = 3 → cada parte = total ÷ 3.
+      <span class="what">Razão entre duas partes é a comparação entre elas: “o dobro” é a razão de 2 para 1.</span>
+    </div>
+    <figure class="visual">
+      <svg viewBox="0 0 460 150" width="460" height="150" role="img" aria-label="Barra de trinta dividida em tres partes iguais de dez, duas para Ana e uma para Bruno">
+        <rect x="20" y="40" width="280" height="44" fill="#f28bb1" stroke="#22304a" stroke-width="2"/>
+        <rect x="300" y="40" width="140" height="44" fill="#7dd3fc" stroke="#22304a" stroke-width="2"/>
+        <line x1="113" y1="40" x2="113" y2="84" stroke="#22304a" stroke-width="2"/>
+        <line x1="206" y1="40" x2="206" y2="84" stroke="#22304a" stroke-width="2"/>
+        <text x="30" y="68" font-size="16" fill="#22304a">Ana: 10</text>
+        <text x="120" y="68" font-size="16" fill="#22304a">10</text>
+        <text x="215" y="68" font-size="16" fill="#22304a">10</text>
+        <text x="315" y="68" font-size="16" fill="#22304a">Bruno: 10</text>
+        <text x="20" y="115" font-size="15" fill="#47597a">total 30 → 3 partes iguais de 10: Ana fica com 2 partes (20), Bruno com 1 (10)</text>
+      </svg>
+      <figcaption> “Dobro” não é metade para cada um: é 2 partes contra 1 parte, do mesmo tamanho.</figcaption>
+    </figure>
+    <ol class="steps">
+      <li>Transformo a situação em partes: Ana = 2 partes, Bruno = 1 parte → total de <strong>3 partes</strong>.<span class="why">Por quê: a razão (2 para 1) conta as partes, não reais nem balas soltas.</span></li>
+      <li>Divido o total pelas partes: 30 ÷ 3 = <strong>10</strong> por parte.<span class="why">Acelerador “conte as partes”: uma divisão transforma a partilha desigual em iguais.</span></li>
+      <li>Distribuo: Ana = 2 × 10 = <span class="result">20</span>; Bruno = 1 × 10 = <span class="result">10</span>.<span class="why">Conferência: 20 é o dobro de 10 e a soma volta a 30.</span></li>
+    </ol>
+    <div class="trap">
+      <h3>Pegadinha</h3>
+      <p><strong>Partilha no dobro não é meio para cada um.</strong> Quem divide 30 “no dobro” e entrega 15 para cada não respeitou a razão 2 para 1: o correto é 20 e 10 — o dobro só aparece quando as partes são contadas (2 contra 1).</p>
+    </div>
+  </section>
+
+  <section class="topic unit-algebra" id="mini-exercicio">
+    <h2>Mini-exercício</h2>
+    <div class="quiz" data-right-msg="Operação inversa: x − 4 = 9 pede x = 9 + 4." data-wrong-msg="Desfaça a operação: ele subtraiu 4, então você soma 4 ao 9.">
+      <p><strong>Descubra x: x − 4 = 9. Quanto vale x?</strong></p>
+      <div class="opts">
+        <button type="button" class="opt">5</button>
+        <button type="button" class="opt" data-correct>13</button>
+        <button type="button" class="opt">9</button>
+        <button type="button" class="opt">36</button>
+      </div>
+      <p class="quiz-feedback" aria-live="polite"></p>
+      <button type="button" class="btn secondary quiz-retry">Tentar de novo</button>
+    </div>
+  </section>
+
+  <section class="topic unit-algebra treino" id="treino">
+    <h2>Treino — exercícios resolvidos passo a passo</h2>
+
+    <h3 class="nivel">Nível 1 · Mecânica</h3>
+    <div class="exercise">
+      <p><strong>Exercício 1 (mecânica)</strong> — Descubra o número: □ × 6 = 42.</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>O número está <strong>multiplicando</strong>, então desfazo <strong>dividindo</strong>: □ = 42 ÷ 6.<span class="why">Acelerador “operação inversa”: última que entrou é a primeira que sai.</span></li>
+          <li>42 ÷ 6 = <span class="result">7</span>. Confiro: 7 × 6 = 42 ✓.</li>
+        </ol>
+      </details>
+    </div>
+    <div class="exercise">
+      <p><strong>Exercício 2 (mecânica)</strong> — Descubra x: x + 15 = 40.</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Retiro 15 dos dois lados (mantendo a balança): x = 40 − 15.<span class="why">A mesma operação nos dois membros preserva a igualdade.</span></li>
+          <li>x = <span class="result">25</span>. Confiro: 25 + 15 = 40 ✓.</li>
+        </ol>
+      </details>
+    </div>
+
+    <h3 class="nivel">Nível 2 · Associação e lógica</h3>
+    <div class="exercise">
+      <p><strong>Exercício 3 (associação)</strong> — Antes de calcular: a situação “3 cadernos custam R$ 15; quanto custam 9?” é de qual ferramenta — dobrar/achar o de um, ou partilha em partes?</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Reconheço a estrutura: quantidade e preço crescem juntos (9 é o triplo de 3) → <strong>proporcionalidade direta</strong>, não partilha.<span class="why">Associação “estrutura manda na ferramenta”: primeiro classifica, depois calcula.</span></li>
+          <li>Uso o acelerador “dobre, meta mais um, volte” (triplicar): 15 × 3 = <span class="result">R$ 45</span>.<span class="why">Conferência pelo valor de um: 15 ÷ 3 = 5, e 9 × 5 = 45. Bate.</span></li>
+        </ol>
+      </details>
+    </div>
+    <div class="exercise">
+      <p><strong>Exercício 4 (associação)</strong> — “Divida 36 balas entre dois amigos, um ficando com o triplo do outro.” Qual é o primeiro movimento?</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Transformo em partes: um amigo = 1 parte, o outro = 3 partes → <strong>4 partes</strong> no total.<span class="why">Acelerador “conte as partes”: a razão 3 para 1 vira 4 montinhos iguais.</span></li>
+          <li>Cada parte vale 36 ÷ 4 = 9; o triplo fica com 3 × 9 = <span class="result">27</span>, e o outro com <span class="result">9</span>.<span class="why">Conferência: 27 é o triplo de 9 e 27 + 9 = 36.</span></li>
+        </ol>
+      </details>
+    </div>
+
+    <h3 class="nivel">Nível 3 · Problemas do dia a dia</h3>
+    <div class="exercise">
+      <p><strong>Exercício 5 (problema)</strong> — Uma receita para 2 pessoas usa 300 g de arroz. Quantos gramas para 5 pessoas, na mesma proporção?</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Acho o valor de <strong>uma</strong> pessoa: 300 ÷ 2 = <strong>150 g</strong>.<span class="why">Acelerador “ache o valor de um”: a proporção se mantém por pessoa.</span></li>
+          <li>Multiplico pelas 5 pessoas: 5 × 150 = <span class="result">750 g</span>.<span class="why">Conferência: para 2 pessoas o caminho volta aos 300 g do enunciado.</span></li>
+        </ol>
+      </details>
+    </div>
+    <div class="exercise">
+      <p><strong>Exercício 6 (problema)</strong> — A balança marca: um saco mais 9 kg equilibram 20 kg. Quanto pesa o saco?</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Escrevo a igualdade lendo a balança: saco + 9 = 20.<span class="why">Por quê: pratos equilibrados significam os dois lados com o mesmo valor.</span></li>
+          <li>Retiro 9 dos dois lados (operação inversa): saco = 20 − 9 = <span class="result">11 kg</span>.<span class="why">Conferência: 11 + 9 = 20 — a balança volta ao equilíbrio.</span></li>
+        </ol>
+      </details>
+    </div>
+
+    <h3 class="nivel">Nível 4 · Desafio e pegadinha</h3>
+    <div class="exercise">
+      <p><strong>Exercício 7 (pegadinha)</strong> — Alguém resolveu x − 6 = 10 escrevendo x = 10 − 6 = 4. Onde errou?</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>O erro: ele <strong>repetiu a subtração</strong> em vez de desfazê-la. Na balança, o 6 está a menos no lado do x; para isolar, ele volta <strong>somando</strong>.<span class="why">Acelerador “operação inversa”: sinal trocado ao passar de lado — nunca o mesmo.</span></li>
+          <li>Correto: x = 10 + 6 = <span class="result">16</span>. Confiro: 16 − 6 = 10 ✓ (com o 4 do colega: 4 − 6 = −2, não fecha).</li>
+        </ol>
+      </details>
+    </div>
+    <div class="exercise">
+      <p><strong>Exercício 8 (desafio)</strong> — Divida R$ 48 entre Ana e Bia de modo que Ana fique com o dobro de Bia, e diga a razão entre a parte de Ana e o total.</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Partes: Ana = 2, Bia = 1 → 3 partes; cada parte = 48 ÷ 3 = <strong>R$ 16</strong>.<span class="why">Acelerador “conte as partes”.</span></li>
+          <li>Ana = 2 × 16 = <span class="result">R$ 32</span>; Bia = R$ 16. A parte de Ana sobre o total é <span class="frac" role="img" aria-label="dois tercos"><span class="num">2</span><span class="den">3</span></span> do total (32 de 48).<span class="why">Conferência: 32 + 16 = 48 e 32 é o dobro de 16 — a razão 2 para 1 se confirma duas vezes.</span></li>
+        </ol>
+      </details>
+    </div>
+  </section>
+
+  <section class="topic unit-algebra" id="pratica-rapida">
+    <h2>Prática rápida — números novos toda rodada</h2>
+    <div class="drill" data-drill="igualdade-incognita">
+      <p><strong>Treino relâmpago: descobrir o número escondido</strong></p>
+      <label><input type="checkbox" class="drill-timer"> Jogar com cronômetro de 60 segundos</label>
+      <p><button type="button" class="btn drill-start">Começar (10 perguntas)</button></p>
+      <div class="drill-play" hidden>
+        <p class="drill-score" aria-live="polite"></p>
+        <p class="drill-q"></p>
+        <div class="drill-opts"></div>
+        <p class="drill-feedback" aria-live="polite"></p>
+        <button type="button" class="btn secondary drill-next" hidden>Próxima pergunta</button>
+      </div>
+    </div>
+  </section>
+
+  <nav class="lesson-nav" aria-label="Navegação entre matérias">
+    <a href="fracoes.html">← Anterior: Frações</a>
+    <a href="index.html">Índice do 5º ano</a>
+    <a href="geometria.html">Próxima: Geometria →</a>
+  </nav>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Álgebra: igualdade e partilha · 5º ano (BNCC) · <span data-year>2026</span></p>
+    <p><a href="../status.html">Para os pais: status das atualizações</a></p>
+  </div>
+</footer>
+<script src="../assets/js/drills.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

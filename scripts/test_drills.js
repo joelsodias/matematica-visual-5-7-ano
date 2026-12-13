@@ -19,6 +19,12 @@ function fracParts(html) {
 function gcd(a, b) { return b ? gcd(b, a % b) : a; }
 function reduced(n, d) { const g = gcd(n, d); return [n / g, d / g]; }
 
+const REQUIRED = ["fatos-basicos", "fracao-equivalente", "porcentagem-mental",
+  "igualdade-incognita", "coordenadas", "perimetro-area", "probabilidade-equiprovavel", "contagem-arvore"];
+for (const t of REQUIRED) {
+  if (!M.DRILLS[t]) fail("tipo obrigatorio ausente: " + t);
+}
+
 for (const type of Object.keys(M.DRILLS)) {
   for (let i = 0; i < 200; i++) {
     const q = M.DRILLS[type](rand);
@@ -44,6 +50,51 @@ for (const type of Object.keys(M.DRILLS)) {
         const expected = m[2] === "+" ? a + b : m[2] === "−" ? a - b : a * b;
         if (Number(q.options[q.correct]) !== expected) fail("fatos-basicos: correta " + q.options[q.correct] + " != " + expected);
         if (q.options.some((o) => Number(o) < 0)) fail("fatos-basicos: distrator negativo " + JSON.stringify(q.options));
+      }
+    }
+    if (type === "igualdade-incognita") {
+      const m = q.promptHTML.match(/x ([+−×]) (\d+) = (\d+)/);
+      if (m) {
+        const a = +m[2], b = +m[3];
+        const expected = m[1] === "+" ? b - a : m[1] === "−" ? b + a : b / a;
+        if (Number(q.options[q.correct]) !== expected) fail("igualdade-incognita: correta " + q.options[q.correct] + " != " + expected);
+      }
+    }
+    if (type === "coordenadas") {
+      const m = q.promptHTML.match(/\((\d+), (\d+)\)/);
+      if (m && q.options[q.correct] !== "(" + m[1] + ", " + m[2] + ")") {
+        fail("coordenadas: correta " + q.options[q.correct] + " != (" + m[1] + ", " + m[2] + ")");
+      }
+    }
+    if (type === "perimetro-area") {
+      const plainQ = q.promptHTML.replace(/<[^>]+>/g, " ");
+      const mp = plainQ.match(/perímetro[\s\S]*?(\d+) cm × (\d+) cm/);
+      const ma = plainQ.match(/área[\s\S]*?(\d+) cm × (\d+) cm/);
+      if (mp) {
+        const expected = 2 * (+mp[1] + +mp[2]);
+        if (Number(q.options[q.correct]) !== expected) fail("perimetro-area perimetro: " + q.options[q.correct] + " != " + expected);
+      } else if (ma) {
+        const expected = +ma[1] * +ma[2];
+        if (Number(q.options[q.correct]) !== expected) fail("perimetro-area area: " + q.options[q.correct] + " != " + expected);
+      } else fail("perimetro-area: prompt nao reconhecido: " + plainQ);
+    }
+    if (type === "probabilidade-equiprovavel") {
+      const m = q.promptHTML.match(/(\d+) vermelha\(s\) e (\d+) azul\(is\)/);
+      if (m) {
+        const total = +m[1] + +m[2];
+        const correctFrac = fracParts(q.options[q.correct]);
+        if (!correctFrac || correctFrac[0] * total !== correctFrac[1] * +m[2]) {
+          fail("probabilidade-equiprovavel: correta nao equivale a " + m[2] + "/" + total);
+        }
+        const equivCount = q.options.map(fracParts).filter((p) => p && p[0] * total === p[1] * +m[2]).length;
+        if (equivCount !== 1) fail("probabilidade-equiprovavel: " + equivCount + " corretas");
+      }
+    }
+    if (type === "contagem-arvore") {
+      const m = q.promptHTML.match(/(\d+) camisetas × (\d+) bermudas/);
+      if (m) {
+        const expected = +m[1] * +m[2];
+        if (Number(q.options[q.correct]) !== expected) fail("contagem-arvore: " + q.options[q.correct] + " != " + expected);
       }
     }
     if (type === "porcentagem-mental") {

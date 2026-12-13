@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dados e probabilidade — 5º ano · Matemática Visual</title>
+<meta name="description" content="Probabilidade e estatística no 5º ano (BNCC): contagem com árvore, espaço amostral, probabilidade equiprovável, tabelas e gráficos e mini-pesquisa — com desenho, exemplo explicado, aceleradores, pegadinha e treino.">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="../index.html">Matemática Visual<small>Revisão BNCC · 5º, 6º e 7º ano</small></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Abrir o menu">Menu ☰</button>
+    <nav class="main-nav" aria-label="Principal">
+      <a href="../index.html">Capa</a>
+      <a href="index.html" aria-current="page">5º ano</a>
+      <span class="disabled" aria-disabled="true">6º ano · em breve</span>
+      <span class="disabled" aria-disabled="true">7º ano · em breve</span>
+    </nav>
+  </div>
+</header>
+
+<main class="container" data-ano="5" data-unidade="prob">
+  <p class="crumbs"><a href="../index.html">Capa</a> › <a href="index.html">5º ano</a> › <strong>Dados e probabilidade</strong></p>
+  <h1>Dados, chance e contagem</h1>
+  <p class="lead">Contar possibilidades sem esquecer nenhuma, medir a chance de um evento acontecer e ler o mundo em tabelas e gráficos — a matemática de quem organiza informação.</p>
+  <p><button type="button" class="btn secondary print-btn">Imprimir esta página</button></p>
+
+  <section class="topic unit-prob" id="contagem-arvore">
+    <div class="topic-head"><span class="chip">5º ano</span><span class="chip">Probabilidade e Estatística</span><span class="chip bncc">BNCC EF05MA09</span></div>
+    <h2>1. Contagem: a árvore que não deixa escapar ninguém</h2>
+    <div class="formula">
+      combinações = escolhas do 1º grupo × escolhas do 2º grupo
+      <span class="what">Princípio multiplicativo: cada elemento do primeiro grupo combina com todos os elementos do segundo.</span>
+    </div>
+    <figure class="visual">
+      <svg viewBox="0 0 460 210" width="460" height="210" role="img" aria-label="Arvore de possibilidades com duas camisetas ligadas a duas bermudas formando quatro pares">
+        <g font-size="16" fill="#22304a">
+          <circle cx="40" cy="55" r="20" fill="#f28bb1"/><text x="40" y="61" text-anchor="middle">A</text>
+          <circle cx="40" cy="155" r="20" fill="#7dd3fc"/><text x="40" y="61" text-anchor="middle" opacity="0">.</text><text x="40" y="161" text-anchor="middle">B</text>
+          <circle cx="200" cy="40" r="20" fill="#fef3c7"/><text x="200" y="46" text-anchor="middle">1</text>
+          <circle cx="200" cy="105" r="20" fill="#dcf2e3"/><text x="200" y="111" text-anchor="middle">2</text>
+          <circle cx="200" cy="170" r="20" fill="#dcf2e3"/><text x="200" y="176" text-anchor="middle">2</text>
+        </g>
+        <g stroke="#47597a" stroke-width="2">
+          <line x1="60" y1="55" x2="180" y2="40"/><line x1="60" y1="55" x2="180" y2="105"/>
+          <line x1="60" y1="155" x2="180" y2="105"/><line x1="60" y1="155" x2="180" y2="170"/>
+        </g>
+        <text x="240" y="46" font-size="15" fill="#22304a">A com 1</text>
+        <text x="240" y="111" font-size="15" fill="#22304a">A com 2 · B com 1</text>
+        <text x="240" y="176" font-size="15" fill="#22304a">B com 2</text>
+        <text x="20" y="205" font-size="14" fill="#47597a">camisetas A e B × bermudas 1 e 2 → 4 pares no total</text>
+      </svg>
+      <figcaption>Cada camiseta abre dois galhos. Contando os pontas dos galhos: 4 combinações — o mesmo que 2 × 2.</figcaption>
+    </figure>
+    <ol class="steps">
+      <li>Desenho a árvore: de cada camiseta (A e B) saem galhos para as <strong>2 bermudas</strong>.<span class="why">Por quê: a árvore garante que nenhum par seja esquecido nem repetido.</span></li>
+      <li>Conto as pontas dos galhos na árvore: <strong>4 pontas</strong>, cada uma um par completo.<span class="why">Por quê: cada ponta é uma combinação distinta — nenhuma repetida, nenhuma esquecida.</span></li>
+      <li>Confirmo pela multiplicação (acelerador “desenhe antes de multiplicar”): 2 × 2 = <span class="result">4 combinações</span>.<span class="why">Conferência: desenho e conta contam a mesma história por dois caminhos.</span></li>
+    </ol>
+    <div class="trap">
+      <h3>Pegadinha</h3>
+      <p><strong>Some primeiro, multiplique depois (só no final).</strong> 2 camisetas <em>mais</em> 2 bermudas não são 4 peças combinadas por acaso — são 4 <em>pares</em> porque cada camiseta encontra as duas bermudas. Com 3 camisetas e 2 bermudas, somar daria 5, mas os pares são 6: a árvore mostra o erro.</p>
+    </div>
+  </section>
+
+  <section class="topic unit-prob" id="experimento-amostral">
+    <div class="topic-head"><span class="chip">5º ano</span><span class="chip">Probabilidade e Estatística</span><span class="chip bncc">BNCC EF05MA22</span></div>
+    <h2>2. Experimento aleatório e espaço amostral</h2>
+    <div class="formula">espaço amostral = a lista de <strong>todos</strong> os resultados possíveis
+      <span class="what">Experimento aleatório é o que não se sabe o resultado antes (jogar uma moeda). Listar tudo primeiro evita esquecer casos.</span>
+    </div>
+    <figure class="visual">
+      <svg viewBox="0 0 460 150" width="460" height="150" role="img" aria-label="Moeda com cara e coroa e a lista dos dois resultados possiveis do espaco amostral">
+        <ellipse cx="100" cy="70" rx="52" ry="38" fill="#ffd166" stroke="#22304a" stroke-width="2"/>
+        <text x="100" y="77" font-size="20" fill="#22304a" text-anchor="middle">cara</text>
+        <ellipse cx="220" cy="70" rx="52" ry="38" fill="#dbeafe" stroke="#22304a" stroke-width="2"/>
+        <text x="220" y="77" font-size="19" fill="#22304a" text-anchor="middle">coroa</text>
+        <text x="310" y="62" font-size="16" fill="#22304a">espaço amostral:</text>
+        <text x="310" y="86" font-size="16" fill="#22304a">{cara, coroa} — 2 resultados</text>
+        <text x="310" y="110" font-size="14" fill="#47597a">os dois têm a mesma chance</text>
+      </svg>
+      <figcaption>Jogar uma moeda só tem dois resultados possíveis — cara ou coroa. Listar tudo é o primeiro passo de qualquer probabilidade.</figcaption>
+    </figure>
+    <ol class="steps">
+      <li>Listo o que pode sair: <strong>cara</strong> e <strong>coroa</strong> — mais nada pode acontecer.<span class="why">Por quê: o espaço amostral precisa ser completo, senão a fração seguinte erra o denominador.</span></li>
+      <li>Como os dois resultados têm a mesma chance, o experimento é <strong>equiprovável</strong>.<span class="why">Por quê: equiprovável quer dizer “cada resultado, a mesma chance”.</span></li>
+      <li>Confiro a lista: moeda tem só dois lados — nenhum terceiro resultado pode aparecer para estragar o total.<span class="why">Conferência: lista completa e chances iguais confirmam o experimento equiprovável.</span></li>
+    </ol>
+  </section>
+
+  <section class="topic unit-prob" id="probabilidade-equiprovavel">
+    <div class="topic-head"><span class="chip">5º ano</span><span class="chip">Probabilidade e Estatística</span><span class="chip bncc">BNCC EF05MA23</span></div>
+    <h2>3. Probabilidade: favoráveis sobre o total</h2>
+    <div class="formula">
+      P = <span class="frac" role="img" aria-label="casos favoraveis sobre casos possiveis"><span class="num">favoráveis</span><span class="den">possíveis</span></span>
+      <span class="what">Em eventos equiprováveis, a probabilidade é a fração dos resultados que favorecem o evento sobre todos os resultados.</span>
+    </div>
+    <figure class="visual">
+      <svg viewBox="0 0 460 170" width="460" height="170" role="img" aria-label="Saco com quatro bolas vermelhas e uma azul">
+        <path d="M180 30 L260 30 L285 150 Q220 175 155 150 Z" fill="#fff" stroke="#22304a" stroke-width="2"/>
+        <g stroke="#22304a" stroke-width="2">
+          <circle cx="195" cy="105" r="13" fill="#e0457b"/><circle cx="225" cy="98" r="13" fill="#e0457b"/>
+          <circle cx="252" cy="108" r="13" fill="#e0457b"/><circle cx="212" cy="128" r="13" fill="#e0457b"/>
+          <circle cx="242" cy="132" r="13" fill="#3b82c4"/>
+        </g>
+        <text x="20" y="60" font-size="16" fill="#22304a">4 vermelhas</text>
+        <text x="320" y="60" font-size="16" fill="#22304a">1 azul</text>
+        <text x="20" y="140" font-size="15" fill="#47597a">total de bolas: 5</text>
+      </svg>
+      <figcaption>Retirar uma bola azul: casos favoráveis 1, casos possíveis 5 — probabilidade de <span class="frac" role="img" aria-label="um quinto"><span class="num">1</span><span class="den">5</span></span>.</figcaption>
+    </figure>
+    <ol class="steps">
+      <li>Conto as favoráveis (azuis): <strong>1</strong>. Conto o total de bolas: 4 + 1 = <strong>5</strong>.<span class="why">Por quê: o denominador é o espaço amostral inteiro, não só as favoráveis.</span></li>
+      <li>Escrevo a fração: <strong>P(azul) = <span class="frac" role="img" aria-label="um quinto"><span class="num">1</span><span class="den">5</span></span></strong>.<span class="why">Por quê: favoráveis em cima, possíveis embaixo — a ordem dos andares é a regra do jogo.</span></li>
+      <li>Confiro pelo complemento: P(vermelha) deve ser <span class="frac" role="img" aria-label="quatro quintos"><span class="num">4</span><span class="den">5</span></span> — e 1 de 5 mais 4 de 5 fecham o todo.<span class="why">Conferência: as chances de todos os resultados somam o inteiro, nunca passam dele.</span></li>
+    </ol>
+    <div class="boosters">
+      <h3>Aceleradores — técnicas para resolver mais fácil</h3>
+      <ul>
+        <li><strong>Liste antes, conte depois.</strong> <em>Quando:</em> qualquer experimento (moeda, dado, saco). <em>Por quê:</em> o denominador da probabilidade é a lista completa — esquecer um resultado estraga a fração. <em>Ganho:</em> dado de 6 lados lista rápido (1 a 6) e o denominador 6 aparece sem hesitar.</li>
+        <li><strong>Leia o gráfico em checklist.</strong> <em>Quando:</em> interpretar tabelas e gráficos. <em>Por quê:</em> título diz o tema, eixos dizem as grandezas, fonte e data dizem de onde veio. <em>Ganho:</em> em 10 segundos você sabe o que a barra maior significa — sem adivinhar.</li>
+      </ul>
+    </div>
+    <div class="trap">
+      <h3>Pegadinha</h3>
+      <p><strong>A probabilidade nunca passa de 1 (o todo).</strong> Se a sua fração de favoráveis sobre possíveis der maior que o todo — por exemplo, “5 favoráveis em 4 possíveis” — algum resultado foi contado duas vezes ou o total foi esquecido. Refaça a lista completa (item 2).</p>
+    </div>
+  </section>
+
+  <section class="topic unit-prob" id="tabelas-graficos-pesquisa">
+    <div class="topic-head"><span class="chip">5º ano</span><span class="chip">Probabilidade e Estatística</span><span class="chip bncc">BNCC EF05MA24 · EF05MA25</span></div>
+    <h2>4. Tabelas, gráficos e mini-pesquisa</h2>
+    <div class="formula">título + eixos rotulados + fonte = gráfico que se entende sozinho
+      <span class="what">Tabela organiza os números; gráfico de colunas compara quantidades pela altura das barras. Pesquisa boa conta, organiza, desenha e conclui.</span>
+    </div>
+    <figure class="visual">
+      <svg viewBox="0 0 460 230" width="460" height="230" role="img" aria-label="Grafico de colunas da fruta favorita da turma: maca sete, banana nove, laranja quatro alunos">
+        <text x="230" y="22" font-size="17" font-weight="bold" fill="#22304a" text-anchor="middle">Fruta favorita da turma (20 alunos)</text>
+        <line x1="60" y1="200" x2="430" y2="200" stroke="#22304a" stroke-width="2"/>
+        <line x1="60" y1="200" x2="60" y2="30" stroke="#22304a" stroke-width="2"/>
+        <rect x="90" y="95" width="70" height="105" fill="#e0457b"/>
+        <rect x="200" y="65" width="70" height="135" fill="#facc15"/>
+        <rect x="310" y="140" width="70" height="60" fill="#3aa655"/>
+        <g font-size="15" fill="#22304a" text-anchor="middle">
+          <text x="125" y="220">maçã (7)</text>
+          <text x="235" y="220">banana (9)</text>
+          <text x="345" y="220">laranja (4)</text>
+          <text x="125" y="90">7</text><text x="235" y="60">9</text><text x="345" y="135">4</text>
+        </g>
+        <text x="365" y="14" font-size="10.5" fill="#47597a">fonte: pesquisa da turma, 2026</text>
+      </svg>
+      <figcaption>Altura da barra = quantidade de alunos. A banana (9) é a fruta favorita — dá para ver sem ler número nenhum, mas os números estão lá para conferir.</figcaption>
+    </figure>
+    <ol class="steps">
+      <li>Pergunto à turma toda e conto as respostas: maçã 7, banana 9, laranja 4 — somam <strong>20 alunos</strong>.<span class="why">Por quê: a tabela de contagem vem antes do gráfico; sem ela, a barra não tem número certo.</span></li>
+      <li>Desenho as barras na mesma escala: banana sobe mais que maçã, que sobe mais que laranja.<span class="why">Por quê: na mesma escala, altura de barra compara quantidade direto, sem conta.</span></li>
+      <li>Leio a conclusão: a mais alta é a <strong>banana (9)</strong>, a mais baixa a laranja (4) — e 7 + 9 + 4 = 20 confere a turma inteira.<span class="why">Conferência: a soma das barras devolve o total pesquisado — nenhum voto sumiu nem dobrou.</span></li>
+    </ol>
+  </section>
+
+  <section class="topic unit-prob" id="mini-exercicio">
+    <h2>Mini-exercício</h2>
+    <div class="quiz" data-right-msg="Favoráveis 2, total 5 (3 vermelhas + 2 azuis): dois quintos." data-wrong-msg="Conte o total de bolas (3 + 2) para o denominador e as azuis para o numerador.">
+      <p><strong>Uma sacola tem 3 bolas vermelhas e 2 azuis. Qual é a probabilidade de sair uma azul?</strong></p>
+      <div class="opts">
+        <button type="button" class="opt"><span class="frac small" role="img" aria-label="dois tercos"><span class="num">2</span><span class="den">3</span></span></button>
+        <button type="button" class="opt" data-correct><span class="frac small" role="img" aria-label="dois quintos"><span class="num">2</span><span class="den">5</span></span></button>
+        <button type="button" class="opt"><span class="frac small" role="img" aria-label="tres quintos"><span class="num">3</span><span class="den">5</span></span></button>
+        <button type="button" class="opt"><span class="frac small" role="img" aria-label="cinco meios impossivel"><span class="num">5</span><span class="den">2</span></span></button>
+      </div>
+      <p class="quiz-feedback" aria-live="polite"></p>
+      <button type="button" class="btn secondary quiz-retry">Tentar de novo</button>
+    </div>
+  </section>
+
+  <section class="topic unit-prob treino" id="treino">
+    <h2>Treino — exercícios resolvidos passo a passo</h2>
+
+    <h3 class="nivel">Nível 1 · Mecânica</h3>
+    <div class="exercise">
+      <p><strong>Exercício 1 (mecânica)</strong> — Quantos pares dá para montar com 3 camisetas e 3 bermudas?</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Desenho a árvore mental: cada uma das 3 camisetas se liga às 3 bermudas.<span class="why">Acelerador “desenhe antes de multiplicar”: a árvore mostra todos os pares.</span></li>
+          <li>Conto as pontas: 3 galhos × 3 = <span class="result">9 pares</span>.<span class="why">Conferência listando: A1, A2, A3, B1, B2, B3, C1, C2, C3 — nove, sem repetir.</span></li>
+        </ol>
+      </details>
+    </div>
+    <div class="exercise">
+      <p><strong>Exercício 2 (mecânica)</strong> — Liste o espaço amostral de jogar um dado comum.</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Penso nos lados do dado: são 6 faces numeradas de 1 a 6.<span class="why">Por quê: o espaço amostral é a lista completa de resultados possíveis.</span></li>
+          <li>Lista: <span class="result">{1, 2, 3, 4, 5, 6}</span> — seis resultados, todos com a mesma chance.<span class="why">Conferência: nenhum número de 1 a 6 ficou de fora.</span></li>
+        </ol>
+      </details>
+    </div>
+
+    <h3 class="nivel">Nível 2 · Associação e lógica</h3>
+    <div class="exercise">
+      <p><strong>Exercício 3 (associação)</strong> — Duas situações: (a) 4 bolas vermelhas e 1 azul; (b) 2 vermelhas e 2 azuis. Em qual a probabilidade de azul é maior?</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Calculo as duas frações: (a) <span class="frac" role="img" aria-label="um quinto"><span class="num">1</span><span class="den">5</span></span>; (b) <span class="frac" role="img" aria-label="dois quartos"><span class="num">2</span><span class="den">4</span></span> = <span class="frac" role="img" aria-label="uma metade"><span class="num">1</span><span class="den">2</span></span>.<span class="why">Acelerador “liste antes”: o denominador é sempre o total do saco.</span></li>
+          <li>Comparo: um quinto é pouquinho; uma metade é metade — a chance de azul é <span class="result">maior em (b)</span>, mesmo com menos azuis no saco (2 contra 1).<span class="why">Conferência: em (b) metade das bolas é azul; em (a), só uma em cada cinco.</span></li>
+        </ol>
+      </details>
+    </div>
+    <div class="exercise">
+      <p><strong>Exercício 4 (associação)</strong> — O que falta num gráfico de colunas sem título, sem rótulo nos eixos e sem fonte para ele ser confiável?</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Pela checklist: falta o <strong>título</strong> (qual é o tema?), os <strong>rótulos dos eixos</strong> (o que cada eixo mede?) e a <strong>fonte com data</strong> (de onde vieram os números?).<span class="why">Acelerador “leia o gráfico em checklist”: três perguntas antes de qualquer conclusão.</span></li>
+          <li>Sem isso, a barra mais alta não significa nada confiável — <span class="result">o gráfico não pode ser usado</span> para concluir.<span class="why">Conferência: com os três elementos presentes, qualquer pessoa entende o gráfico sem perguntar ao autor.</span></li>
+        </ol>
+      </details>
+    </div>
+
+    <h3 class="nivel">Nível 3 · Problemas do dia a dia</h3>
+    <div class="exercise">
+      <p><strong>Exercício 5 (problema)</strong> — Dos 20 alunos da figura do item 4, quantos escolheram uma fruta que não é banana? Que fração da turma é?</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Leio a tabela do gráfico: maçã 7 e laranja 4; banana 9. Quem não é banana: 7 + 4 = <strong>11 alunos</strong>.<span class="why">Por quê: “não banana” é todo mundo menos a barra da banana — somo as outras barras.</span></li>
+          <li>Fração da turma: <span class="result"><span class="frac" role="img" aria-label="onze vinte avos"><span class="num">11</span><span class="den">20</span></span></span>.<span class="why">Conferência: 11 + 9 = 20, a turma inteira — ninguém sumiu da conta.</span></li>
+        </ol>
+      </details>
+    </div>
+    <div class="exercise">
+      <p><strong>Exercício 6 (problema)</strong> — Uma turma planeja a pesquisa “esporte favorito”. Descreva os passos até o gráfico pronto.</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Pergunto a todos e anoto cada resposta numa <strong>tabela de contagem</strong> (quantos para futebol, vôlei, natação…).<span class="why">Por quê: a tabela é a matéria-prima do gráfico — contar antes de desenhar.</span></li>
+          <li>Desenho as colunas na mesma escala, com título, eixos rotulados e fonte (“pesquisa da turma, 2026”), e escrevo a conclusão: qual esporte venceu e com quantos votos.<span class="why">Conferência: a soma das barras devolve o total de alunos pesquisados.</span></li>
+        </ol>
+      </details>
+    </div>
+
+    <h3 class="nivel">Nível 4 · Desafio e pegadinha</h3>
+    <div class="exercise">
+      <p><strong>Exercício 7 (pegadinha)</strong> — Colega calculou a probabilidade de sair azul de um saco com 4 vermelhas e 1 azul como <span class="frac" role="img" aria-label="cinco um avos errado"><span class="num">5</span><span class="den">1</span></span>. Encontre o erro.</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Ele <strong>inventou os andares</strong>: colocou o total (5) em cima e as favoráveis (1) embaixo — exatamente ao contrário.<span class="why">Por quê: probabilidade é favoráveis <em>sobre</em> possíveis — quem favorece vai em cima.</span></li>
+          <li>Correto: <span class="result">P(azul) = <span class="frac" role="img" aria-label="um quinto"><span class="num">1</span><span class="den">5</span></span></span> — que é menor que 1, como toda probabilidade precisa ser.<span class="why">Conferência: <span class="frac" role="img" aria-label="cinco sobre um"><span class="num">5</span><span class="den">1</span></span> passaria do todo, o que a pegadinha do item 3 denuncia na hora.</span></li>
+        </ol>
+      </details>
+    </div>
+    <div class="exercise">
+      <p><strong>Exercício 8 (desafio)</strong> — Com 2 saias e 3 blusas, quantos conjuntos diferentes dá para montar? Liste pela árvore.</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Árvore: cada saia (A, B) abre um galho para cada blusa (1, 2, 3) → pares A1, A2, A3, B1, B2, B3.<span class="why">Por quê: a árvore lista tudo antes de multiplicar — nenhum par esquecido.</span></li>
+          <li>Total pela multiplicação: 2 × 3 = <span class="result">6 conjuntos</span>.<span class="why">Conferência: somar 2 + 3 = 5 estaria errado — cada saia se repete em três conjuntos, por isso multiplica.</span></li>
+        </ol>
+      </details>
+    </div>
+  </section>
+
+  <section class="topic unit-prob" id="pratica-rapida">
+    <h2>Prática rápida — números novos toda rodada</h2>
+    <div class="drill" data-drill="probabilidade-equiprovavel">
+      <p><strong>Treino relâmpago: probabilidade no saco</strong></p>
+      <label><input type="checkbox" class="drill-timer"> Jogar com cronômetro de 60 segundos</label>
+      <p><button type="button" class="btn drill-start">Começar (10 perguntas)</button></p>
+      <div class="drill-play" hidden>
+        <p class="drill-score" aria-live="polite"></p>
+        <p class="drill-q"></p>
+        <div class="drill-opts"></div>
+        <p class="drill-feedback" aria-live="polite"></p>
+        <button type="button" class="btn secondary drill-next" hidden>Próxima pergunta</button>
+      </div>
+    </div>
+    <div class="drill" data-drill="contagem-arvore">
+      <p><strong>Treino relâmpago: combinações (árvore)</strong></p>
+      <label><input type="checkbox" class="drill-timer"> Jogar com cronômetro de 60 segundos</label>
+      <p><button type="button" class="btn drill-start">Começar (10 perguntas)</button></p>
+      <div class="drill-play" hidden>
+        <p class="drill-score" aria-live="polite"></p>
+        <p class="drill-q"></p>
+        <div class="drill-opts"></div>
+        <p class="drill-feedback" aria-live="polite"></p>
+        <button type="button" class="btn secondary drill-next" hidden>Próxima pergunta</button>
+      </div>
+    </div>
+  </section>
+
+  <nav class="lesson-nav" aria-label="Navegação entre matérias">
+    <a href="medidas.html">← Anterior: Medidas</a>
+    <a href="index.html">Índice do 5º ano</a>
+    <a href="resumao.html">Resumão do 5º ano →</a>
+  </nav>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Dados e probabilidade · 5º ano (BNCC) · <span data-year>2026</span></p>
+    <p><a href="../status.html">Para os pais: status das atualizações</a></p>
+  </div>
+</footer>
+<script src="../assets/js/drills.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
