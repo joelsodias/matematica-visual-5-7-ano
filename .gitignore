@@ -1,0 +1,16 @@
+# Credenciais e segredos — nunca versionar
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+security-do-not-read/
+
+# Artefatos e temporarios
+node_modules/
+__pycache__/
+*.pyc
+.superpowers/
+.DS_Store
+Thumbs.db
