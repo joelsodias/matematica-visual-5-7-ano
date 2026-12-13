@@ -125,6 +125,24 @@ def main() -> int:
                     errors.append(f"{rel}: treino com {n_sol} .solution (<6)")
                 if "data-drill" not in html:
                     errors.append(f"{rel}: sem bloco de pratica rapida [data-drill]")
+                if f'data-ano="{ano}"' not in html:
+                    errors.append(f'{rel}: sem metadado data-ano="{ano}"')
+                if "data-unidade=" not in html:
+                    errors.append(f"{rel}: sem metadado data-unidade")
+                for sol in re.findall(r'<details class="solution">(.*?)</details>', html, re.S):
+                    if "<ol>" not in sol or sol.count("<li>") < 2:
+                        errors.append(f"{rel}: .solution sem <ol> com >=2 passos")
+                drills_js = root / "assets" / "js" / "drills.js"
+                if drills_js.exists():
+                    known = set(re.findall(r'"([a-z0-9-]+)":\s*function', drills_js.read_text(encoding="utf-8")))
+                    for tipo in re.findall(r'data-drill="([^"]+)"', html):
+                        if tipo not in known:
+                            errors.append(f"{rel}: data-drill desconhecido '{tipo}'")
+                for chunk in re.split(r'(?=<section class="topic)', html):
+                    m = re.match(r'<section class="topic[^"]*" id="([^"]+)"', chunk)
+                    if m and m.group(1) not in ("mini-exercicio", "treino", "pratica-rapida"):
+                        if "visual" not in chunk.split("</section>")[0]:
+                            errors.append(f"{rel}: topico #{m.group(1)} sem .visual")
 
     if errors:
         print(f"FAIL: {len(errors)} problema(s)")

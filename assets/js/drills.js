@@ -4,14 +4,15 @@
 (function (root) {
   "use strict";
 
-  var NUM_WORDS = ["zero", "uma", "duas", "tres", "quatro", "cinco", "seis", "sete", "oito", "nove", "dez", "onze", "doze"];
+  var NUM_WORDS = ["zero", "uma", "duas", "três", "quatro", "cinco", "seis", "sete", "oito", "nove", "dez", "onze", "doze"];
   var DEN_WORDS = {
-    2: ["meio", "meios"], 3: ["terco", "tercos"], 4: ["quarto", "quartos"],
+    2: ["meio", "meios"], 3: ["terço", "terços"], 4: ["quarto", "quartos"],
     5: ["quinto", "quintos"], 6: ["sexto", "sextos"], 8: ["oitavo", "oitavos"],
-    10: ["decimo", "decimos"], 100: ["centesimo", "centesimos"]
+    10: ["décimo", "décimos"], 100: ["centésimo", "centésimos"]
   };
 
   function fracaoLabel(n, d) {
+    if (n === 1 && d === 2) return "uma metade";
     var nw = NUM_WORDS[n] || String(n);
     var dw = DEN_WORDS[d];
     if (!dw) return nw + " sobre " + d;
@@ -69,7 +70,9 @@
       else if (op === "−") { a = int(rand, 30, 99); b = int(rand, 11, a - 1); ans = a - b; }
       else { a = int(rand, 3, 19); b = int(rand, 3, 12); ans = a * b; }
       var sh = uniqueOptions(rand, ans, function () {
-        return ans + int(rand, -9, 9) || ans + 3;
+        var v = ans + int(rand, -9, 9);
+        if (v < 0 || v === ans) v = ans + int(rand, 1, 9);
+        return v;
       });
       var trick = op === "×" && a >= 10
         ? "decomponha: " + a + " = " + Math.floor(a / 10) * 10 + " + " + (a % 10) + ", multiplique cada parte e some"
@@ -82,16 +85,28 @@
     },
 
     "fracao-equivalente": function (rand) {
+      function gcd(a, b) { return b ? gcd(b, a % b) : a; }
+      function reduced(nn, dd) { var g = gcd(nn, dd); return [nn / g, dd / g]; }
       var d = int(rand, 4, 9);
       var n = int(rand, 1, d - 1);
       var k = int(rand, 2, 4);
       var correct = frac(n * k, d * k);
-      var sh = uniqueOptions(rand, correct, function () {
+      var baseRed = reduced(n, d);
+      var distractorStrs = [];
+      var seenVal = {};
+      var guard = 0;
+      while (distractorStrs.length < 3 && guard++ < 500) {
         var dn = n + int(rand, -1, 2);
         var dd = d + int(rand, 1, 3);
         if (dn < 1) dn = n + 2;
-        return frac(dn, dd);
-      });
+        var red = reduced(dn, dd);
+        var key = red[0] + "/" + red[1];
+        if (red[0] === baseRed[0] && red[1] === baseRed[1]) continue; /* equivalente ao alvo: nao pode ser distrator */
+        if (seenVal[key]) continue;
+        seenVal[key] = true;
+        distractorStrs.push(frac(dn, dd));
+      }
+      var sh = shuffle(rand, [correct].concat(distractorStrs), 0);
       return {
         promptHTML: "Qual fração é equivalente a " + frac(n, d) + "?",
         options: sh[0], correct: sh[1],

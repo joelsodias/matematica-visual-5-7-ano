@@ -10,6 +10,8 @@
     btn.addEventListener("click", function () {
       var open = nav.classList.toggle("open");
       btn.setAttribute("aria-expanded", String(open));
+      btn.textContent = open ? "Fechar ✕" : "Menu ☰";
+      btn.setAttribute("aria-label", open ? "Fechar o menu" : "Abrir o menu");
     });
   }
 
@@ -18,12 +20,18 @@
       var wrap = document.querySelector(input.getAttribute("data-filter"));
       if (!wrap) return;
       var noResults = wrap.parentElement.querySelector("[data-no-results]");
+      function norm(s) {
+        return s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "")
+          .split(/\s+/).map(function (w) {
+            return w.replace(/oes$/, "ao").replace(/s$/, "");
+          }).join(" ");
+      }
       input.addEventListener("input", function () {
-        var q = input.value.trim().toLowerCase();
+        var q = norm(input.value.trim());
         var visible = 0;
         wrap.querySelectorAll("[data-search]").forEach(function (card) {
-          var hay = (card.getAttribute("data-search") || "") + " " + card.textContent;
-          var show = !q || hay.toLowerCase().indexOf(q) !== -1;
+          var hay = norm((card.getAttribute("data-search") || "") + " " + card.textContent);
+          var show = !q || hay.indexOf(q) !== -1;
           card.hidden = !show;
           if (show) visible++;
         });
@@ -80,10 +88,9 @@
 
       var round = null;
       function newRound() {
-        round = { left: 10, right: 0, seq: 0, best: 0, timer: null, secs: 0, total: 20 };
+        round = { left: 10, right: 0, seq: 0, best: 0, timer: null, secs: 0, total: 10 };
         if (timerChk && timerChk.checked) {
           round.secs = 60;
-          round.total = 20;
         }
         play.hidden = false;
         startBtn.hidden = true;
@@ -102,7 +109,8 @@
       function endRound() {
         if (!round) return;
         if (round.timer) clearInterval(round.timer);
-        qEl.innerHTML = "Fim da rodada! Acertos: <strong>" + round.right + "</strong> em " + (round.total - round.left) + " perguntas.";
+        var answered = round.total - round.left;
+        qEl.innerHTML = "Fim da rodada! Acertos: <strong>" + round.right + "</strong> em " + answered + " perguntas.";
         optsEl.innerHTML = "";
         if (fbEl) fbEl.innerHTML = "";
         if (nextBtn) nextBtn.hidden = true;
@@ -151,6 +159,17 @@
   function initPrint() {
     document.querySelectorAll(".print-btn").forEach(function (b) {
       b.addEventListener("click", function () { window.print(); });
+    });
+    var openedForPrint = [];
+    window.addEventListener("beforeprint", function () {
+      document.querySelectorAll("details.solution:not([open])").forEach(function (d) {
+        d.open = true;
+        openedForPrint.push(d);
+      });
+    });
+    window.addEventListener("afterprint", function () {
+      openedForPrint.forEach(function (d) { d.open = false; });
+      openedForPrint = [];
     });
   }
 

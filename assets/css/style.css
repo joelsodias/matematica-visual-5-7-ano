@@ -4,12 +4,13 @@
   --paper: #fffdf4;
   --card: #ffffff;
   --line: #d9e2ef;
-  --accent: #e0457b;
-  --ok: #1e7f4f;
+  --accent: #bf1e63;
+  --ok: #146c3e;
   --wrong: #c0392b;
-  --numeros: #3b82c4;
+  --numeros: #1d5fa6;
   --algebra: #3aa655;
-  --geometria: #e08a1e;
+  --geometria: #c77414;
+  --geometria-ink: #8a5200;
   --grandezas: #8b5cf6;
   --prob: #d6336c;
   --radius: 14px;
@@ -57,10 +58,11 @@ h2 { font-size: 1.45rem; margin: 1.4em 0 .5em; }
   border-radius: var(--radius); padding: 18px; text-decoration: none; color: var(--ink);
   box-shadow: 0 3px 10px rgba(34,48,74,.07);
 }
-.card:hover, .card:focus-visible { border-color: var(--numeros); outline: none; }
+.card:hover, .card:focus-visible { border-color: var(--numeros); }
+.card:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 .card h3 { margin: .2em 0 .4em; font-size: 1.25rem; }
 .card p { margin: 0; color: var(--ink-soft); }
-.card .soon { font-weight: 700; color: var(--geometria); }
+.card .soon { font-weight: 700; color: var(--geometria-ink); }
 .unit-numeros { border-top-color: var(--numeros); }
 .unit-algebra { border-top-color: var(--algebra); }
 .unit-geometria { border-top-color: var(--geometria); }
@@ -87,6 +89,7 @@ h2 { font-size: 1.45rem; margin: 1.4em 0 .5em; }
 }
 .formula .what { display: block; font-size: .98rem; color: var(--ink-soft); margin-top: 6px; }
 .visual { text-align: center; margin: 14px 0; }
+.visual svg { max-width: 100%; height: auto; }
 .visual figcaption { color: var(--ink-soft); font-size: .95rem; margin-top: 4px; }
 .result {
   display: inline-block; border: 3px solid var(--wrong); border-radius: 999px;
@@ -177,7 +180,7 @@ sup, sub { font-size: .68em; }
 .status-list { list-style: none; padding: 0; }
 .status-list li { background: var(--card); border: 2px solid var(--line); border-radius: 12px; padding: 14px 18px; margin: 12px 0; }
 .status-list .state-ok { color: var(--ok); font-weight: 800; }
-.status-list .state-doing { color: var(--geometria); font-weight: 800; }
+.status-list .state-doing { color: var(--geometria-ink); font-weight: 800; }
 .status-list .state-wait { color: var(--ink-soft); font-weight: 800; }
 
 .site-footer { border-top: 2px solid var(--line); margin-top: 30px; padding: 18px 0; color: var(--ink-soft); font-size: .92rem; }
@@ -206,5 +209,6 @@ sup, sub { font-size: .68em; }
   .topic, .card, .status-list li { box-shadow: none; break-inside: avoid; }
   .solution { display: block; }
   .solution summary { display: none; }
+  .solution:not([open]) > *:not(summary) { display: block !important; }
   .cards { grid-template-columns: 1fr 1fr; }
 }

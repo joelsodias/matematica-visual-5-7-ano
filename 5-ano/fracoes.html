@@ -21,7 +21,7 @@
   </div>
 </header>
 
-<main class="container">
+<main class="container" data-ano="5" data-unidade="numeros">
   <p class="crumbs"><a href="../index.html">Capa</a> › <a href="index.html">5º ano</a> › <strong>Frações</strong></p>
   <h1>Frações: pedaços de um todo</h1>
   <p class="lead">Fração é uma divisão escrita de um jeito curto: quantas partes iguais pegamos, de quantas partes iguais o todo foi dividido. Nesta página: o significado com desenho, frações que valem o mesmo, comparação na reta e porcentagem virando fração.</p>
@@ -41,7 +41,6 @@
       <svg viewBox="0 0 420 190" width="420" height="190" role="img" aria-label="Pizza dividida em quatro partes iguais, com três partes pintadas, e a reta numérica de zero a um">
         <circle cx="95" cy="95" r="78" fill="#fff3f6" stroke="#22304a" stroke-width="3"/>
         <path d="M95 95 L95 17 A78 78 0 1 1 17 95 Z" fill="#f28bb1" opacity=".75"/>
-        <path d="M95 95 L173 95 A78 78 0 0 1 95 173 Z" fill="#f28bb1" opacity=".75"/>
         <line x1="95" y1="17" x2="95" y2="173" stroke="#22304a" stroke-width="2"/>
         <line x1="17" y1="95" x2="173" y2="95" stroke="#22304a" stroke-width="2"/>
         <text x="205" y="60" font-size="16" fill="#22304a">pizza em 4 partes iguais,</text>
@@ -65,6 +64,10 @@
       <li>Ando a partir do zero contando as partes: 1, 2, 3… paro na <strong>terceira</strong> marca.<span class="why">Por quê: o numerador (3) é a contagem das partes pegadas a partir do zero.</span></li>
       <li>Logo, <span class="frac" role="img" aria-label="três quartos"><span class="num">3</span><span class="den">4</span></span> é o ponto três quartos do caminho até o inteiro 1.<span class="why">Conferência: está entre a metade e o inteiro — faz sentido ser maior que metade.</span></li>
     </ol>
+    <div class="trap">
+      <h3>Pegadinha</h3>
+      <p><strong>Não leia a fração de cabeça para baixo.</strong> <span class="frac" role="img" aria-label="três quartos"><span class="num">3</span><span class="den">4</span></span> não é <span class="frac" role="img" aria-label="quatro tercos"><span class="num">4</span><span class="den">3</span></span>: o denominador (4) é quem corta o todo em 4 partes; o numerador (3) conta quantas foram pegas. Na reta, três quartos fica antes do 1 — quatro terços ficaria depois do 1.</p>
+    </div>
   </section>
 
   <section class="topic unit-numeros" id="fracoes-equivalentes">
@@ -105,6 +108,10 @@
       <li>Divido em cima e embaixo pelo 5: 10 ÷ 5 = <strong>2</strong> e 15 ÷ 5 = <strong>3</strong>.<span class="why">A mesma operação nos dois andares garante que a quantidade não muda.</span></li>
       <li>Resultado: <span class="result"><span class="frac" role="img" aria-label="dois tercos"><span class="num">2</span><span class="den">3</span></span></span> — e não dá para dividir mais, porque 2 e 3 não têm divisor comum além do 1.<span class="why">Conferência: 2 de cada 3 partes continua sendo a mesma porção dos 10 de 15.</span></li>
     </ol>
+    <div class="trap">
+      <h3>Pegadinha</h3>
+      <p><strong>Multiplicar só em cima muda o valor.</strong> <span class="frac" role="img" aria-label="uma metade"><span class="num">1</span><span class="den">2</span></span> virando <span class="frac" role="img" aria-label="dois sobre dois errado"><span class="num">2</span><span class="den">2</span></span> seria multiplicar só o numerador por 2 — e <span class="frac" role="img" aria-label="dois sobre dois"><span class="num">2</span><span class="den">2</span></span> vale o todo, não a metade. Na equivalência, o mesmo número multiplica (ou divide) <strong>os dois</strong> andares.</p>
+    </div>
   </section>
 
   <section class="topic unit-numeros" id="fracoes-comparacao">
@@ -118,9 +125,28 @@
       quem tem o <strong>numerador maior</strong> é a fração maior.
       <span class="what">Mesmo denominador = mesma régua de cortes; aí só conta quem pegou mais pedaços.</span>
     </div>
+    <figure class="visual">
+      <svg viewBox="0 0 420 130" width="420" height="130" role="img" aria-label="Reta de zero a um com a metade e três quartos marcados, tres quartos mais a direita">
+        <line x1="20" y1="62" x2="400" y2="62" stroke="#22304a" stroke-width="3"/>
+        <line x1="20" y1="54" x2="20" y2="70" stroke="#22304a" stroke-width="2"/>
+        <line x1="115" y1="54" x2="115" y2="70" stroke="#22304a" stroke-width="2"/>
+        <line x1="210" y1="54" x2="210" y2="70" stroke="#22304a" stroke-width="2"/>
+        <line x1="305" y1="54" x2="305" y2="70" stroke="#22304a" stroke-width="2"/>
+        <line x1="400" y1="54" x2="400" y2="70" stroke="#22304a" stroke-width="2"/>
+        <circle cx="210" cy="62" r="8" fill="#3b82c4"/>
+        <circle cx="305" cy="62" r="8" fill="#c0392b"/>
+        <text x="12" y="95" font-size="16" fill="#22304a">0</text>
+        <text x="192" y="95" font-size="16" fill="#1d5fa6">metade</text>
+        <text x="272" y="95" font-size="16" fill="#c0392b">três quartos</text>
+        <text x="392" y="95" font-size="16" fill="#22304a">1</text>
+        <text x="20" y="30" font-size="15" fill="#47597a">quanto mais à direita, maior a fração</text>
+      </svg>
+      <figcaption>Na reta, <span class="frac" role="img" aria-label="tres quartos"><span class="num">3</span><span class="den">4</span></span> (vermelho) está à direita da metade (azul): está mais longe do zero, logo é maior.</figcaption>
+    </figure>
     <ol class="steps">
-      <li>Comparar <span class="frac" role="img" aria-label="tres quartos"><span class="num">3</span><span class="den">4</span></span> com <span class="frac" role="img" aria-label="uma metade"><span class="num">1</span><span class="den">2</span></span>: passo ao denominador 4 na segunda: multipliquei numerador e denominador por 2 → <span class="frac" role="img" aria-label="dois quartos"><span class="num">2</span><span class="den">4</span></span>.<span class="why">Por quê: com a mesma régua (quartos), comparo os numeradores diretamente.</span></li>
-      <li>Numeradores: 3 &gt; 2, logo <span class="result"><span class="frac" role="img" aria-label="tres quartos"><span class="num">3</span><span class="den">4</span></span> &gt; <span class="frac" role="img" aria-label="uma metade"><span class="num">1</span><span class="den">2</span></span></span>.<span class="why">Na reta, três quartos está à direita da metade — mais longe do zero, portanto maior.</span></li>
+      <li>Alinho as réguas: escrevo a metade (<span class="frac" role="img" aria-label="uma metade"><span class="num">1</span><span class="den">2</span></span>) com denominador 4, multiplicando numerador e denominador por 2 → <span class="frac" role="img" aria-label="dois quartos"><span class="num">2</span><span class="den">4</span></span>.<span class="why">Por quê: comparar exige a mesma régua de cortes; até aqui só mudei a escrita, não o valor.</span></li>
+      <li>Comparo os numeradores já na mesma régua: <strong>3 &gt; 2</strong>.<span class="why">Por quê: com o mesmo denominador, quem pegou mais partes tem a quantidade maior.</span></li>
+      <li>Concluo: <span class="result"><span class="frac" role="img" aria-label="tres quartos"><span class="num">3</span><span class="den">4</span></span> &gt; <span class="frac" role="img" aria-label="uma metade"><span class="num">1</span><span class="den">2</span></span></span> — e confiro na figura: o ponto vermelho está à direita do azul.<span class="why">Conferência: a reta e a conta contam a mesma história, então a comparação está certa.</span></li>
     </ol>
 
     <div class="boosters">
@@ -128,7 +154,7 @@
       <ul>
         <li><strong>Simplifique antes de comparar.</strong> <em>Quando:</em> dois numeradores e denominadores têm divisor comum. <em>Por quê:</em> números menores são mais fáceis de comparar. <em>Ganho:</em> <span class="frac" role="img" aria-label="seis oitavos"><span class="num">6</span><span class="den">8</span></span> vira <span class="frac" role="img" aria-label="tres quartos"><span class="num">3</span><span class="den">4</span></span> dividindo por 2 — comparar três quartos é mais rápido.</li>
         <li><strong>Porcentagem conhecida vira fração.</strong> <em>Quando:</em> 10%, 25%, 50%, 75% ou 100%. <em>Por quê:</em> cada uma é uma fração famosa (um décimo, um quarto, metade, três quartos, o todo). <em>Ganho:</em> 25% de 80 vira “80 dividido por 4 = 20”, sem conta comprida.</li>
-        <li><strong>Compare com a metade primeiro.</strong> <em>Quando:</em> uma fração passa da metade e a outra não. <em>Por quê:</em> quem passa da metade é maior, sem precisar igualar denominadores.</li>
+        <li><strong>Compare com a metade primeiro.</strong> <em>Quando:</em> uma fração passa da metade e a outra não. <em>Por quê:</em> quem passa da metade é maior, sem precisar igualar denominadores. <em>Ganho:</em> uma comparação direta dispensa as duas contas de equivalência — <span class="frac" role="img" aria-label="cinco oitavos"><span class="num">5</span><span class="den">8</span></span> passa da metade e <span class="frac" role="img" aria-label="tres decimos"><span class="num">3</span><span class="den">10</span></span> não passa, logo a primeira é maior.</li>
       </ul>
     </div>
 
@@ -165,6 +191,26 @@
       <li>Acho um quarto de 200: 200 ÷ 4 = <strong>50</strong>.<span class="why">Um quarto é “o total dividido em 4 partes iguais”.</span></li>
       <li>Três quartos são três vezes isso: 3 × 50 = <span class="result">150</span>.<span class="why">Conferência: 150 é mais que a metade de 200 e menos que 200 — combina com 75%.</span></li>
     </ol>
+    <figure class="visual">
+      <svg viewBox="0 0 420 120" width="420" height="120" role="img" aria-label="Barra de zero a cem por cento com setenta e cinco por cento pintado">
+        <rect x="10" y="34" width="400" height="40" fill="#fff" stroke="#22304a" stroke-width="2"/>
+        <rect x="10" y="34" width="300" height="40" fill="#8b5cf6" opacity=".8"/>
+        <line x1="110" y1="34" x2="110" y2="74" stroke="#22304a" stroke-width="2"/>
+        <line x1="210" y1="34" x2="210" y2="74" stroke="#22304a" stroke-width="2"/>
+        <line x1="310" y1="34" x2="310" y2="74" stroke="#22304a" stroke-width="2"/>
+        <text x="6" y="100" font-size="16" fill="#22304a">0%</text>
+        <text x="100" y="100" font-size="16" fill="#22304a">25%</text>
+        <text x="198" y="100" font-size="16" fill="#22304a">50%</text>
+        <text x="296" y="100" font-size="16" fill="#22304a">75%</text>
+        <text x="380" y="100" font-size="16" fill="#22304a">100%</text>
+        <text x="130" y="26" font-size="15" fill="#6d28d9">75% pintado = três quartos do total</text>
+      </svg>
+      <figcaption>Os 75% ocupam três dos quatro quartos da barra — é a fração <span class="frac" role="img" aria-label="tres quartos"><span class="num">3</span><span class="den">4</span></span> desenhada.</figcaption>
+    </figure>
+    <div class="trap">
+      <h3>Pegadinha</h3>
+      <p><strong>75% não é um número solto — é sempre “75% de algum total”.</strong> 75% de 80 é 60, mas 75% de 200 é 150: o total muda, o resultado muda junto. E não “tire 75” do número: <span class="frac" role="img" aria-label="tres quartos"><span class="num">3</span><span class="den">4</span></span> de 200 se calcula achando um quarto (50) e multiplicando por 3.</p>
+    </div>
   </section>
 
   <section class="topic unit-numeros" id="mini-exercicio">
@@ -218,7 +264,7 @@
         <summary>Ver resolução passo a passo</summary>
         <ol>
           <li>A metade é <span class="frac" role="img" aria-label="quatro oitavos"><span class="num">4</span><span class="den">8</span></span>: escrevo <span class="frac" role="img" aria-label="uma metade"><span class="num">1</span><span class="den">2</span></span> com denominador 8 multiplicando numerador e denominador por 4.<span class="why">Acelerador “compare com a metade”: mesma régua permite comparar sem conta nova.</span></li>
-          <li>Comparo numeradores: 5 &gt; 4, então <span class="frac" role="img" aria-label="cinco oitavos"><span class="num">5</span><span class="den">8</span></span> <strong>passa</strong> da metade; e <span class="frac" role="img" aria-label="tres quartos"><span class="num">3</span><span class="den">4</span></span> também passa (é mais que metade: falta só um quarto para o todo).<span class="why">Conferência na reta: os dois pontos ficam à direita da marca da metade.</span></li>
+          <li>Comparo numeradores: 5 &gt; 4, então <span class="frac" role="img" aria-label="cinco oitavos"><span class="num">5</span><span class="den">8</span></span> <strong>passa</strong> da metade; e <span class="frac" role="img" aria-label="tres quartos"><span class="num">3</span><span class="den">4</span></span> também passa — escrevendo <span class="frac" role="img" aria-label="tres quartos"><span class="num">3</span><span class="den">4</span></span> em oitavos dá <span class="frac" role="img" aria-label="seis oitavos"><span class="num">6</span><span class="den">8</span></span>, que é maior que <span class="frac" role="img" aria-label="quatro oitavos"><span class="num">4</span><span class="den">8</span></span> (falta só um quarto para o todo).<span class="why">Conferência na reta: os dois pontos ficam à direita da marca da metade.</span></li>
         </ol>
       </details>
     </div>
@@ -253,7 +299,8 @@
         <summary>Ver resolução passo a passo</summary>
         <ol>
           <li>Troco 75% pela fração <span class="frac" role="img" aria-label="tres quartos"><span class="num">3</span><span class="den">4</span></span> (acelerador “porcentagem conhecida vira fração”).<span class="why">Por quê: a fração três quartos dispensa a conta longa de porcentagem.</span></li>
-          <li>Um quarto de 200 g: 200 ÷ 4 = 50 g; três quartos: 3 × 50 = <span class="result">150 g</span>.<span class="why">Conferência: 150 g está entre a metade (100 g) e o todo (200 g), como 75% pede.</span></li>
+          <li>Acho um quarto de 200 g: 200 ÷ 4 = <strong>50 g</strong>.<span class="why">Por quê: um quarto é o total dividido em 4 partes iguais — primeiro a parte, depois o todo.</span></li>
+          <li>Pego três dessas partes: 3 × 50 = <span class="result">150 g</span>.<span class="why">Conferência: 150 g está entre a metade (100 g) e o todo (200 g), como 75% pede.</span></li>
         </ol>
       </details>
     </div>
