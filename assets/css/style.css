@@ -13,6 +13,8 @@
   --geometria-ink: #8a5200;
   --grandezas: #8b5cf6;
   --prob: #d6336c;
+  --prob-ink: #b81c4d;
+  --wrong-ink: #96281b;
   --radius: 14px;
 }
 
@@ -134,7 +136,7 @@ sup, sub { font-size: .68em; }
 }
 .opt:hover:not(:disabled), .drill-opt:hover:not(:disabled) { background: #dbeafe; }
 .opt.correct, .drill-opt.correct { border-color: var(--ok); background: #dcf2e3; color: var(--ok); }
-.opt.wrong, .drill-opt.wrong { border-color: var(--wrong); background: #fde3e0; color: var(--wrong); }
+.opt.wrong, .drill-opt.wrong { border-color: var(--wrong); background: #fde3e0; color: var(--wrong-ink); }
 .opt:disabled, .drill-opt:disabled { cursor: default; opacity: 1; }
 .quiz-feedback, .drill-feedback { font-weight: 600; min-height: 1.4em; }
 .btn {
@@ -143,7 +145,7 @@ sup, sub { font-size: .68em; }
 }
 .btn.secondary { background: var(--numeros); }
 .drill { background: #fdf3ff; border: 2px solid var(--prob); border-radius: 12px; padding: 14px 18px; margin: 16px 0; }
-.drill-score { font-weight: 800; color: var(--prob); }
+.drill-score { font-weight: 800; color: var(--prob-ink); }
 .drill-q { font-size: 1.25rem; font-weight: 700; margin: .4em 0; }
 
 /* Treino */

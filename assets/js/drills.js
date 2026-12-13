@@ -11,9 +11,11 @@
     10: ["décimo", "décimos"], 100: ["centésimo", "centésimos"]
   };
 
+  var MASC_WORDS = ["zero", "um", "dois", "três", "quatro", "cinco", "seis", "sete", "oito", "nove", "dez", "onze", "doze"];
+
   function fracaoLabel(n, d) {
     if (n === 1 && d === 2) return "uma metade";
-    var nw = NUM_WORDS[n] || String(n);
+    var nw = (DEN_WORDS[d] ? (MASC_WORDS[n] || String(n)) : (NUM_WORDS[n] || String(n)));
     var dw = DEN_WORDS[d];
     if (!dw) return nw + " sobre " + d;
     if (n === 1) return nw + " " + dw[0];
