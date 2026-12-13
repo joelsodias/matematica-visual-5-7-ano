@@ -88,6 +88,9 @@ for (const type of Object.keys(M.DRILLS)) {
         }
         const equivCount = q.options.map(fracParts).filter((p) => p && p[0] * total === p[1] * +m[2]).length;
         if (equivCount !== 1) fail("probabilidade-equiprovavel: " + equivCount + " corretas");
+        const vals = q.options.map(fracParts).filter(Boolean).map((p) => reduced(p[0], p[1]).join("/"));
+        if (new Set(vals).size !== vals.length) fail("probabilidade-equiprovavel: valores repetidos " + JSON.stringify(q.options));
+        if (q.options.map(fracParts).some((p) => p && p[0] > p[1])) fail("probabilidade-equiprovavel: opcao maior que o todo " + JSON.stringify(q.options));
       }
     }
     if (type === "contagem-arvore") {

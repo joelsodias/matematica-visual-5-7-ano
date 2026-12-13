@@ -76,7 +76,7 @@
       <span class="what">Depois da vírgula: primeira casa são os décimos, segunda os centésimos. Cada casa subdivide a anterior em 10.</span>
     </div>
     <figure class="visual">
-      <svg viewBox="0 0 460 140" width="460" height="140" role="img" aria-label="Reta de zero a um dividida em decimos e com um ponto em setenta e cinco centesimos">
+      <svg viewBox="0 0 460 140" width="460" height="140" role="img" aria-label="Reta de zero a um dividida em décimos e com um ponto em setenta e cinco centesimos">
         <line x1="20" y1="60" x2="430" y2="60" stroke="#22304a" stroke-width="3"/>
         <g stroke="#22304a" stroke-width="2">
           <line x1="20" y1="52" x2="20" y2="68"/><line x1="61" y1="54" x2="61" y2="66"/><line x1="102" y1="54" x2="102" y2="66"/>
@@ -86,7 +86,7 @@
         </g>
         <circle cx="328" cy="60" r="8" fill="#c0392b"/>
         <g font-size="15" fill="#47597a">
-          <text x="8" y="95">0</text><text x="170" y="95">0,5</text><text x="420" y="95">1</text>
+          <text x="8" y="95">0</text><text x="225" y="95" text-anchor="middle">0,5</text><text x="420" y="95">1</text>
         </g>
         <text x="300" y="34" font-size="17" fill="#c0392b" font-weight="bold">0,75</text>
         <text x="282" y="122" font-size="14" fill="#47597a">entre 0,7 e 0,8</text>
@@ -118,7 +118,7 @@
       <span class="what">Adição e subtração seguem as colunas; multiplicação e divisão seguem a tabuada com decomposição. Ordem em expressões: parênteses, depois × e ÷, depois + e −.</span>
     </div>
     <figure class="visual">
-      <svg viewBox="0 0 360 190" width="360" height="190" role="img" aria-label="Conta armada de 3847 mais 2596 com os vai-um marcados casa a casa">
+      <svg viewBox="0 0 360 190" width="360" height="190" role="img" aria-label="Conta armada de 3847 mais 2596 igual a 6443, com o vai-um das unidades marcado em vermelho">
         <g font-family="monospace" font-size="34" fill="#22304a" text-anchor="middle">
           <text x="150" y="52">3</text><text x="190" y="52">8</text><text x="230" y="52">4</text><text x="270" y="52">7</text>
           <text x="150" y="96">2</text><text x="190" y="96">5</text><text x="230" y="96">9</text><text x="270" y="96">6</text>
@@ -136,8 +136,13 @@
       <li>Alinho pelas casas: unidades sob unidades, dezenas sob dezenas, e assim por diante.<span class="why">Por quê: só somamos grandezas da mesma casa — 7 unidades com 6 unidades, nunca com dezenas.</span></li>
       <li>Unidades: 7 + 6 = 13. Escrevo 3 e <strong>levo 1</strong> para as dezenas.<span class="why">O “vai um” é a dezena que completou: 13 unidades = 1 dezena e 3 unidades.</span></li>
       <li>Dezenas: 4 + 9 + 1 que veio = 14. Escrevo 4 e levo 1 para as centenas.<span class="why">Não esquecer o que veio da casa anterior é o passo que mais some em conta errada.</span></li>
-      <li>Centenas: 8 + 5 + 1 = 14: escrevo 4 e levo 1. Milhares: 3 + 2 + 1 = <span class="result">6.443</span>.<span class="why">Conferência pela estimativa: perto de 6.400, como o acelerador previu.</span></li>
+      <li>Centenas: 8 + 5 + 1 que veio = 14: escrevo 4 e levo 1.<span class="why">Mais um vai-um para não perder — cada casa só fecha depois de receber o que veio da anterior.</span></li>
+      <li>Milhares: 3 + 2 + 1 que veio = <span class="result">6.443</span>.<span class="why">Conferência pela estimativa: perto de 6.400, como o acelerador previu.</span></li>
     </ol>
+    <div class="trap">
+      <h3>Pegadinha</h3>
+      <p><strong>Esquecer o “vai um” é o erro nº 1 das colunas.</strong> Em 3.847 + 2.596, quem ignora os três vai-uns escreve 5.432 — três centenas a menos, sem nenhum alarme. Por isso cada casa confere se levou ou não antes de descer.</p>
+    </div>
   </section>
 
   <section class="topic unit-numeros" id="mini-exercicio">
@@ -173,7 +178,9 @@
       <details class="solution"><summary>Ver resolução passo a passo</summary>
         <ol>
           <li>Alinho as vírgulas: décimos com décimos, centésimos com centésimos.<span class="why">Por quê: cada casa só se junta com a mesma casa.</span></li>
-          <li>Centésimos: 5 − 8 não dá; tomo 1 décimo emprestado (vira 10 centésimos): 15 − 8 = 7. Décimos: 2 restantes − 7 não dá; tomo 1 do inteiro: 12 − 7 = 5. Inteiros: 11 − 4 = 7 → <span class="result">7,57</span>.<span class="why">Acelerador “separe inteiros e decimais”: o empréstimo acontece uma casa de cada vez, sem misturar.</span></li>
+          <li>Centésimos: 5 − 8 não dá, então tomo 1 décimo emprestado (5 vira 15 centésimos): 15 − 8 = <strong>7</strong>.<span class="why">Por quê: 1 décimo vale 10 centésimos — o empréstimo troca de casa sem mudar o total.</span></li>
+          <li>Décimos: restaram 2 (um foi emprestado) e 2 − 7 não dá; tomo 1 do inteiro (2 vira 12): 12 − 7 = <strong>5</strong>.<span class="why">O mesmo empréstimo, uma casa acima — sempre da vizinha da esquerda.</span></li>
+          <li>Inteiros: 11 (o 12 perdeu 1) − 4 = <span class="result">7,57</span>.<span class="why">Acelerador “separe inteiros e decimais”: cada casa empresta uma de cada vez, sem misturar.</span></li>
         </ol>
       </details>
     </div>
@@ -204,7 +211,8 @@
       <details class="solution"><summary>Ver resolução passo a passo</summary>
         <ol>
           <li>Estimativa (acelerador “estime antes”): 3.847 ≈ 3.800 e 2.596 ≈ 2.600; soma ≈ <strong>6.400</strong>.<span class="why">Por quê: arredondar para as centenas mostra a ordem do resultado antes da conta.</span></li>
-          <li>Conta exata por colunas (unidades 7+6=13, vai 1; dezenas 4+9+1=14, vai 1; centenas 8+5+1=14, vai 1; milhares 3+2+1=6) → <span class="result">6.443 livros</span>.<span class="why">Conferência: 6.443 está junto da estimativa 6.400.</span></li>
+          <li>Coluna das unidades: 7 + 6 = 13 — escrevo 3 e levo 1. Coluna das dezenas: 4 + 9 + 1 = 14 — escrevo 4 e levo 1.<span class="why">Uma casa por vez, sempre recebendo o vai-um da anterior.</span></li>
+          <li>Coluna das centenas: 8 + 5 + 1 = 14 — escrevo 4 e levo 1. Milhares: 3 + 2 + 1 = 6 → <span class="result">6.443 livros</span>.<span class="why">Conferência: 6.443 está junto da estimativa 6.400.</span></li>
         </ol>
       </details>
     </div>
@@ -213,7 +221,8 @@
       <details class="solution"><summary>Ver resolução passo a passo</summary>
         <ol>
           <li>Alinho as vírgulas (dinheiro: reais com reais, centavos com centavos).<span class="why">Por quê: R$ 12,50 são 12 reais e 50 centavos; o alinhamento mantém cada grandeza no seu lugar.</span></li>
-          <li>Centavos: 50 + 75 = 125 centavos = 1 real e 25 centavos; reais: 12 + 4 + 1 = 17 → <span class="result">R$ 17,25</span>.<span class="why">Conferência: perto da estimativa 17 (12 arredondado + 5 arredondado).</span></li>
+          <li>Centavos: 50 + 75 = 125 centavos = 1 real e 25 centavos (levo 1 real para a conta dos reais).<span class="why">Por quê: 100 centavos completam 1 real — o estouro de centavos vira um real a mais.</span></li>
+          <li>Reais: 12 + 4 + 1 que veio = <span class="result">R$ 17,25</span>.<span class="why">Conferência: perto da estimativa 17 (12 arredondado + 5 arredondado).</span></li>
         </ol>
       </details>
     </div>

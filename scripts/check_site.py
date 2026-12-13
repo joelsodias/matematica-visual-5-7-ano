@@ -141,8 +141,11 @@ def main() -> int:
                 for chunk in re.split(r'(?=<section class="topic)', html):
                     m = re.match(r'<section class="topic[^"]*" id="([^"]+)"', chunk)
                     if m and m.group(1) not in ("mini-exercicio", "treino", "pratica-rapida"):
-                        if "visual" not in chunk.split("</section>")[0]:
+                        body = chunk.split("</section>")[0]
+                        if "visual" not in body:
                             errors.append(f"{rel}: topico #{m.group(1)} sem .visual")
+                        if "trap" not in body:
+                            errors.append(f"{rel}: topico #{m.group(1)} sem .trap")
 
     if errors:
         print(f"FAIL: {len(errors)} problema(s)")

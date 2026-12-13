@@ -35,7 +35,7 @@
       <span class="what">No plano do 1º quadrante, o par (coluna, linha) diz exatamente onde está cada ponto — como a casa e a rua de um endereço.</span>
     </div>
     <figure class="visual">
-      <svg viewBox="0 0 340 300" width="340" height="300" role="img" aria-label="Malha de coordenadas de zero a cinco nos dois eixos com os pontos A em dois tres, B em quatro um e C em um quatro">
+      <svg viewBox="0 0 340 300" width="340" height="300" role="img" aria-label="Malha de coordenadas de zero a cinco nos dois eixos com os pontos A em dois três, B em quatro um e C em um quatro">
         <g stroke="#cbd8ea" stroke-width="1">
           <line x1="50" y1="40" x2="50" y2="250"/><line x1="90" y1="40" x2="90" y2="250"/><line x1="130" y1="40" x2="130" y2="250"/>
           <line x1="170" y1="40" x2="170" y2="250"/><line x1="210" y1="40" x2="210" y2="250"/><line x1="250" y1="40" x2="250" y2="250"/>
@@ -78,23 +78,28 @@
       <span class="what">Planificação é a figura “desmontada” no plano: dobrando as abas, voltam os sólidos.</span>
     </div>
     <figure class="visual">
-      <svg viewBox="0 0 460 210" width="460" height="210" role="img" aria-label="Planificação do cubo em cruz com seis quadrados e desenhos simples de cilindro cone e piramide">
+      <svg viewBox="0 0 460 210" width="460" height="210" role="img" aria-label="Planificação do cubo em cruz com seis quadrados e desenhos simples de cilindro cone e pirâmide">
         <g stroke="#22304a" stroke-width="2" fill="#dbeafe">
           <rect x="20" y="70" width="34" height="34"/><rect x="54" y="70" width="34" height="34"/><rect x="88" y="70" width="34" height="34"/>
           <rect x="122" y="70" width="34" height="34"/><rect x="54" y="36" width="34" height="34"/><rect x="54" y="104" width="34" height="34"/>
         </g>
         <text x="20" y="164" font-size="15" fill="#47597a">cubo em cruz: 6 faces</text>
         <g stroke="#22304a" stroke-width="2" fill="#ffe3ec">
-          <path d="M210 40 L250 130 L170 130 Z"/>
-          <ellipse cx="210" cy="145" rx="42" ry="12"/>
+          <path d="M210 44 L250 128 L170 128 Z"/>
+          <ellipse cx="210" cy="140" rx="42" ry="12"/>
         </g>
-        <text x="178" y="180" font-size="15" fill="#47597a">cone</text>
+        <text x="190" y="180" font-size="15" fill="#47597a">cone (base redonda)</text>
         <g stroke="#22304a" stroke-width="2" fill="#dcf2e3">
-          <rect x="318" y="52" width="64" height="78"/>
-          <ellipse cx="350" cy="52" rx="32" ry="10"/><ellipse cx="350" cy="130" rx="32" ry="10"/>
+          <path d="M288 48 L260 122 L316 122 Z"/>
+          <path d="M260 122 L272 138 L328 138 L316 122" fill="#bbf7d0"/>
+          <line x1="288" y1="48" x2="272" y2="138"/>
         </g>
-        <text x="312" y="180" font-size="15" fill="#47597a">cilindro</text>
-        <text x="210" y="24" font-size="15" fill="#47597a">pirâmide</text>
+        <text x="258" y="180" font-size="15" fill="#47597a">pirâmide (base poligonal)</text>
+        <text x="338" y="180" font-size="15" fill="#47597a">cilindro</text>
+        <g stroke="#22304a" stroke-width="2" fill="#dbeafe">
+          <rect x="356" y="52" width="56" height="78"/>
+          <ellipse cx="384" cy="52" rx="28" ry="10"/><ellipse cx="384" cy="130" rx="28" ry="10"/>
+        </g>
       </svg>
       <figcaption>A cruz de seis quadrados dobra e fecha o cubo. Cone e cilindro têm parte curva — suas planificações têm setores e retângulos, não só polígonos.</figcaption>
     </figure>
@@ -103,6 +108,10 @@
       <li>Na cruz, cada quadrado ocupa um lado do quadrado central — dobro cada aba sobre a sua aresta.<span class="why">Por quê: a aresta da planificação é a aresta do sólido; dobrar nela é colar as faces certas.</span></li>
       <li>As abas se encontram e fecham o cubo sem sobra nem falta — conferindo: <strong>6 quadrados na cruz, 6 faces no cubo</strong>.<span class="why">Conferência: planificação com aba a mais ou a menos não fecharia.</span></li>
     </ol>
+    <div class="trap">
+      <h3>Pegadinha</h3>
+      <p><strong>Curvo não é polígono.</strong> A “planificação” de um cone não é um triângulo desenhado no papel: é um setor de círculo que se enrola. Se a figura tem curva, ela não é face de poliedro — e cone e cilindro nem são poliedros, são sólidos de superfície curva.</p>
+    </div>
   </section>
 
   <section class="topic unit-geometria" id="poligonos">
@@ -132,6 +141,10 @@
       <li>Nos encontros dos lados (os pontos vermelhos) estão os <strong>5 vértices</strong> e os ângulos internos.<span class="why">Vértice é o canto onde dois lados se encontram — um para cada encontro.</span></li>
       <li>Confiro nos vizinhos da figura: triângulo tem 3 de tudo; quadrilátero, 4 de tudo.<span class="why">Conferência: se lados, vértices e ângulos andam juntos, contar um deles basta para conferir os outros.</span></li>
     </ol>
+    <div class="trap">
+      <h3>Pegadinha</h3>
+      <p><strong>Figura aberta ou com curva não é polígono.</strong> Um “triângulo” com um lado aberto não fecha — não tem os 3 vértices. E um semicírculo não é polígono, porque um dos “lados” é curvo. Polígono pede: fechado, só lados retos.</p>
+    </div>
   </section>
 
   <section class="topic unit-geometria" id="ampliacao-reducao">
@@ -141,7 +154,7 @@
       <span class="what">Figuras semelhantes têm a mesma forma: razões entre lados correspondentes iguais e ângulos correspondentes iguais.</span>
     </div>
     <figure class="visual">
-      <svg viewBox="0 0 460 190" width="460" height="190" role="img" aria-label="Retangulo de dois por tres quadradinhos ampliado para quatro por seis com seta de vezes dois">
+      <svg viewBox="0 0 460 190" width="460" height="190" role="img" aria-label="Retangulo de dois por três quadradinhos ampliado para quatro por seis com seta de vezes dois">
         <g stroke="#22304a" stroke-width="2">
           <rect x="30" y="60" width="120" height="80" fill="#dbeafe"/>
           <line x1="70" y1="60" x2="70" y2="140"/><line x1="110" y1="60" x2="110" y2="140"/>
@@ -167,7 +180,7 @@
     </ol>
     <div class="trap">
       <h3>Pegadinha</h3>
-      <p><strong>Ampliar só um lado não é ampliar: é esticar.</strong> Dobrar só a largura de um retângulo muda os ângulos e a forma — as figuras deixam de ser semelhantes. Semelhança exige o mesmo fator em todos os lados.</p>
+      <p><strong>Ampliar só um lado não é ampliar: é esticar.</strong> Dobrar só a largura de um retângulo muda a <strong>razão entre os lados</strong> (a largura cresce, a altura não) — os cantos retos continuam retos, mas a forma esticou e as figuras deixam de ser semelhantes. Semelhança exige o mesmo fator em todos os lados.</p>
     </div>
   </section>
 
@@ -211,11 +224,11 @@
 
     <h3 class="nivel">Nível 2 · Associação e lógica</h3>
     <div class="exercise">
-      <p><strong>Exercício 3 (associação)</strong> — Um retângulo de 2 por 5 quadradinhos é ampliado com textos: “dobrou a largura”. A figura continua semelhante à original?</p>
+      <p><strong>Exercício 3 (associação)</strong> — Um retângulo de 2 por 5 quadradinhos teve só a largura dobrada. A figura continua semelhante à original?</p>
       <details class="solution"><summary>Ver resolução passo a passo</summary>
         <ol>
           <li>Para ser semelhante, <strong>todos</strong> os lados multiplicam pelo mesmo fator (aqui seria × 2 nos dois: 4 por 10).<span class="why">Acelerador “multiplique tudo”: forma igual exige fator igual em largura e altura.</span></li>
-          <li>Dobrando só a largura (4 por 5), os ângulos mudam de abertura — a forma esticou: <span class="result">não é semelhante</span>.<span class="why">Conferência: compare um canto: o retângulo esticado ficou mais “deitado” que o original.</span></li>
+          <li>Dobrando só a largura (4 por 5), a razão entre os lados muda — o original tinha largura menor que a altura; o esticado ficou quase quadrado: <span class="result">não é semelhante</span>, apesar de os cantos continuarem retos.<span class="why">Conferência: em figuras semelhantes, largura e altura multiplicam pelo mesmo fator (2 × 2 = 4 e 5 × 2 = 10) — aqui só um lado multiplicou.</span></li>
         </ol>
       </details>
     </div>
@@ -223,7 +236,7 @@
       <p><strong>Exercício 4 (associação)</strong> — Qual destes sólidos tem só polígonos nas faces: cubo, cone, cilindro ou pirâmide de base quadrada?</p>
       <details class="solution"><summary>Ver resolução passo a passo</summary>
         <ol>
-          <li>Cone e cilindro têm superfície curva — suas planificações incluem círculo e retângulo curvo, não só polígonos.<span class="why">Associação “face plana = polígono”: se a superfície dobra curva, não é só polígonos.</span></li>
+          <li>Cone e cilindro têm superfície curva — suas planificações incluem círculo e a lateral enrolada, não só polígonos.<span class="why">Associação “face plana = polígono”: se a superfície é curva, ela não é um polígono.</span></li>
           <li>Cubo (6 quadrados) e pirâmide de base quadrada (1 quadrado + 4 triângulos) <span class="result">têm só faces poligonais</span>.<span class="why">Conferência: desenhe as duas planificações — só quadrados e triângulos, nada de curva.</span></li>
         </ol>
       </details>

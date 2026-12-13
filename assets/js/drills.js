@@ -207,16 +207,18 @@
       var red = int(rand, 1, 6), blue = int(rand, 1, 6);
       var total = red + blue;
       var correct = frac(blue, total);
+      function gcd2(a, b) { return b ? gcd2(b, a % b) : a; }
       var opts = [correct];
       var seenVal = {};
-      seenVal[blue + "/" + total] = true;
+      seenVal[blue / gcd2(blue, total) + "/" + (total / gcd2(blue, total))] = true;
       var guard = 0;
       while (opts.length < 4 && guard++ < 500) {
-        var dn = int(rand, 1, total + 2);
-        var dd = int(rand, 2, total + 3);
+        var dd = int(rand, total, total + 3);
+        var dn = int(rand, 1, dd); /* probabilidade nunca passa do todo: numerador <= denominador */
         if (dn * total === blue * dd) continue; /* equivalente a correta */
-        var key = dn + "/" + dd;
-        if (seenVal[key]) continue;
+        var g = gcd2(dn, dd);
+        var key = (dn / g) + "/" + (dd / g);
+        if (seenVal[key]) continue; /* mesmo valor com outra escrita: nao repetir */
         seenVal[key] = true;
         opts.push(frac(dn, dd));
       }
