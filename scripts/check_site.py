@@ -14,6 +14,7 @@ FORBIDDEN = [
     (r"sqrt\s*\(", "raiz como sqrt( (use .sqrt)"),
     (r"\\(frac|times|sqrt)", "LaTeX cru visivel"),
     (r"\*\*", "expoente com ** (use <sup>)"),
+    ("□", "simbolo nao imprimivel (use a caixinha .incog com ?)"),
 ]
 MOLD_CLASSES = ["bncc", "formula", "visual", "steps", "boosters", "trap", "treino", "quiz"]
 
