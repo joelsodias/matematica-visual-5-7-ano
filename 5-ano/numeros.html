@@ -35,7 +35,7 @@
       <span class="what">No sistema decimal, cada posição vale 10 vezes a da direita. O zero guarda a casa vazia — 205 não é 25.</span>
     </div>
     <figure class="visual">
-      <svg viewBox="0 0 460 170" width="460" height="170" role="img" aria-label="Quadro de ordens com os digitos de 256431 em seis casas: centenas de milhar, dezenas de milhar, unidades de milhar, centenas, dezenas e unidades">
+      <svg viewBox="0 0 460 170" width="460" height="170" role="img" aria-label="Quadro de ordens com os dígitos de 256431 em seis casas: centenas de milhar, dezenas de milhar, unidades de milhar, centenas, dezenas e unidades">
         <g font-family="monospace" font-size="30" text-anchor="middle">
           <rect x="10" y="40" width="68" height="56" fill="#dbeafe" stroke="#22304a" stroke-width="2"/><text x="44" y="80" fill="#22304a">2</text>
           <rect x="84" y="40" width="68" height="56" fill="#dbeafe" stroke="#22304a" stroke-width="2"/><text x="118" y="80" fill="#22304a">5</text>
@@ -76,7 +76,7 @@
       <span class="what">Depois da vírgula: primeira casa são os décimos, segunda os centésimos. Cada casa subdivide a anterior em 10.</span>
     </div>
     <figure class="visual">
-      <svg viewBox="0 0 460 140" width="460" height="140" role="img" aria-label="Reta de zero a um dividida em décimos e com um ponto em setenta e cinco centesimos">
+      <svg viewBox="0 0 460 140" width="460" height="140" role="img" aria-label="Reta de zero a um dividida em décimos e com um ponto em setenta e cinco centésimos">
         <line x1="20" y1="60" x2="430" y2="60" stroke="#22304a" stroke-width="3"/>
         <g stroke="#22304a" stroke-width="2">
           <line x1="20" y1="52" x2="20" y2="68"/><line x1="61" y1="54" x2="61" y2="66"/><line x1="102" y1="54" x2="102" y2="66"/>
@@ -141,7 +141,7 @@
     </ol>
     <div class="trap">
       <h3>Pegadinha</h3>
-      <p><strong>Esquecer o “vai um” é o erro nº 1 das colunas.</strong> Em 3.847 + 2.596, quem ignora os três vai-uns escreve 5.432 — três centenas a menos, sem nenhum alarme. Por isso cada casa confere se levou ou não antes de descer.</p>
+      <p><strong>Esquecer o “vai um” é o erro nº 1 das colunas.</strong> Em 3.847 + 2.596, quem ignora os três vai-uns escreve 5.333 — exatamente 1.110 a menos (o 10 das dezenas, o 100 das centenas e o 1.000 dos milhares que foram esquecidos), sem nenhum alarme. Por isso cada casa confere se levou ou não antes de descer.</p>
     </div>
   </section>
 
@@ -211,8 +211,10 @@
       <details class="solution"><summary>Ver resolução passo a passo</summary>
         <ol>
           <li>Estimativa (acelerador “estime antes”): 3.847 ≈ 3.800 e 2.596 ≈ 2.600; soma ≈ <strong>6.400</strong>.<span class="why">Por quê: arredondar para as centenas mostra a ordem do resultado antes da conta.</span></li>
-          <li>Coluna das unidades: 7 + 6 = 13 — escrevo 3 e levo 1. Coluna das dezenas: 4 + 9 + 1 = 14 — escrevo 4 e levo 1.<span class="why">Uma casa por vez, sempre recebendo o vai-um da anterior.</span></li>
-          <li>Coluna das centenas: 8 + 5 + 1 = 14 — escrevo 4 e levo 1. Milhares: 3 + 2 + 1 = 6 → <span class="result">6.443 livros</span>.<span class="why">Conferência: 6.443 está junto da estimativa 6.400.</span></li>
+          <li>Coluna das unidades: 7 + 6 = 13 — escrevo 3 e levo 1.<span class="why">Uma casa por vez: a unidade fecha antes de qualquer outra.</span></li>
+          <li>Coluna das dezenas: 4 + 9 + 1 que veio = 14 — escrevo 4 e levo 1.<span class="why">O vai-um da unidade entra nesta soma antes de ela fechar.</span></li>
+          <li>Coluna das centenas: 8 + 5 + 1 que veio = 14 — escrevo 4 e levo 1.<span class="why">Mesma rotina em cada casa: soma, escreve, leva o que estourar.</span></li>
+          <li>Coluna dos milhares: 3 + 2 + 1 que veio = 6 → <span class="result">6.443 livros</span>.<span class="why">Conferência: 6.443 está junto da estimativa 6.400.</span></li>
         </ol>
       </details>
     </div>
@@ -233,7 +235,9 @@
       <details class="solution"><summary>Ver resolução passo a passo</summary>
         <ol>
           <li>O 5 de 3,5 está nos <strong>décimos</strong>; o último 5 de 2,45 está nos <strong>centésimos</strong> — casas diferentes.<span class="why">Por quê: alinhar pela direita junta grandezas diferentes, como somar centímetros com metros sem converter.</span></li>
-          <li>Alinhando pelas vírgulas: 3,50 + 2,45 → centésimos 0+5=5, décimos 5+4=9, inteiros 3+2=5 → <span class="result">5,95</span>.<span class="why">Conferência: maior que 5 e menor que 6, como a estimativa 3,5 + 2,5 pede.</span></li>
+          <li>Alinhando pelas vírgulas, primeiro os centésimos: 0 + 5 = <strong>5</strong> centésimos.<span class="why">A casa mais à direita fecha primeiro, sem receber vai-um aqui.</span></li>
+          <li>Depois os décimos: 5 + 4 = <strong>9</strong> décimos.<span class="why">Décimos só somam com décimos — é o alinhamento que garante isso.</span></li>
+          <li>Por fim os inteiros: 3 + 2 = 5 → <span class="result">5,95</span>.<span class="why">Conferência: maior que 5 e menor que 6, como a estimativa 3,5 + 2,5 pede.</span></li>
         </ol>
       </details>
     </div>
