@@ -213,6 +213,9 @@ sup, sub { font-size: .68em; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 
 @media (max-width: 720px) {
+  .eqrow { grid-template-columns: 1fr; gap: 4px; margin: 16px 0; }
+  .eqrow .op { text-align: left; }
+  .eqrow .eqsign { text-align: center; }
   .nav-toggle { display: block; }
   .main-nav { display: none; position: absolute; top: 100%; left: 0; right: 0; background: #22304a; flex-direction: column; align-items: stretch; padding: 10px 16px; }
   .main-nav.open { display: flex; }
