@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geometria — 6º ano · Matemática Visual</title>
+<meta name="description" content="Geometria no 6º ano (BNCC): pares ordenados, prismas e pirâmides (vértices, faces e arestas), classificação de polígonos, triângulos e quadriláteros, figuras semelhantes e retas paralelas e perpendiculares — desenho, exemplo explicado, aceleradores, pegadinha e treino.">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="../index.html">Matemática Visual<small>Revisão BNCC · 5º, 6º e 7º ano</small></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Abrir o menu">Menu ☰</button>
+    <nav class="main-nav" aria-label="Principal">
+      <a href="../index.html">Capa</a>
+      <a href="../5-ano/index.html">5º ano</a>
+      <a href="index.html" aria-current="page">6º ano</a>
+      <span class="disabled" aria-disabled="true">7º ano · em breve</span>
+    </nav>
+  </div>
+</header>
+
+<main class="container" data-ano="6" data-unidade="geometria">
+  <p class="crumbs"><a href="../index.html">Capa</a> › <a href="index.html">6º ano</a> › <strong>Geometria</strong></p>
+  <h1>Geometria: polígonos, sólidos e construções</h1>
+  <p class="lead">Do ponto no plano às figuras semelhantes, passando pelos sólidos contados face a face — e pelas retas que se desenham com régua e esquadro.</p>
+  <p><button type="button" class="btn secondary print-btn">Imprimir esta página</button></p>
+
+  <section class="topic unit-geometria" id="coordenadas-poligono">
+    <div class="topic-head"><span class="chip">6º ano</span><span class="chip">Geometria</span><span class="chip bncc">BNCC EF06MA16</span></div>
+    <h2>1. Pares ordenados viram polígono</h2>
+    <div class="formula">(1, 1) → (4, 1) → (4, 3) → (1, 3) → volta ao (1, 1): um retângulo de 3 por 2
+      <span class="what">Cada par ordenado é um vértice. Ligar os pontos em ordem fecha a figura — o último segmento volta ao primeiro ponto.</span>
+    </div>
+    <figure class="visual">
+      <svg viewBox="0 0 340 260" width="340" height="260" role="img" aria-label="Malha cartesiana com os pontos um um, quatro um, quatro tres e um tres ligados formando um retangulo">
+        <g stroke="#cbd8ea" stroke-width="1">
+          <line x1="50" y1="30" x2="50" y2="210"/><line x1="92" y1="30" x2="92" y2="210"/><line x1="134" y1="30" x2="134" y2="210"/>
+          <line x1="176" y1="30" x2="176" y2="210"/><line x1="218" y1="30" x2="218" y2="210"/><line x1="260" y1="30" x2="260" y2="210"/>
+          <line x1="50" y1="210" x2="260" y2="210"/><line x1="50" y1="174" x2="260" y2="174"/><line x1="50" y1="138" x2="260" y2="138"/>
+          <line x1="50" y1="102" x2="260" y2="102"/><line x1="50" y1="66" x2="260" y2="66"/><line x1="50" y1="30" x2="260" y2="30"/>
+        </g>
+        <polygon points="92,174 218,174 218,102 92,102" fill="#f28bb1" opacity=".45" stroke="#96281b" stroke-width="3"/>
+        <g fill="#c0392b">
+          <circle cx="92" cy="174" r="6"/><circle cx="218" cy="174" r="6"/><circle cx="218" cy="102" r="6"/><circle cx="92" cy="102" r="6"/>
+        </g>
+        <g font-size="14" fill="#22304a">
+          <text x="60" y="196">(1, 1)</text><text x="218" y="196">(4, 1)</text>
+          <text x="218" y="96">(4, 3)</text><text x="60" y="96">(1, 3)</text>
+        </g>
+        <g font-size="13" fill="#47597a" text-anchor="middle">
+          <text x="50" y="230">0</text><text x="92" y="230">1</text><text x="134" y="230">2</text><text x="176" y="230">3</text><text x="218" y="230">4</text>
+          <text x="34" y="214">0</text><text x="34" y="178">1</text><text x="34" y="142">2</text><text x="34" y="106">3</text>
+        </g>
+      </svg>
+      <figcaption>Quatro pontos, quatro lados: a largura vai de x=1 a x=4 (3 unidades) e a altura de y=1 a y=3 (2 unidades).</figcaption>
+    </figure>
+    <ol class="steps">
+      <li>Marco os quatro pares no plano, um de cada vez (anda a coluna, sobe a linha): (1, 1), (4, 1), (4, 3) e (1, 3).<span class="why">Por quê: cada par é um vértice — a figura nasce dos pontos, não do desenho livre.</span></li>
+      <li>Ligo os pontos <strong>na ordem dada</strong> e fecho voltando ao primeiro: surge um retângulo.<span class="why">Acelerador “anda, depois sobe”: a ordem dos pares evita ligar cruzado.</span></li>
+      <li>Confiro pelas diferenças: largura 4 − 1 = 3, altura 3 − 1 = 2 — retângulo de <strong>3 por 2</strong>.<span class="why">Conferência: contar as quadrículas dos lados devolve 3 e 2.</span></li>
+    </ol>
+    <div class="trap">
+      <h3>Pegadinha</h3>
+      <p><strong>Ligar fora de ordem desenha outra figura.</strong> Se você ligar (1, 1) → (4, 3) → (4, 1) → (1, 3), os segmentos se cruzam no meio e nasce um “laço”, não um polígono. A ordem dos pares é a receita da figura — siga-a sem pular.</p>
+    </div>
+  </section>
+
+  <section class="topic unit-geometria" id="prismas-piramides">
+    <div class="topic-head"><span class="chip">6º ano</span><span class="chip">Geometria</span><span class="chip bncc">BNCC EF06MA17</span></div>
+    <h2>2. Prismas e pirâmides: contar vértices, faces e arestas</h2>
+    <div class="formula">Prisma triangular: 6 vértices, 5 faces, 9 arestas &nbsp;·&nbsp; Pirâmide quadrada: 5 vértices, 5 faces, 8 arestas
+      <span class="what">Vértice é o canto; face é cada superfície plana; aresta é o encontro de duas faces. O nome do sólido vem da base.</span>
+    </div>
+    <figure class="visual">
+      <svg viewBox="0 0 460 210" width="460" height="210" role="img" aria-label="Prisma triangular desenhado com os dois triangulos das bases ligados por tres retangulos e piramide de base quadrada com o apice e a base">
+        <g stroke="#22304a" stroke-width="2.5" fill="none">
+          <path d="M60 150 L110 80 L160 150 Z"/>
+          <path d="M110 80 L160 55 L210 125 L160 150" stroke-dasharray="0"/>
+          <line x1="60" y1="150" x2="110" y2="125"/><line x1="160" y1="150" x2="210" y2="125"/>
+          <path d="M288 55 L248 140 L328 140 Z"/>
+          <path d="M248 140 L272 162 L352 162 L328 140" fill="#dbeafe"/>
+          <line x1="288" y1="55" x2="272" y2="162"/><line x1="288" y1="55" x2="352" y2="162"/>
+        </g>
+        <text x="105" y="185" font-size="15" fill="#47597a">prisma triangular</text>
+        <text x="255" y="185" font-size="15" fill="#47597a">pirâmide quadrada</text>
+      </svg>
+      <figcaption>Prisma triangular: 2 triângulos (bases) + 3 retângulos (laterais) = 5 faces. Pirâmide quadrada: 1 quadrado (base) + 4 triângulos = 5 faces.</figcaption>
+    </figure>
+    <ol class="steps">
+      <li>Conto as <strong>faces</strong> do prisma triangular: 2 triângulos das bases + 3 retângulos ao redor = <strong>5 faces</strong>.<span class="why">Por quê: face é cada pedaço plano — conto pedaço por pedaço, sem pressa.</span></li>
+      <li>Conto os <strong>vértices</strong>: cada triângulo tem 3 cantos, e são 2 triângulos → 3 + 3 = <strong>6 vértices</strong>.<span class="why">Acelerador “conte pela base”: os vértices do prisma são os das duas bases somados.</span></li>
+      <li>Conto as <strong>arestas</strong>: 3 de cada triângulo (6) + 3 que ligam as bases = <strong>9 arestas</strong>.<span class="why">Conferência pela relação de Euler: vértices − arestas + faces = 6 − 9 + 5 = 2 — sempre dá 2 em poliedros.</span></li>
+    </ol>
+    <div class="trap">
+      <h3>Pegadinha</h3>
+      <p><strong>Vértice não é face.</strong> O prisma triangular tem <strong>6 vértices</strong> (os cantos) e <strong>5 faces</strong> (os pedaços planos) — trocar os dois é o erro clássico. Pergunte sempre: “estou contando cantos ou pedaços?”.</p>
+    </div>
+  </section>
+
+  <section class="topic unit-geometria" id="classificacoes">
+    <div class="topic-head"><span class="chip">6º ano</span><span class="chip">Geometria</span><span class="chip bncc">BNCC EF06MA18 · EF06MA19 · EF06MA20</span></div>
+    <h2>3. Classificar polígonos, triângulos e quadriláteros</h2>
+    <div class="formula">Polígono regular: lados e ângulos iguais &nbsp;·&nbsp; Triângulos e quadriláteros se classificam por lados e ângulos
+      <span class="what">Regular quer dizer “tudo igual”: lados iguais e ângulos iguais. Um retângulo que não é quadrado é irregular.</span>
+    </div>
+    <figure class="visual">
+      <svg viewBox="0 0 460 170" width="460" height="170" role="img" aria-label="Tres triangulos classificados por lados e caixas aninhadas de paralelogramos quadrilateros mostrando que o quadrado esta dentro do retangulo dentro do paralelogramo">
+        <path d="M50 110 L90 45 L130 110 Z" fill="#dbeafe" stroke="#22304a" stroke-width="2"/>
+        <path d="M180 110 L220 45 L245 110 Z" fill="#ffe3ec" stroke="#22304a" stroke-width="2"/>
+        <path d="M290 110 L320 50 L365 95 Z" fill="#dcf2e3" stroke="#22304a" stroke-width="2"/>
+        <g font-size="13" fill="#47597a" text-anchor="middle">
+          <text x="90" y="132">equilátero (3 iguais)</text>
+          <text x="212" y="132">isósceles (2 iguais)</text>
+          <text x="322" y="132">escaleno (todos diferentes)</text>
+        </g>
+      </svg>
+      <figcaption>Triângulos pelos lados: equilátero (os três iguais), isósceles (dois iguais) e escaleno (os três diferentes).</figcaption>
+    </figure>
+    <ol class="steps">
+      <li>Olho os <strong>lados</strong> do triângulo da esquerda: os três medem o mesmo → <strong>equilátero</strong>.<span class="why">Por quê: a classificação pelos lados só pergunta “quantos lados são iguais?”.</span></li>
+      <li>No do meio, dois lados são iguais e um é diferente → <strong>isósceles</strong>.<span class="why">Conferência contando outra vez: exatamente dois lados iguais.</span></li>
+      <li>No da direita, nenhum lado é igual ao outro → <strong>escaleno</strong>. Juntos: 3 iguais, 2 iguais, 0 iguais — três classes, sem sobreposição.<span class="why">Conferência: contar os lados iguais uma vez só por figura evita trocar as classes.</span></li>
+    </ol>
+    <div class="boosters">
+      <h3>Aceleradores — técnicas para resolver mais fácil</h3>
+      <ul>
+        <li><strong>Conte pela base.</strong> <em>Quando:</em> vértices e arestas de primas e pirâmides. <em>Por quê:</em> tudo do sólido nasce da base (2 bases no prisma, 1 na pirâmide). <em>Ganho:</em> prisma pentagonal: 5 + 5 = 10 vértices, sem contar canto por canto no desenho.</li>
+        <li><strong>Quadrado também é retângulo.</strong> <em>Quando:</em> classificar quadriláteros. <em>Por quê:</em> retângulo é “4 ângulos retos” — e o quadrado também os tem, além dos lados iguais. <em>Ganho:</em> “todo quadrado é retângulo” vira classificação certa, não pegadinha.</li>
+      </ul>
+    </div>
+    <div class="trap">
+      <h3>Pegadinha</h3>
+      <p><strong>“Quadrado não é retângulo” é falso.</strong> As classes se incluem: todo quadrado é retângulo e paralelogramo (lados opostos paralelos e ângulos retos), mas nem todo retângulo é quadrado. Inclusão é o contrário da separação em gavetas.</p>
+    </div>
+  </section>
+
+  <section class="topic unit-geometria" id="semelhantes-retas">
+    <div class="topic-head"><span class="chip">6º ano</span><span class="chip">Geometria</span><span class="chip bncc">BNCC EF06MA21 · EF06MA22 · EF06MA23</span></div>
+    <h2>4. Figuras semelhantes e retas com instrumentos</h2>
+    <div class="formula">Semelhante: mesmo fator em todos os lados, ângulos iguais &nbsp;·&nbsp; Paralelas: nunca se encontram &nbsp;·&nbsp; Perpendiculares: formam ângulo reto
+      <span class="what">Ampliar ou reduzir mantendo a forma muda o tamanho, não a espécie da figura.</span>
+    </div>
+    <figure class="visual">
+      <svg viewBox="0 0 460 180" width="460" height="180" role="img" aria-label="Retas paralelas com marcas iguais de direcao e retas perpendiculares formando um angulo reto marcado">
+        <g stroke="#22304a" stroke-width="3">
+          <line x1="30" y1="50" x2="220" y2="50"/><line x1="30" y1="85" x2="220" y2="85"/>
+        </g>
+        <path d="M105 42 L115 50 L105 58" fill="none" stroke="#c0392b" stroke-width="2"/>
+        <path d="M105 77 L115 85 L105 93" fill="none" stroke="#c0392b" stroke-width="2"/>
+        <text x="30" y="115" font-size="14" fill="#47597a">paralelas: mesma direção, nunca se encontram</text>
+        <g stroke="#22304a" stroke-width="3">
+          <line x1="300" y1="140" x2="440" y2="140"/><line x1="370" y1="40" x2="370" y2="140"/>
+        </g>
+        <path d="M370 128 L382 128 L382 140" fill="none" stroke="#c0392b" stroke-width="2"/>
+        <text x="292" y="165" font-size="14" fill="#47597a">perpendiculares: ângulo reto (90°)</text>
+      </svg>
+      <figcaption>As setinhas iguais marcam as paralelas (mesma direção). O quadradinho no encontro marca o ângulo reto das perpendiculares.</figcaption>
+    </figure>
+    <ol class="steps">
+      <li>Amplio um triângulo de lados 3, 4 e 5 por 2: multiplico <strong>todos</strong> os lados → 6, 8 e 10.<span class="why">Por quê: semelhança exige o mesmo fator em volta de toda a figura.</span></li>
+      <li>Confiro os ângulos: continuam os mesmos do original — a forma não deformou.<span class="why">Conferência: se um só lado fosse dobrado, os ângulos mudariam e a figura deixaria de ser semelhante.</span></li>
+      <li>Confiro as razões: 6 está para 3 assim como 8 está para 4 e 10 está para 5 — o mesmo fator 2 em todos.<span class="why">Conferência numérica: fator igual em todos os lados é a assinatura da semelhança.</span></li>
+    </ol>
+    <div class="trap">
+      <h3>Pegadinha</h3>
+      <p><strong>Paralela não é “parecida” — é mesma direção.</strong> Duas retas inclinadas do mesmo jeito nunca se encontram, não importa o comprimento. E perpendicular não é só “cruzar”: é cruzar formando ângulo reto (90°), o que o esquadro confere.</p>
+    </div>
+  </section>
+
+  <section class="topic unit-geometria" id="mini-exercicio">
+    <h2>Mini-exercício</h2>
+    <div class="quiz" data-right-msg="Prisma de base quadrada: 4 vértices em cada base, 2 bases — 8 no total." data-wrong-msg="Conte pela base: cada base quadrada tem 4 vértices e há duas bases.">
+      <p><strong>Quantos vértices tem um prisma cuja base é um quadrado?</strong></p>
+      <div class="opts">
+        <button type="button" class="opt">6</button>
+        <button type="button" class="opt" data-correct>8</button>
+        <button type="button" class="opt">5</button>
+        <button type="button" class="opt">4</button>
+      </div>
+      <p class="quiz-feedback" aria-live="polite"></p>
+      <button type="button" class="btn secondary quiz-retry">Tentar de novo</button>
+    </div>
+  </section>
+
+  <section class="topic unit-geometria treino" id="treino">
+    <h2>Treino — exercícios resolvidos passo a passo</h2>
+
+    <h3 class="nivel">Nível 1 · Mecânica</h3>
+    <div class="exercise">
+      <p><strong>Exercício 1 (mecânica)</strong> — Quantos vértices, faces e arestas tem uma pirâmide de base quadrada?</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Faces: 1 quadrado (base) + 4 triângulos laterais = <strong>5 faces</strong>.<span class="why">Por quê: conto pedaço plano por pedaço plano.</span></li>
+          <li>Vértices: 4 cantos da base + 1 ápice = <strong>5 vértices</strong>; arestas: 4 da base + 4 que sobem ao ápice = <strong>8 arestas</strong>.<span class="why">Conferência por Euler: 5 − 8 + 5 = 2 ✓.</span></li>
+        </ol>
+      </details>
+    </div>
+    <div class="exercise">
+      <p><strong>Exercício 2 (mecânica)</strong> — Um triângulo tem lados 5 cm, 5 cm e 8 cm. Como se classifica pelos lados?</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Comparo os lados: dois medem 5 cm (iguais) e um mede 8 cm (diferente).<span class="why">Por quê: a classificação pelos lados só conta quantos lados são iguais.</span></li>
+          <li>Dois iguais e um diferente → <span class="result">isósceles</span>.<span class="why">Conferência: não é equilátero (falta o terceiro igual) nem escaleno (há um par igual).</span></li>
+        </ol>
+      </details>
+    </div>
+
+    <h3 class="nivel">Nível 2 · Associação e lógica</h3>
+    <div class="exercise">
+      <p><strong>Exercício 3 (associação)</strong> — Ordene os passos para desenhar uma reta perpendicular a uma dada, usando esquadro: (a) traço duas retas cruzadas (b) encosto um lado do esquadro na reta dada (c) risco a nova reta pela outra face do esquadro.</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Primeiro o <strong>(b)</strong>: encosto o esquadro na reta dada, com um lado colado nela.<span class="why">Por quê: o esquadro só “sabe” o ângulo reto se estiver apoiado na reta (algoritmo passo a passo).</span></li>
+          <li>Depois o <strong>(c)</strong>: risco a nova reta pela outra face do esquadro — ela nasce perpendicular. Por fim o <strong>(a)</strong> descreve o resultado cruzado. Ordem: <span class="result">b → c → a</span>.</li>
+        </ol>
+      </details>
+    </div>
+    <div class="exercise">
+      <p><strong>Exercício 4 (associação)</strong> — Todo quadrado é retângulo? E todo retângulo é quadrado? Justifique pelas classes.</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Retângulo = quadrilátero com 4 ângulos retos. O quadrado tem os 4 ângulos retos <strong>e</strong> os lados iguais — logo <strong>todo quadrado é retângulo</strong>.<span class="why">Associação “inclusão de classes”: ser quadrado é um caso especial de ser retângulo.</span></li>
+          <li>O inverso é falso: um retângulo 3 × 5 tem ângulos retos, mas lados diferentes — <strong>nem todo retângulo é quadrado</strong>.<span class="why">Conferência: a caixa maior contém a menor, nunca o contrário.</span></li>
+        </ol>
+      </details>
+    </div>
+
+    <h3 class="nivel">Nível 3 · Problemas do dia a dia</h3>
+    <div class="exercise">
+      <p><strong>Exercício 5 (problema)</strong> — Um desenho em malha mede 3 por 4 quadradinhos. Amplie por 2 e diga as novas medidas e o que acontece com um ângulo reto dele.</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Multiplico os dois lados por 2: 3 × 2 = 6 e 4 × 2 = 8 → desenho de <strong>6 por 8</strong> quadradinhos.<span class="why">Acelerador “multiplique tudo pelo mesmo fator”.</span></li>
+          <li>O ângulo reto continua reto — <span class="result">a forma não deformou</span> (é semelhante ao original).<span class="why">Conferência: lados proporcionais (6 está para 3 assim como 8 está para 4) com ângulos iguais.</span></li>
+        </ol>
+      </details>
+    </div>
+    <div class="exercise">
+      <p><strong>Exercício 6 (problema)</strong> — Quantos vértices tem um prisma cuja base é um pentágono? E quantas faces?</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Vértices pela base (acelerador): 5 em cada base × 2 bases = <strong>10 vértices</strong>.<span class="why">Por quê: prisma são duas bases iguais ligadas — os vértices vêm dobrados.</span></li>
+          <li>Faces: as 2 bases pentagonais + 5 retângulos laterais (um por lado do pentágono) = <strong>7 faces</strong>.<span class="why">Conferência por Euler: arestas seriam 15 (5 + 5 + 5 ligações); 10 − 15 + 7 = 2 ✓.</span></li>
+        </ol>
+      </details>
+    </div>
+
+    <h3 class="nivel">Nível 4 · Desafio e pegadinha</h3>
+    <div class="exercise">
+      <p><strong>Exercício 7 (pegadinha)</strong> — “Pirâmide quadrada tem 4 faces, porque a base é um quadrado de 4 lados.” Correta a afirmação? Corrija contando.</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Não: os 4 lados da base geram <strong>4 faces triangulares</strong> — e ainda falta a própria base quadrada.<span class="why">Por quê: cada lado da base sobe um triângulo ao ápice, e a base conta como face também.</span></li>
+          <li>Total: 4 triângulos + 1 quadrado = <span class="result">5 faces</span>.<span class="why">Conferência com Euler: 5 vértices − 8 arestas + 5 faces = 2 ✓.</span></li>
+        </ol>
+      </details>
+    </div>
+    <div class="exercise">
+      <p><strong>Exercício 8 (desafio)</strong> — Um polígono regular tem todos os lados iguais a 4 cm e 6 lados. É regular? Qual é o perímetro dele?</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Regular exige lados <strong>e</strong> ângulos iguais. Lados iguais ele tem (6 × 4 cm); falta conferir os ângulos — no desenho de um hexágono regular, eles são iguais, mas “lados iguais” sozinho não garante.<span class="why">Por quê: um hexágono de lados iguais pode ter ângulos diferentes (deformado) e deixar de ser regular.</span></li>
+          <li>Se for regular, o perímetro é 6 × 4 = <span class="result">24 cm</span>.<span class="why">Conferência: somando lado a lado, 4+4+4+4+4+4 = 24 — o perímetro não depende dos ângulos.</span></li>
+        </ol>
+      </details>
+    </div>
+  </section>
+
+  <section class="topic unit-geometria" id="pratica-rapida">
+    <h2>Prática rápida — números novos toda rodada</h2>
+    <div class="drill" data-drill="coordenadas">
+      <p><strong>Treino relâmpago: coordenadas (coluna, linha)</strong></p>
+      <label><input type="checkbox" class="drill-timer"> Jogar com cronômetro de 60 segundos</label>
+      <p><button type="button" class="btn drill-start">Começar (10 perguntas)</button></p>
+      <div class="drill-play" hidden>
+        <p class="drill-score" aria-live="polite"></p>
+        <p class="drill-q"></p>
+        <div class="drill-opts"></div>
+        <p class="drill-feedback" aria-live="polite"></p>
+        <button type="button" class="btn secondary drill-next" hidden>Próxima pergunta</button>
+      </div>
+    </div>
+  </section>
+
+  <nav class="lesson-nav" aria-label="Navegação entre matérias">
+    <a href="algebra.html">← Anterior: Álgebra</a>
+    <a href="index.html">Índice do 6º ano</a>
+    <a href="grandezas.html">Próxima: Grandezas e medidas →</a>
+  </nav>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Geometria · 6º ano (BNCC) · <span data-year>2026</span></p>
+    <p><a href="../status.html">Para os pais: status das atualizações</a></p>
+  </div>
+</footer>
+<script src="../assets/js/drills.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

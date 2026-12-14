@@ -242,6 +242,167 @@
         options: sh[0], correct: sh[1],
         explainHTML: "<strong>Acelerador:</strong> pelo princípio multiplicativo, cada camiseta combina com todas as bermudas: " + a + " × " + b + " = " + ans + " pares."
       };
+    },
+
+    "criterio-divisibilidade": function (rand) {
+      var divisors = [2, 3, 4, 5, 6, 9, 10];
+      var d = divisors[int(rand, 0, divisors.length - 1)];
+      var correctNum = d * int(rand, 3, 18);
+      var opts = [String(correctNum)];
+      var guard = 0;
+      while (opts.length < 4 && guard++ < 300) {
+        var v = int(rand, 4, 99);
+        if (v % d !== 0 && opts.indexOf(String(v)) === -1) opts.push(String(v));
+      }
+      var sh = shuffle(rand, opts, 0);
+      var hacks = {
+        2: "último algarismo par", 3: "soma dos algarismos é múltiplo de 3",
+        4: "os dois últimos algarismos formam um múltiplo de 4",
+        5: "termina em 0 ou 5", 6: "é par E a soma dos algarismos é múltiplo de 3",
+        9: "soma dos algarismos é múltiplo de 9", 10: "termina em 0"
+      };
+      return {
+        promptHTML: "Qual destes números é divisível por " + d + "?",
+        options: sh[0], correct: sh[1],
+        explainHTML: "<strong>Acelerador:</strong> pelo critério do " + d + " (" + hacks[d] + "): " + correctNum + " passa no teste."
+      };
+    },
+
+    "fracao-de-quantidade": function (rand) {
+      var dens = [2, 3, 4, 5, 6, 8, 10];
+      var d = dens[int(rand, 0, dens.length - 1)];
+      var n = int(rand, 1, d - 1);
+      var u = int(rand, 2, 12);
+      var total = d * u;
+      var ans = n * u;
+      var sh = uniqueOptions(rand, ans, function () {
+        var v = ans + int(rand, -4, 4);
+        if (v < 0 || v === ans) v = ans + int(rand, 1, 5);
+        return v;
+      });
+      return {
+        promptHTML: "Quanto é " + frac(n, d) + " de " + total + "?",
+        options: sh[0], correct: sh[1],
+        explainHTML: "<strong>Acelerador:</strong> divida primeiro pelo denominador (" + total + " ÷ " + d + " = " + u + ") e só depois multiplique pelo numerador: " + n + " × " + u + " = " + ans + "."
+      };
+    },
+
+    "soma-fracoes": function (rand) {
+      function gcd3(a, b) { return b ? gcd3(b, a % b) : a; }
+      function red3(nn, dd) { var g = gcd3(nn, dd); return [nn / g, dd / g]; }
+      var b = int(rand, 2, 8), d2 = int(rand, 2, 8);
+      var a = int(rand, 1, b), c = int(rand, 1, d2);
+      var sn = a * d2 + c * b, sd = b * d2;
+      var correct = frac(sn, sd);
+      var sumRed = red3(sn, sd);
+      var opts = [correct];
+      var seen = {};
+      seen[sumRed[0] + "/" + sumRed[1]] = true;
+      var guard = 0;
+      while (opts.length < 4 && guard++ < 500) {
+        var dn = int(rand, 1, 12), dd = int(rand, 2, 12);
+        var r = red3(dn, dd);
+        var key = r[0] + "/" + r[1];
+        if (seen[key]) continue;
+        seen[key] = true;
+        opts.push(frac(dn, dd));
+      }
+      var sh = shuffle(rand, opts, 0);
+      return {
+        promptHTML: frac(a, b) + " + " + frac(c, d2) + " = ?",
+        options: sh[0], correct: sh[1],
+        explainHTML: "<strong>Acelerador:</strong> iguale os denominadores (aqui, " + sd + "), some só os numeradores e simplifique: " + frac(sn, sd) + "."
+      };
+    },
+
+    "potencia": function (rand) {
+      var base = int(rand, 2, 9);
+      var exp = int(rand, 2, 4);
+      var ans = Math.pow(base, exp);
+      var sh = uniqueOptions(rand, ans, function () {
+        var cands = [base * exp, ans + base, ans - exp, base * base];
+        var v = cands[int(rand, 0, cands.length - 1)];
+        if (v < 0 || v === ans) v = ans + int(rand, 1, 6);
+        return v;
+      });
+      var repeated = [];
+      for (var i = 0; i < exp; i++) repeated.push(String(base));
+      return {
+        promptHTML: "Quanto é " + pow(base, exp) + "?",
+        options: sh[0], correct: sh[1],
+        explainHTML: "<strong>Acelerador:</strong> potência é repetição: " + repeated.join(" × ") + " = " + ans + " (expoente conta quantas vezes a base se repete, não multiplica)."
+      };
+    },
+
+    "estimativa-arredondamento": function (rand) {
+      var units = [
+        { u: 10, label: "a dezena mais próxima" },
+        { u: 100, label: "a centena mais próxima" },
+        { u: 1000, label: "o milhar mais próximo" }
+      ];
+      var pick = units[int(rand, 0, 2)];
+      var u = pick.u;
+      var center = int(rand, 3, 40) * u;
+      var fracChoices = [0.2, 0.3, 0.35, 0.65, 0.7, 0.8];
+      var delta = Math.round(u * fracChoices[int(rand, 0, fracChoices.length - 1)]);
+      var n = center + (rand() < 0.5 ? -delta : delta);
+      if (n <= 0) n = center + delta;
+      var expected = Math.round(n / u) * u;
+      var sh = uniqueOptions(rand, expected, function () {
+        var cands = [expected - u, expected + u, expected - 2 * u, expected + 2 * u];
+        var v = cands[int(rand, 0, cands.length - 1)];
+        if (v < 0 || v === expected) v = expected + u;
+        return v;
+      });
+      return {
+        promptHTML: "Qual é o arredondamento de " + n + " para " + pick.label + "?",
+        options: sh[0], correct: sh[1],
+        explainHTML: "<strong>Acelerador:</strong> olhe só a casa seguinte à do arredondamento: se for 5 ou mais, o algarismo sobe; se for menos de 5, fica. " + n + " vira " + expected + "."
+      };
+    },
+
+    "angulo-transferidor": function (rand) {
+      var angles = [20, 30, 45, 60, 90, 120, 135, 150];
+      var ang = angles[int(rand, 0, angles.length - 1)];
+      var opts = [ang + " graus"];
+      var guard = 0;
+      while (opts.length < 4 && guard++ < 200) {
+        var v = angles[int(rand, 0, angles.length - 1)] + " graus";
+        if (opts.indexOf(v) === -1) opts.push(v);
+      }
+      var sh = shuffle(rand, opts, 0);
+      return {
+        promptHTML: "Alinhei o transferidor (centro no vértice, base no lado) e o outro lado do ângulo aponta para a marca " + ang + ". Quantos graus mede o ângulo?",
+        options: sh[0], correct: sh[1],
+        explainHTML: "<strong>Acelerador:</strong> centro no vértice + base alinhada, depois leia a marca onde o outro lado passa: " + ang + " graus."
+      };
+    },
+
+    "probabilidade-fracao": function (rand) {
+      function gcd4(a, b) { return b ? gcd4(b, a % b) : a; }
+      var red = int(rand, 1, 7), blue = int(rand, 1, 7);
+      var total = red + blue;
+      var correct = frac(blue, total);
+      var opts = [correct];
+      var seenVal = {};
+      seenVal[blue / gcd4(blue, total) + "/" + (total / gcd4(blue, total))] = true;
+      var guard = 0;
+      while (opts.length < 4 && guard++ < 500) {
+        var dd = int(rand, total, total + 4);
+        var dn = int(rand, 1, dd);
+        if (dn * total === blue * dd) continue;
+        var g = gcd4(dn, dd);
+        var key = (dn / g) + "/" + (dd / g);
+        if (seenVal[key]) continue;
+        seenVal[key] = true;
+        opts.push(frac(dn, dd));
+      }
+      var sh = shuffle(rand, opts, 0);
+      return {
+        promptHTML: "Um saco tem " + red + " vermelha(s) e " + blue + " azul(is). Qual é a probabilidade de sair uma bola azul?",
+        options: sh[0], correct: sh[1],
+        explainHTML: "<strong>Acelerador:</strong> favoráveis ÷ total: " + blue + " azuis em " + total + " bolas → " + correct + " (a mesma comparação em decimal é " + (blue / total).toFixed(2).replace(".", ",") + ")."
+      };
     }
   };
 

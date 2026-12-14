@@ -20,7 +20,9 @@ function gcd(a, b) { return b ? gcd(b, a % b) : a; }
 function reduced(n, d) { const g = gcd(n, d); return [n / g, d / g]; }
 
 const REQUIRED = ["fatos-basicos", "fracao-equivalente", "porcentagem-mental",
-  "igualdade-incognita", "coordenadas", "perimetro-area", "probabilidade-equiprovavel", "contagem-arvore"];
+  "igualdade-incognita", "coordenadas", "perimetro-area", "probabilidade-equiprovavel", "contagem-arvore",
+  "criterio-divisibilidade", "fracao-de-quantidade", "soma-fracoes", "potencia",
+  "estimativa-arredondamento", "angulo-transferidor", "probabilidade-fracao"];
 for (const t of REQUIRED) {
   if (!M.DRILLS[t]) fail("tipo obrigatorio ausente: " + t);
 }
@@ -98,6 +100,65 @@ for (const type of Object.keys(M.DRILLS)) {
       if (m) {
         const expected = +m[1] * +m[2];
         if (Number(q.options[q.correct]) !== expected) fail("contagem-arvore: " + q.options[q.correct] + " != " + expected);
+      }
+    }
+    if (type === "criterio-divisibilidade") {
+      const m = q.promptHTML.match(/divisível por (\d+)/);
+      if (m) {
+        const d = +m[1];
+        const hits = q.options.filter((o) => Number(o) % d === 0).length;
+        if (hits !== 1) fail("criterio-divisibilidade: " + hits + " divisiveis por " + d + " em " + JSON.stringify(q.options));
+        if (Number(q.options[q.correct]) % d !== 0) fail("criterio-divisibilidade: correta nao divisivel");
+      }
+    }
+    if (type === "fracao-de-quantidade") {
+      const fr = fracParts(q.promptHTML);
+      const m = q.promptHTML.match(/de (\d+)\?/);
+      if (fr && m) {
+        const expected = (+m[1] / fr[1]) * fr[0];
+        if (Number(q.options[q.correct]) !== expected) fail("fracao-de-quantidade: " + q.options[q.correct] + " != " + expected);
+      }
+    }
+    if (type === "soma-fracoes") {
+      const parts = q.promptHTML.split("+").map(fracParts).filter(Boolean);
+      if (parts.length === 2) {
+        const sn = parts[0][0] * parts[1][1] + parts[1][0] * parts[0][1];
+        const sd = parts[0][1] * parts[1][1];
+        const correctFrac = fracParts(q.options[q.correct]);
+        if (!correctFrac || correctFrac[0] * sd !== sn * correctFrac[1]) fail("soma-fracoes: correta nao e a soma");
+        const vals = q.options.map(fracParts).filter(Boolean).map((p) => reduced(p[0], p[1]).join("/"));
+        if (new Set(vals).size !== vals.length) fail("soma-fracoes: valores repetidos");
+      }
+    }
+    if (type === "potencia") {
+      const m = q.promptHTML.match(/(\d+)<sup>(\d+)<\/sup>/);
+      if (m) {
+        const expected = Math.pow(+m[1], +m[2]);
+        if (Number(q.options[q.correct]) !== expected) fail("potencia: " + q.options[q.correct] + " != " + expected);
+      }
+    }
+    if (type === "estimativa-arredondamento") {
+      const m = q.promptHTML.match(/de (\d+) para (?:o|a) (unidade|dezena|centena|milhar) mais pr/);
+      const scale = { unidade: 1, dezena: 10, centena: 100, milhar: 1000 };
+      if (m && scale[m[2]]) {
+        const u = scale[m[2]], n = +m[1];
+        const expected = Math.round(n / u) * u;
+        if (Number(q.options[q.correct]) !== expected) fail("estimativa: " + q.options[q.correct] + " != " + expected + " (n=" + n + ", u=" + u + ")");
+      }
+    }
+    if (type === "angulo-transferidor") {
+      const m = q.promptHTML.match(/marca (\d+)/);
+      if (m && q.options[q.correct] !== m[1] + " graus") fail("angulo-transferidor: correta " + q.options[q.correct] + " != " + m[1]);
+    }
+    if (type === "probabilidade-fracao") {
+      const m = q.promptHTML.match(/(\d+) vermelha\(s\) e (\d+) azul\(is\)/);
+      if (m) {
+        const total = +m[1] + +m[2];
+        const eq = q.options.map(fracParts).filter((p) => p && p[0] * total === p[1] * +m[2]).length;
+        if (eq !== 1) fail("probabilidade-fracao: " + eq + " corretas");
+        const vals = q.options.map(fracParts).filter(Boolean).map((p) => reduced(p[0], p[1]).join("/"));
+        if (new Set(vals).size !== vals.length) fail("probabilidade-fracao: valores repetidos");
+        if (q.options.map(fracParts).some((p) => p && p[0] > p[1])) fail("probabilidade-fracao: opcao > 1");
       }
     }
     if (type === "porcentagem-mental") {

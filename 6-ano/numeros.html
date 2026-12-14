@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Números e operações — 6º ano · Matemática Visual</title>
+<meta name="description" content="Matemática do 6º ano (BNCC): sistema decimal, operações com naturais e decimais, potenciação, estimativa e porcentagem sem regra de três — desenho, exemplo explicado, aceleradores, pegadinha e treino.">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="../index.html">Matemática Visual<small>Revisão BNCC · 5º, 6º e 7º ano</small></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Abrir o menu">Menu ☰</button>
+    <nav class="main-nav" aria-label="Principal">
+      <a href="../index.html">Capa</a>
+      <a href="../5-ano/index.html">5º ano</a>
+      <a href="index.html" aria-current="page">6º ano</a>
+      <span class="disabled" aria-disabled="true">7º ano · em breve</span>
+    </nav>
+  </div>
+</header>
+
+<main class="container" data-ano="6" data-unidade="numeros">
+  <p class="crumbs"><a href="../index.html">Capa</a> › <a href="index.html">6º ano</a> › <strong>Números e operações</strong></p>
+  <h1>Números: sistema, operações, potência e estimativa</h1>
+  <p class="lead">O sistema decimal por dentro, as quatro operações com naturais e decimais, a potência como multiplicação repetida, o arredondamento que estima certo — e porcentagem calculada por proporção, sem regra de três.</p>
+  <p><button type="button" class="btn secondary print-btn">Imprimir esta página</button></p>
+
+  <section class="topic unit-numeros" id="sistema-decimal">
+    <div class="topic-head"><span class="chip">6º ano</span><span class="chip">Números</span><span class="chip bncc">BNCC EF06MA01 · EF06MA02</span></div>
+    <h2>1. O sistema decimal: base 10, valor posicional e o zero</h2>
+    <div class="formula">
+      4.205 = 4.000 + 200 + 0 + 5 &nbsp;—&nbsp; cada casa vale 10× a anterior
+      <span class="what">Base 10: agrupamos de 10 em 10. Valor posicional: o mesmo algarismo vale diferente conforme a casa. O zero guarda a casa vazia.</span>
+    </div>
+    <figure class="visual">
+      <svg viewBox="0 0 460 190" width="460" height="190" role="img" aria-label="Algarismos romanos comparados ao sistema decimal: I vale um, V vale cinco, X vale dez, L vale cinquenta, C vale cem, D vale quinhentos e M vale mil">
+        <g font-size="16" fill="#22304a" text-anchor="middle">
+          <text x="45" y="70" font-weight="bold">I</text><text x="45" y="130">= 1</text>
+          <text x="105" y="70" font-weight="bold">V</text><text x="105" y="130">= 5</text>
+          <text x="165" y="70" font-weight="bold">X</text><text x="165" y="130">= 10</text>
+          <text x="225" y="70" font-weight="bold">L</text><text x="225" y="130">= 50</text>
+          <text x="285" y="70" font-weight="bold">C</text><text x="285" y="130">= 100</text>
+          <text x="345" y="70" font-weight="bold">D</text><text x="345" y="130">= 500</text>
+          <text x="405" y="70" font-weight="bold">M</text><text x="405" y="130">= 1.000</text>
+        </g>
+        <text x="230" y="168" font-size="14" fill="#47597a" text-anchor="middle">romano: um símbolo para cada valor, sem casa nem zero — XIV = 10 + 4 = 14</text>
+      </svg>
+      <figcaption>Sistemas antigos, como o romano, não têm valor posicional nem zero: escrever 1.984 seria quase uma frase. O decimal organiza tudo em casas de 10 em 10.</figcaption>
+    </figure>
+    <ol class="steps">
+      <li>Leio 4.205 casa por casa: 4 unidades de milhar, 2 centenas, <strong>0 dezenas</strong>, 5 unidades.<span class="why">Por quê: o zero não é “nada” — ele segura a casa das dezenas vazia, como no 5º ano.</span></li>
+      <li>Decomponho pelos valores: 4.000 + 200 + 0 + 5 = <strong>4.205</strong>.<span class="why">Cada parcela é um algarismo “com o seu zero de companhia” na posição certa.</span></li>
+      <li>Confiro comparando com o romano: XIV junta símbolos (10 + 4) sem casas — no decimal, a posição já carrega o valor.<span class="why">Conferência: a soma da decomposição volta ao número original, casa por casa.</span></li>
+    </ol>
+    <div class="trap">
+      <h3>Pegadinha</h3>
+      <p><strong>Algarismo não é valor.</strong> O 2 em 200 vale duzentos; o 2 em 20 vale vinte; o 2 em 2 vale dois. Perguntar “quanto vale este algarismo?” exige olhar a casa dele — não o desenho do número.</p>
+    </div>
+  </section>
+
+  <section class="topic unit-numeros" id="potencia-operacoes">
+    <div class="topic-head"><span class="chip">6º ano</span><span class="chip">Números</span><span class="chip bncc">BNCC EF06MA03 · EF06MA11</span></div>
+    <h2>2. Potenciação: multiplicar a mesma coisa várias vezes</h2>
+    <div class="formula">
+      2<sup>3</sup> = 2 × 2 × 2 = 8 &nbsp;·&nbsp; 10<sup>2</sup> = 100 &nbsp;·&nbsp; 0,5<sup>2</sup> = 0,25
+      <span class="what">Base é o número que se repete; expoente é quantas vezes ele se repete. Vale para naturais e para decimais.</span>
+    </div>
+    <figure class="visual">
+      <svg viewBox="0 0 460 180" width="460" height="180" role="img" aria-label="Bloco de oito cubinhos em camadas de dois por dois por dois mostrando duas elevado a tres">
+        <g stroke="#22304a" stroke-width="2">
+          <rect x="150" y="100" width="120" height="60" fill="#93c5fd"/>
+          <rect x="172" y="76" width="120" height="60" fill="#fcd34d" opacity=".92"/>
+          <line x1="172" y1="76" x2="150" y2="100"/><line x1="292" y1="76" x2="270" y2="100"/><line x1="292" y1="136" x2="270" y2="160"/>
+          <line x1="190" y1="100" x2="190" y2="160"/><line x1="230" y1="100" x2="230" y2="160"/>
+          <line x1="150" y1="130" x2="270" y2="130"/>
+          <line x1="212" y1="76" x2="212" y2="136"/><line x1="252" y1="76" x2="252" y2="136"/>
+          <line x1="172" y1="106" x2="292" y2="106"/>
+        </g>
+        <text x="150" y="178" font-size="15" fill="#47597a">2 de largura × 2 de profundidade × 2 de altura = 8 cubinhos = 2<sup>3</sup></text>
+      </svg>
+      <figcaption>2<sup>3</sup> é um bloco de 2 por 2 por 2: oito cubinhos. O expoente 3 é o número de camadas de multiplicação.</figcaption>
+    </figure>
+    <ol class="steps">
+      <li>Leio <strong>2<sup>3</sup></strong>: a base é 2 (repete) e o expoente é 3 (repete 3 vezes).<span class="why">Por quê: expoente conta repetições — nunca multiplica a base por ele.</span></li>
+      <li>Escrevo a multiplicação repetida: 2 × 2 × 2.<span class="why">A escrita expandida é o significado da potência.</span></li>
+      <li>Calculo com calma: 2 × 2 = 4; 4 × 2 = <span class="result">8</span>.<span class="why">Conferência pelo desenho: são 8 cubinhos no bloco 2×2×2.</span></li>
+    </ol>
+    <div class="boosters">
+      <h3>Aceleradores — técnicas para resolver mais fácil</h3>
+      <ul>
+        <li><strong>Potência de 10 é só zeros.</strong> <em>Quando:</em> 10<sup>2</sup>, 10<sup>3</sup>, 100<sup>2</sup>. <em>Por quê:</em> o expoente conta os zeros (ou os pares de zeros). <em>Ganho:</em> 10<sup>4</sup> = 10.000 sem multiplicar nada — é contar o expoente.</li>
+        <li><strong>Quadrado é ela vezes ela.</strong> <em>Quando:</em> expoente 2, em qualquer número. <em>Por quê:</em> x<sup>2</sup> é a área do quadrado de lado x. <em>Ganho:</em> 15<sup>2</sup> vira 15 × 15, uma conta conhecida em vez de um símbolo vago.</li>
+      </ul>
+    </div>
+    <div class="trap">
+      <h3>Pegadinha</h3>
+      <p><strong>2<sup>3</sup> não é 2 × 3.</strong> Expoente 3 manda repetir o 2 três vezes (2 × 2 × 2 = 8). Quem multiplica base por expoente (2 × 3 = 6) confunde “quantas vezes repete” com “por quanto multiplica uma vez só”.</p>
+    </div>
+  </section>
+
+  <section class="topic unit-numeros" id="estimativa-arredondamento">
+    <div class="topic-head"><span class="chip">6º ano</span><span class="chip">Números</span><span class="chip bncc">BNCC EF06MA12</span></div>
+    <h2>3. Estimativa: arredondar para a potência de 10 mais próxima</h2>
+    <div class="formula">
+      4.687 → <strong>5.000</strong> (milhar mais próximo) &nbsp;·&nbsp; 12,4 → <strong>12</strong> (unidade mais próxima)
+      <span class="what">Arredondar é trocar o número pelo múltiplo de 10, 100 ou 1.000 mais perto dele — olhando só a casa seguinte.</span>
+    </div>
+    <figure class="visual">
+      <svg viewBox="0 0 460 150" width="460" height="150" role="img" aria-label="Reta entre quatro mil e cinco mil com o ponto quatro mil seiscentos e oitenta e sete mais perto de cinco mil">
+        <line x1="40" y1="80" x2="420" y2="80" stroke="#22304a" stroke-width="3"/>
+        <line x1="40" y1="70" x2="40" y2="90" stroke="#22304a" stroke-width="2"/>
+        <line x1="420" y1="70" x2="420" y2="90" stroke="#22304a" stroke-width="2"/>
+        <circle cx="343" cy="80" r="8" fill="#c0392b"/>
+        <text x="40" y="115" font-size="16" fill="#22304a" text-anchor="middle">4.000</text>
+        <text x="420" y="115" font-size="16" fill="#22304a" text-anchor="middle">5.000</text>
+        <text x="343" y="60" font-size="16" font-weight="bold" fill="#c0392b" text-anchor="middle">4.687</text>
+        <text x="230" y="140" font-size="14" fill="#47597a" text-anchor="middle">4.687 está a 313 do 5.000 e a 687 do 4.000: o mais próximo é 5.000</text>
+      </svg>
+      <figcaption>Arredondar é escolher o vizinho “redondo” (múltiplo de 1.000) mais perto. O ponto vermelho mora mais perto do 5.000.</figcaption>
+    </figure>
+    <ol class="steps">
+      <li>Escolho a unidade do arredondamento: milhar → olho a casa das <strong>centenas</strong> de 4.687, que é <strong>6</strong>.<span class="why">Por quê: quem decide é sempre a casa logo após a do arredondamento.</span></li>
+      <li>Como 6 é 5 ou mais, o milhar <strong>sobe</strong>: 4.687 → <span class="result">5.000</span>.<span class="why">Regra do meio para cima: metade ou mais da distância empurra para o vizinho maior.</span></li>
+      <li>Confiro na reta: 4.687 está a 313 do 5.000 e a 687 do 4.000 — o 5.000 é mesmo o mais próximo.<span class="why">Conferência: a estimativa serve para conferir ordens de grandeza, não para substituir a conta exata quando ela é pedida.</span></li>
+    </ol>
+    <div class="trap">
+      <h3>Pegadinha</h3>
+      <p><strong>Arredondar não é truncar.</strong> 4.687 para o milhar mais próximo não é 4.000 (“cortar fora o resto”): truncar joga sempre para baixo. Arredondar escolhe o <em>mais próximo</em> — metade para cima, menos de metade para baixo.</p>
+    </div>
+  </section>
+
+  <section class="topic unit-numeros" id="porcentagem-proporcao">
+    <div class="topic-head"><span class="chip">6º ano</span><span class="chip">Números</span><span class="chip bncc">BNCC EF06MA13</span></div>
+    <h2>4. Porcentagem por proporção (sem regra de três)</h2>
+    <div class="formula">
+      15% de 200 = 10% de 200 + 5% de 200 = 20 + 10 = <strong>30</strong>
+      <span class="what">Porcentagem é proporção com 100: 15% significa 15 em cada 100. Decompor em pedaços conhecidos (10%, 5%, 25%) resolve sem montar regra de três.</span>
+    </div>
+    <figure class="visual">
+      <svg viewBox="0 0 460 150" width="460" height="150" role="img" aria-label="Barra de zero a duzentos com quinze por cento destacado correspondendo a trinta">
+        <rect x="30" y="50" width="400" height="42" fill="#fff" stroke="#22304a" stroke-width="2"/>
+        <rect x="30" y="50" width="60" height="42" fill="#8b5cf6" opacity=".85"/>
+        <line x1="50" y1="50" x2="50" y2="92" stroke="#22304a" stroke-width="2"/>
+        <line x1="70" y1="50" x2="70" y2="92" stroke="#22304a" stroke-width="2"/>
+        <text x="30" y="115" font-size="15" fill="#22304a">0</text>
+        <text x="82" y="115" font-size="15" fill="#6d28d9">30 (15%)</text>
+        <text x="400" y="115" font-size="15" fill="#22304a">200</text>
+        <text x="230" y="35" font-size="15" fill="#6d28d9" text-anchor="middle">15% de 200 = 30</text>
+      </svg>
+      <figcaption>15% da barra de 200 ocupa 30 unidades: os 10% iniciais (20) mais metade disso, os 5% (10).</figcaption>
+    </figure>
+    <ol class="steps">
+      <li>Quebro 15% em pedaços conhecidos: <strong>10% + 5%</strong>.<span class="why">Por quê: 10% é “andar a vírgula” (dividir por 10) e 5% é a metade disso — sem conta nova.</span></li>
+      <li>Calculo cada pedaço de 200: 10% → 20; 5% → 10.<span class="why">Acelerador “decomponha a porcentagem”: pedaços famosos viram contas mentais.</span></li>
+      <li>Somou: 20 + 10 = <span class="result">30</span>.<span class="why">Conferência: 30 é um pouco mais de um décimo de 200 (20) — combina com 15%.</span></li>
+    </ol>
+    <div class="trap">
+      <h3>Pegadinha</h3>
+      <p><strong>10% não é tirar o zero do número errado.</strong> 10% de 200 é 20 (200 ÷ 10), não 2 e não 20% de 10. A porcentagem sempre é <em>do total dado</em>: primeiro pergunte “10% de quê?” e só então divida o total por 10.</p>
+    </div>
+  </section>
+
+  <section class="topic unit-numeros" id="mini-exercicio">
+    <h2>Mini-exercício</h2>
+    <div class="quiz" data-right-msg="2 elevado a 4 é repetir o 2 quatro vezes: 2 × 2 × 2 × 2 = 16." data-wrong-msg="Expoente conta repetições: escreva o 2 repetido 4 vezes e multiplique.">
+      <p><strong>Quanto vale 2<sup>4</sup>?</strong></p>
+      <div class="opts">
+        <button type="button" class="opt">8</button>
+        <button type="button" class="opt">10</button>
+        <button type="button" class="opt" data-correct>16</button>
+        <button type="button" class="opt">24</button>
+      </div>
+      <p class="quiz-feedback" aria-live="polite"></p>
+      <button type="button" class="btn secondary quiz-retry">Tentar de novo</button>
+    </div>
+  </section>
+
+  <section class="topic unit-numeros treino" id="treino">
+    <h2>Treino — exercícios resolvidos passo a passo</h2>
+
+    <h3 class="nivel">Nível 1 · Mecânica</h3>
+    <div class="exercise">
+      <p><strong>Exercício 1 (mecânica)</strong> — Calcule 3<sup>3</sup> e 10<sup>3</sup>.</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>3<sup>3</sup> = 3 × 3 × 3: primeiro 3 × 3 = 9, depois 9 × 3 = <strong>27</strong>.<span class="why">Por quê: o expoente manda repetir a base três vezes, uma multiplicação de cada vez.</span></li>
+          <li>10<sup>3</sup> = 10 × 10 × 10 = <span class="result">1.000</span>.<span class="why">Acelerador “potência de 10”: o expoente 3 conta os três zeros da resposta.</span></li>
+        </ol>
+      </details>
+    </div>
+    <div class="exercise">
+      <p><strong>Exercício 2 (mecânica)</strong> — Arredonde 7.842 para o milhar mais próximo e 3,47 para a unidade mais próxima.</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>7.842 para o milhar: olho as centenas (8 ≥ 5) → sobe → <strong>8.000</strong>.<span class="why">Quem decide é a casa seguinte à do arredondamento.</span></li>
+          <li>3,47 para a unidade: olho os décimos (4 &lt; 5) → fica → <span class="result">3</span>.<span class="why">Conferência: 3,47 está a 0,47 do 3 e a 0,53 do 4 — o 3 é o mais próximo.</span></li>
+        </ol>
+      </details>
+    </div>
+
+    <h3 class="nivel">Nível 2 · Associação e lógica</h3>
+    <div class="exercise">
+      <p><strong>Exercício 3 (associação)</strong> — Sem conta completa: 15<sup>2</sup> está mais perto de 200 ou de 300? Justifique com estimativa.</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Estimo com vizinhos redondos: 15<sup>2</sup> está entre 10<sup>2</sup> = 100 e 20<sup>2</sup> = 400.<span class="why">Acelerador “potência de 10”: os quadrados redondos apertam a faixa do valor.</span></li>
+          <li>Aperto mais: 15 × 15 = 15 × 10 + 15 × 5 = 150 + 75 = <span class="result">225</span> — mais perto de <strong>200</strong>.<span class="why">Conferência: 225 dista 25 de 200 e 75 de 300.</span></li>
+        </ol>
+      </details>
+    </div>
+    <div class="exercise">
+      <p><strong>Exercício 4 (associação)</strong> — Que porcentagem de 80 é 20? Use uma fração conhecida.</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Reconheço: 20 é um quarto de 80 (80 ÷ 4 = 20).<span class="why">Associação “porcentagem conhecida vira fração”: um quarto é 25%.</span></li>
+          <li>Logo, 20 é <span class="result">25%</span> de 80.<span class="why">Conferência inversa: 25% de 80 = 80 ÷ 4 = 20 — fecha nos dois sentidos.</span></li>
+        </ol>
+      </details>
+    </div>
+
+    <h3 class="nivel">Nível 3 · Problemas do dia a dia</h3>
+    <div class="exercise">
+      <p><strong>Exercício 5 (problema)</strong> — Uma caixa tem 12,5 kg de maçãs em 5 pacotes iguais. Quantos quilos em cada pacote?</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Divido o total pelo número de pacotes: 12,5 ÷ 5.<span class="why">Por quê: pacotes iguais é divisão equitativa — 12,5 é 12 inteiros e meio.</span></li>
+          <li>12,5 ÷ 5 = <span class="result">2,5 kg por pacote</span>.<span class="why">Conferência: 5 pacotes de 2,5 somam 12,5 — a multiplicação inversa devolve o total.</span></li>
+        </ol>
+      </details>
+    </div>
+    <div class="exercise">
+      <p><strong>Exercício 6 (problema)</strong> — Um celular de R$ 200 está com 15% de desconto. Quanto custa agora, sem regra de três?</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Quebro o desconto: 15% = 10% + 5% de 200 → 20 + 10 = <strong>R$ 30 de desconto</strong>.<span class="why">Acelerador “decomponha a porcentagem”.</span></li>
+          <li>Subtraio do preço: 200 − 30 = <span class="result">R$ 170</span>.<span class="why">Conferência: pagando 170 de 200, faltam 30 — exatamente os 15% calculados.</span></li>
+        </ol>
+      </details>
+    </div>
+
+    <h3 class="nivel">Nível 4 · Desafio e pegadinha</h3>
+    <div class="exercise">
+      <p><strong>Exercício 7 (pegadinha)</strong> — Colega disse que 2<sup>3</sup> = 6 porque “2 × 3 = 6”. Corrija com o desenho do bloco.</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>O erro confunde o papel dos números: o <strong>expoente (3) conta repetições</strong>, não é um fator único.<span class="why">Por quê: 2 × 3 seria “duas maçãs a três reais” — outra conta, outro significado.</span></li>
+          <li>Correto: 2 × 2 × 2 = <span class="result">8</span> — o bloco 2 × 2 × 2 da figura tem 8 cubinhos, não 6.<span class="why">Conferência visual: conte os cubinhos do bloco — oito, sem sobra.</span></li>
+        </ol>
+      </details>
+    </div>
+    <div class="exercise">
+      <p><strong>Exercício 8 (desafio)</strong> — Estime 48 × 21 sem fazer a conta exata, e depois confira a estimativa com a conta.</p>
+      <details class="solution"><summary>Ver resolução passo a passo</summary>
+        <ol>
+          <li>Estimo pelos vizinhos redondos: 48 ≈ 50 e 21 ≈ 20, produto ≈ 50 × 20 = <strong>1.000</strong>.<span class="why">Acelerador “estime antes”: vizinhos redondos mostram a ordem do resultado.</span></li>
+          <li>Conta exata por decomposição: 48 × 21 = 48 × 20 + 48 × 1 = 960 + 48 = <span class="result">1.008</span>.<span class="why">Conferência: 1.008 está encostado na estimativa 1.000 — a ordem está certa.</span></li>
+        </ol>
+      </details>
+    </div>
+  </section>
+
+  <section class="topic unit-numeros" id="pratica-rapida">
+    <h2>Prática rápida — números novos toda rodada</h2>
+    <div class="drill" data-drill="potencia">
+      <p><strong>Treino relâmpago: potências</strong></p>
+      <label><input type="checkbox" class="drill-timer"> Jogar com cronômetro de 60 segundos</label>
+      <p><button type="button" class="btn drill-start">Começar (10 perguntas)</button></p>
+      <div class="drill-play" hidden>
+        <p class="drill-score" aria-live="polite"></p>
+        <p class="drill-q"></p>
+        <div class="drill-opts"></div>
+        <p class="drill-feedback" aria-live="polite"></p>
+        <button type="button" class="btn secondary drill-next" hidden>Próxima pergunta</button>
+      </div>
+    </div>
+    <div class="drill" data-drill="estimativa-arredondamento">
+      <p><strong>Treino relâmpago: arredondar para o mais próximo</strong></p>
+      <label><input type="checkbox" class="drill-timer"> Jogar com cronômetro de 60 segundos</label>
+      <p><button type="button" class="btn drill-start">Começar (10 perguntas)</button></p>
+      <div class="drill-play" hidden>
+        <p class="drill-score" aria-live="polite"></p>
+        <p class="drill-q"></p>
+        <div class="drill-opts"></div>
+        <p class="drill-feedback" aria-live="polite"></p>
+        <button type="button" class="btn secondary drill-next" hidden>Próxima pergunta</button>
+      </div>
+    </div>
+  </section>
+
+  <nav class="lesson-nav" aria-label="Navegação entre matérias">
+    <span class="disabled">← Primeira do ano</span>
+    <a href="index.html">Índice do 6º ano</a>
+    <a href="multiplos-divisores.html">Próxima: Múltiplos e divisores →</a>
+  </nav>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Números e operações · 6º ano (BNCC) · <span data-year>2026</span></p>
+    <p><a href="../status.html">Para os pais: status das atualizações</a></p>
+  </div>
+</footer>
+<script src="../assets/js/drills.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
