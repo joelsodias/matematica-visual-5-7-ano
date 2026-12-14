@@ -343,7 +343,7 @@
       var pick = units[int(rand, 0, 2)];
       var u = pick.u;
       var center = int(rand, 3, 40) * u;
-      var fracChoices = [0.2, 0.3, 0.35, 0.65, 0.7, 0.8];
+      var fracChoices = [0.2, 0.3, 0.35, 0.5, 0.5, 0.65, 0.7, 0.8];
       var delta = Math.round(u * fracChoices[int(rand, 0, fracChoices.length - 1)]);
       var n = center + (rand() < 0.5 ? -delta : delta);
       if (n <= 0) n = center + delta;
@@ -362,19 +362,20 @@
     },
 
     "angulo-transferidor": function (rand) {
-      var angles = [20, 30, 45, 60, 90, 120, 135, 150];
-      var ang = angles[int(rand, 0, angles.length - 1)];
+      var pairs = [[40, 80], [50, 90], [30, 70], [60, 100], [45, 75], [70, 110]];
+      var pr = pairs[int(rand, 0, pairs.length - 1)];
+      var ang = (pr[0] + pr[1]) / 2;
       var opts = [ang + " graus"];
       var guard = 0;
       while (opts.length < 4 && guard++ < 200) {
-        var v = angles[int(rand, 0, angles.length - 1)] + " graus";
-        if (opts.indexOf(v) === -1) opts.push(v);
+        var v = (ang + int(rand, -30, 30)) + " graus";
+        if (opts.indexOf(v) === -1 && Number(v.split(" ")[0]) >= 0 && Number(v.split(" ")[0]) !== ang) opts.push(v);
       }
       var sh = shuffle(rand, opts, 0);
       return {
-        promptHTML: "Alinhei o transferidor (centro no vértice, base no lado) e o outro lado do ângulo aponta para a marca " + ang + ". Quantos graus mede o ângulo?",
+        promptHTML: "Alinhei o transferidor (centro no vértice, base no lado) e o outro lado do ângulo aponta exatamente entre as marcas " + pr[0] + "° e " + pr[1] + "°, na marca do meio. Quantos graus mede o ângulo?",
         options: sh[0], correct: sh[1],
-        explainHTML: "<strong>Acelerador:</strong> centro no vértice + base alinhada, depois leia a marca onde o outro lado passa: " + ang + " graus."
+        explainHTML: "<strong>Acelerador:</strong> centro no vértice + base alinhada; a marca do meio entre " + pr[0] + "° e " + pr[1] + "° é " + ang + " graus."
       };
     },
 
@@ -401,7 +402,7 @@
       return {
         promptHTML: "Um saco tem " + red + " vermelha(s) e " + blue + " azul(is). Qual é a probabilidade de sair uma bola azul?",
         options: sh[0], correct: sh[1],
-        explainHTML: "<strong>Acelerador:</strong> favoráveis ÷ total: " + blue + " azuis em " + total + " bolas → " + correct + " (a mesma comparação em decimal é " + (blue / total).toFixed(2).replace(".", ",") + ")."
+        explainHTML: "<strong>Acelerador:</strong> favoráveis ÷ total: " + blue + " azuis em " + total + " bolas → " + correct + " (em decimal: " + ((blue * 100) % total === 0 ? (blue / total).toFixed(2).replace(".", ",").replace(/0$/, "") : "aproximadamente " + (blue / total).toFixed(2).replace(".", ",")) + ")."
       };
     }
   };

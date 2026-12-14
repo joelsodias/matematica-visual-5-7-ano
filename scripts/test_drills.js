@@ -147,8 +147,12 @@ for (const type of Object.keys(M.DRILLS)) {
       }
     }
     if (type === "angulo-transferidor") {
-      const m = q.promptHTML.match(/marca (\d+)/);
-      if (m && q.options[q.correct] !== m[1] + " graus") fail("angulo-transferidor: correta " + q.options[q.correct] + " != " + m[1]);
+      const m = q.promptHTML.match(/entre as marcas (\d+)° e (\d+)°, na marca do meio/);
+      if (!m) fail("angulo-transferidor: prompt sem marcas do meio");
+      if (m) {
+        const expected = (Number(m[1]) + Number(m[2])) / 2;
+        if (q.options[q.correct] !== expected + " graus") fail("angulo-transferidor: correta " + q.options[q.correct] + " != " + expected);
+      }
     }
     if (type === "probabilidade-fracao") {
       const m = q.promptHTML.match(/(\d+) vermelha\(s\) e (\d+) azul\(is\)/);

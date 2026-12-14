@@ -106,14 +106,14 @@
       <span class="what">Regular quer dizer “tudo igual”: lados iguais e ângulos iguais. Um retângulo que não é quadrado é irregular.</span>
     </div>
     <figure class="visual">
-      <svg viewBox="0 0 460 170" width="460" height="170" role="img" aria-label="Tres triangulos classificados por lados e caixas aninhadas de paralelogramos quadrilateros mostrando que o quadrado esta dentro do retangulo dentro do paralelogramo">
-        <path d="M50 110 L90 45 L130 110 Z" fill="#dbeafe" stroke="#22304a" stroke-width="2"/>
-        <path d="M180 110 L220 45 L245 110 Z" fill="#ffe3ec" stroke="#22304a" stroke-width="2"/>
-        <path d="M290 110 L320 50 L365 95 Z" fill="#dcf2e3" stroke="#22304a" stroke-width="2"/>
-        <g font-size="13" fill="#47597a" text-anchor="middle">
-          <text x="90" y="132">equilátero (3 iguais)</text>
-          <text x="212" y="132">isósceles (2 iguais)</text>
-          <text x="322" y="132">escaleno (todos diferentes)</text>
+      <svg viewBox="0 0 460 170" width="460" height="170" role="img" aria-label="Três triângulos: equilátero com os três lados iguais, isósceles com dois lados iguais e escaleno com os três lados diferentes">
+        <path d="M45 120 L80 59 L115 120 Z" fill="#dbeafe" stroke="#22304a" stroke-width="2"/>
+        <path d="M180 120 L220 50 L260 120 Z" fill="#ffe3ec" stroke="#22304a" stroke-width="2"/>
+        <path d="M310 120 L340 55 L390 110 Z" fill="#dcf2e3" stroke="#22304a" stroke-width="2"/>
+        <g font-size="15" fill="#47597a" text-anchor="middle">
+          <text x="80" y="146">equilátero</text>
+          <text x="220" y="146">isósceles</text>
+          <text x="350" y="146">escaleno</text>
         </g>
       </svg>
       <figcaption>Triângulos pelos lados: equilátero (os três iguais), isósceles (dois iguais) e escaleno (os três diferentes).</figcaption>
@@ -122,6 +122,27 @@
       <li>Olho os <strong>lados</strong> do triângulo da esquerda: os três medem o mesmo → <strong>equilátero</strong>.<span class="why">Por quê: a classificação pelos lados só pergunta “quantos lados são iguais?”.</span></li>
       <li>No do meio, dois lados são iguais e um é diferente → <strong>isósceles</strong>.<span class="why">Conferência contando outra vez: exatamente dois lados iguais.</span></li>
       <li>No da direita, nenhum lado é igual ao outro → <strong>escaleno</strong>. Juntos: 3 iguais, 2 iguais, 0 iguais — três classes, sem sobreposição.<span class="why">Conferência: contar os lados iguais uma vez só por figura evita trocar as classes.</span></li>
+    </ol>
+    <figure class="visual">
+      <svg viewBox="0 0 460 190" width="460" height="190" role="img" aria-label="Formas aninhadas: paralelogramo contendo um retângulo contendo um quadrado, mostrando que o quadrado também é retângulo e paralelogramo">
+        <path d="M60 150 L100 50 L300 50 L260 150 Z" fill="none" stroke="#47597a" stroke-width="2.5"/>
+        <rect x="120" y="68" width="140" height="64" fill="none" stroke="#3aa655" stroke-width="2.5"/>
+        <rect x="160" y="82" width="52" height="52" fill="#fcd34d" stroke="#22304a" stroke-width="2"/>
+        <g font-size="14" fill="#22304a">
+          <text x="315" y="62">paralelogramos</text>
+          <text x="315" y="100">retângulos</text>
+          <text x="315" y="140">quadrados</text>
+        </g>
+        <g stroke="#47597a" stroke-width="1.5">
+          <line x1="262" y1="58" x2="308" y2="58"/><line x1="262" y1="96" x2="308" y2="96"/><line x1="214" y1="132" x2="308" y2="136"/>
+        </g>
+      </svg>
+      <figcaption>Uma forma dentro da outra: todo quadrado está dentro dos retângulos, que estão dentro dos paralelogramos — inclusão de classes, não gavetas separadas.</figcaption>
+    </figure>
+    <ol class="steps">
+      <li>Classifico o quadrado pelos lados e ângulos: 4 lados iguais e 4 ângulos retos.<span class="why">Por quê: classificar é comparar lados e ângulos com as definições de cada classe.</span></li>
+      <li>Como tem os 4 ângulos retos, ele também é <strong>retângulo</strong>; como tem lados opostos paralelos, também é <strong>paralelogramo</strong>.<span class="why">Acelerador “quadrado também é retângulo”: cumprir a definição da classe maior já basta.</span></li>
+      <li>Confiro a inclusão no desenho: o quadrado amarelo está dentro do retângulo verde, que está dentro do paralelogramo.<span class="why">Conferência: se há um contraexemplo (retângulo sem lados iguais), a inclusão é só num sentido.</span></li>
     </ol>
     <div class="boosters">
       <h3>Aceleradores — técnicas para resolver mais fácil</h3>
@@ -162,6 +183,12 @@
       <li>Amplio um triângulo de lados 3, 4 e 5 por 2: multiplico <strong>todos</strong> os lados → 6, 8 e 10.<span class="why">Por quê: semelhança exige o mesmo fator em volta de toda a figura.</span></li>
       <li>Confiro os ângulos: continuam os mesmos do original — a forma não deformou.<span class="why">Conferência: se um só lado fosse dobrado, os ângulos mudariam e a figura deixaria de ser semelhante.</span></li>
       <li>Confiro as razões: 6 está para 3 assim como 8 está para 4 e 10 está para 5 — o mesmo fator 2 em todos.<span class="why">Conferência numérica: fator igual em todos os lados é a assinatura da semelhança.</span></li>
+    </ol>
+    <h3>Exemplo passo a passo — desenhar a perpendicular com o esquadro</h3>
+    <ol class="steps">
+      <li>Encosto um lado do esquadro exatamente sobre a reta dada.<span class="why">Por quê: o esquadro só “conhece” o ângulo reto encostado na reta de referência.</span></li>
+      <li>Risco a nova reta pela outra face do esquadro, sem tirar o triângulo do lugar.<span class="why">A face perpendicular do esquadro já carrega os 90° — a reta nova nasce perpendicular.</span></li>
+      <li>Confiro o canto onde as duas se cruzam: o quadradinho do ângulo reto aparece — <span class="result">perpendicular confirmada</span>.<span class="why">Conferência: é o mesmo quadradinho da figura acima marcando o encontro.</span></li>
     </ol>
     <div class="trap">
       <h3>Pegadinha</h3>
@@ -213,7 +240,7 @@
       <details class="solution"><summary>Ver resolução passo a passo</summary>
         <ol>
           <li>Primeiro o <strong>(b)</strong>: encosto o esquadro na reta dada, com um lado colado nela.<span class="why">Por quê: o esquadro só “sabe” o ângulo reto se estiver apoiado na reta (algoritmo passo a passo).</span></li>
-          <li>Depois o <strong>(c)</strong>: risco a nova reta pela outra face do esquadro — ela nasce perpendicular. Por fim o <strong>(a)</strong> descreve o resultado cruzado. Ordem: <span class="result">b → c → a</span>.</li>
+          <li>Depois o <strong>(c)</strong>: risco a nova reta pela outra face do esquadro — ela nasce perpendicular. Por fim o <strong>(a)</strong> descreve o resultado cruzado. Ordem: <span class="result">b → c → a</span>.<span class="why">Por quê: a outra face do esquadro já carrega o ângulo reto — a reta nova nasce perpendicular.</span></li>
         </ol>
       </details>
     </div>

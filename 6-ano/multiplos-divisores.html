@@ -31,7 +31,7 @@
     <div class="topic-head"><span class="chip">6º ano</span><span class="chip">Números</span><span class="chip bncc">BNCC EF06MA04</span></div>
     <h2>1. Fluxograma: decidir “é par?” passo a passo</h2>
     <div class="formula">Algoritmo é uma receita de perguntas com sim e não — cada resposta manda para a próxima caixa.
-      <span class="what">Fluxograma desenha a receita: retângulo pergunta, losango decide, seta leva ao veredito.</span>
+      <span class="what">Fluxograma desenha a receita: o losango faz a pergunta e decide (sim ou não), as setas levam a cada caixa, e os retângulos guardam o começo e o veredito.</span>
     </div>
     <figure class="visual">
       <svg viewBox="0 0 460 260" width="460" height="260" role="img" aria-label="Fluxograma para decidir se um número é par: começa, olha o último algarismo, se for par responde sim, se for ímpar responde não">
@@ -45,7 +45,6 @@
         <text x="108" y="104" font-size="14" fill="#146c3e">sim</text>
         <path d="M310 112 L376 112 L376 176" fill="none" stroke="#47597a" stroke-width="2.5"/>
         <text x="322" y="104" font-size="14" fill="#96281b">não</text>
-        <line x1="230" y1="148" x2="230" y2="160" stroke="#47597a" stroke-width="0"/>
         <rect x="24" y="176" width="120" height="38" rx="8" fill="#dcf2e3" stroke="#22304a" stroke-width="2"/>
         <text x="84" y="200" font-size="15" font-weight="bold" fill="#22304a" text-anchor="middle">é PAR</text>
         <rect x="316" y="176" width="120" height="38" rx="8" fill="#fde3e0" stroke="#22304a" stroke-width="2"/>
@@ -73,16 +72,18 @@
       <span class="what">Divisor é número que divide sem sobrar resto. O 1 não é primo nem composto — ele só tem um divisor.</span>
     </div>
     <figure class="visual">
-      <svg viewBox="0 0 460 180" width="460" height="180" role="img" aria-label="Tabela de criterios de divisibilidade por dois tres quatro cinco seis nove e dez com as regras de cada um">
-        <g font-size="15" fill="#22304a">
-          <rect x="20" y="30" width="200" height="34" fill="#dbeafe" stroke="#22304a" stroke-width="2"/><text x="35" y="53">por 2: termina em par</text>
-          <rect x="240" y="30" width="200" height="34" fill="#dcf2e3" stroke="#22304a" stroke-width="2"/><text x="255" y="53">por 3: soma é múltiplo de 3</text>
-          <rect x="20" y="74" width="200" height="34" fill="#fef3c7" stroke="#22304a" stroke-width="2"/><text x="35" y="97">por 4: últimos dois…</text>
-          <rect x="240" y="74" width="200" height="34" fill="#ffe3ec" stroke="#22304a" stroke-width="2"/><text x="255" y="97">por 5: termina em 0 ou 5</text>
-          <rect x="20" y="118" width="200" height="34" fill="#e9d5ff" stroke="#22304a" stroke-width="2"/><text x="35" y="141">por 6: por 2 E por 3</text>
-          <rect x="240" y="118" width="200" height="34" fill="#ffedd5" stroke="#22304a" stroke-width="2"/><text x="255" y="141">por 9: soma é múltiplo de 9</text>
+      <svg viewBox="0 0 460 210" width="460" height="210" role="img" aria-label="Tabela de critérios de divisibilidade por dois, três, quatro, cinco, seis, oito, nove e dez com a regra de cada um">
+        <g font-size="14" fill="#22304a">
+          <rect x="20" y="22" width="200" height="34" fill="#dbeafe" stroke="#22304a" stroke-width="2"/><text x="35" y="45">por 2: termina em par</text>
+          <rect x="240" y="22" width="200" height="34" fill="#dcf2e3" stroke="#22304a" stroke-width="2"/><text x="255" y="45">por 3: soma é múltiplo de 3</text>
+          <rect x="20" y="66" width="200" height="34" fill="#fef3c7" stroke="#22304a" stroke-width="2"/><text x="35" y="89">por 4: últimos 2 algarismos</text>
+          <rect x="240" y="66" width="200" height="34" fill="#ffe3ec" stroke="#22304a" stroke-width="2"/><text x="255" y="89">por 5: termina em 0 ou 5</text>
+          <rect x="20" y="110" width="200" height="34" fill="#e9d5ff" stroke="#22304a" stroke-width="2"/><text x="35" y="133">por 6: por 2 E por 3</text>
+          <rect x="240" y="110" width="200" height="34" fill="#ffedd5" stroke="#22304a" stroke-width="2"/><text x="255" y="133">por 9: soma é múltiplo de 9</text>
+          <rect x="20" y="154" width="200" height="34" fill="#d1fae5" stroke="#22304a" stroke-width="2"/><text x="35" y="177">por 8: últimos 3 algarismos</text>
+          <rect x="240" y="154" width="200" height="34" fill="#fee2e2" stroke="#22304a" stroke-width="2"/><text x="255" y="177">por 10: termina em 0</text>
         </g>
-        <text x="230" y="172" font-size="13" fill="#47597a" text-anchor="middle">por 10: termina em 0 · por 100: termina em 00 · por 1.000: termina em 000</text>
+        <text x="230" y="204" font-size="13" fill="#47597a" text-anchor="middle">por 100: termina em 00 · por 1.000: termina em 000</text>
       </svg>
       <figcaption>Cada critério é um atalho visual: olhar o fim do número ou somar os algarismos, sem fazer divisão.</figcaption>
     </figure>
@@ -144,7 +145,7 @@
     <div class="quiz" data-right-msg="Soma dos algarismos: 7 + 2 = 9, múltiplo de 9 — então 72 divide por 9." data-wrong-msg="Use o critério do 9: some os algarismos do número e veja se a soma é múltiplo de 9.">
       <p><strong>Qual destes números é divisível por 9?</strong></p>
       <div class="opts">
-        <button type="button" class="opt">54</button>
+        <button type="button" class="opt">56</button>
         <button type="button" class="opt">73</button>
         <button type="button" class="opt" data-correct>72</button>
         <button type="button" class="opt">85</button>
@@ -171,8 +172,8 @@
       <p><strong>Exercício 2 (mecânica)</strong> — 144 é divisível por 8? Use o critério.</p>
       <details class="solution"><summary>Ver resolução passo a passo</summary>
         <ol>
-          <li>Pelo critério do 8 não cobrado aqui, vou ao teste curto do 4 (irmão mais velho): últimos dois algarismos 44, e 44 ÷ 4 = 11 exato — logo 144 divide por 4.<span class="why">O critério do 4 olha só os dois últimos algarismos, como o do 8 olha três.</span></li>
-          <li>E 144 ÷ 8 = <span class="result">18</span> exato — <strong>é divisível por 8</strong> (confere: 8 × 18 = 144).<span class="why">Conferência pela multiplicação inversa: se o produto devolve 144, a divisão estava certa.</span></li>
+          <li>Pelo critério do 8: olho os <strong>três últimos algarismos</strong> — no 144, são o próprio 144. E 144 ÷ 8 = 18 exato.<span class="why">Por quê: o critério do 8 testa só a cauda do número, como o do 4 testa dois algarismos.</span></li>
+          <li>Logo 144 é divisível por 8: 144 ÷ 8 = <span class="result">18</span>.<span class="why">Conferência pela multiplicação inversa: 8 × 18 = 144 — o produto devolve o número.</span></li>
         </ol>
       </details>
     </div>
