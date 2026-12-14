@@ -132,6 +132,12 @@ sup, sub { font-size: .68em; }
 }
 .boosters h3, .trap h3 { margin-bottom: .3em; }
 
+.stepfigs { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin: 14px 0; }
+.stepfig { background: #fffdf4; border: 2px solid var(--line); border-radius: 12px; padding: 12px; text-align: center; }
+.stepfig h3 { margin-top: 0; }
+.stepfig svg { max-width: 100%; height: auto; }
+.stepfig figcaption { color: var(--ink-soft); font-size: .93rem; margin-top: 6px; }
+
 /* Quiz e pratica rapida */
 .quiz { background: #eef3fb; border: 2px solid var(--numeros); border-radius: 12px; padding: 14px 18px; margin: 16px 0; }
 .quiz .opts { display: flex; flex-wrap: wrap; gap: 10px; margin: 10px 0; }

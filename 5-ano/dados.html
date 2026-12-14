@@ -34,30 +34,54 @@
       combinações = escolhas do 1º grupo × escolhas do 2º grupo
       <span class="what">Princípio multiplicativo: cada elemento do primeiro grupo combina com todos os elementos do segundo.</span>
     </div>
-    <figure class="visual">
-      <svg viewBox="0 0 460 210" width="460" height="210" role="img" aria-label="Árvore de possibilidades com duas camisetas ligadas a duas bermudas formando quatro pares">
-        <g font-size="16" fill="#22304a">
-          <circle cx="40" cy="55" r="20" fill="#f28bb1"/><text x="40" y="61" text-anchor="middle">A</text>
-          <circle cx="40" cy="155" r="20" fill="#7dd3fc"/><text x="40" y="161" text-anchor="middle">B</text>
-          <circle cx="200" cy="35" r="20" fill="#fef3c7"/><text x="200" y="41" text-anchor="middle">1</text>
-          <circle cx="200" cy="85" r="20" fill="#fef3c7"/><text x="200" y="91" text-anchor="middle">2</text>
-          <circle cx="200" cy="130" r="20" fill="#dcf2e3"/><text x="200" y="136" text-anchor="middle">1</text>
-          <circle cx="200" cy="180" r="20" fill="#dcf2e3"/><text x="200" y="186" text-anchor="middle">2</text>
-        </g>
-        <g stroke="#47597a" stroke-width="2">
-          <line x1="60" y1="55" x2="180" y2="35"/><line x1="60" y1="55" x2="180" y2="85"/>
-          <line x1="60" y1="155" x2="180" y2="130"/><line x1="60" y1="155" x2="180" y2="180"/>
-        </g>
-        <text x="240" y="41" font-size="15" fill="#22304a">A com 1</text>
-        <text x="240" y="91" font-size="15" fill="#22304a">A com 2</text>
-        <text x="240" y="136" font-size="15" fill="#22304a">B com 1</text>
-        <text x="240" y="186" font-size="15" fill="#22304a">B com 2</text>
-        <text x="20" y="205" font-size="14" fill="#47597a">camisetas A e B × bermudas 1 e 2 → 4 pares no total</text>
-      </svg>
-      <figcaption>Cada camiseta abre dois galhos. Contando as pontas dos galhos: 4 combinações — o mesmo que 2 × 2.</figcaption>
-    </figure>
+    <div class="visual stepfigs">
+      <figure class="stepfig">
+        <h3>Primeiro: as camisetas</h3>
+        <svg viewBox="0 0 300 190" width="300" height="190" role="img" aria-label="Duas camisetas: uma azul e uma rosa">
+          <circle cx="90" cy="52" r="27" fill="#7dd3fc" stroke="#22304a" stroke-width="2"/><text x="90" y="58" font-size="14" fill="#22304a" text-anchor="middle">azul</text>
+          <circle cx="90" cy="132" r="27" fill="#f28bb1" stroke="#22304a" stroke-width="2"/><text x="90" y="138" font-size="14" fill="#22304a" text-anchor="middle">rosa</text>
+          <text x="135" y="97" font-size="15" fill="#47597a">2 camisetas</text>
+        </svg>
+        <figcaption>Só as camisetas, ainda sem combinar com nada.</figcaption>
+      </figure>
+      <figure class="stepfig">
+        <h3>Depois: abre os galhos</h3>
+        <svg viewBox="0 0 300 190" width="300" height="190" role="img" aria-label="A camiseta azul abrindo dois galhos, um para a bermuda jeans e outro para a bermuda branca">
+          <circle cx="45" cy="95" r="24" fill="#7dd3fc" stroke="#22304a" stroke-width="2"/><text x="45" y="100" font-size="13" fill="#22304a" text-anchor="middle">azul</text>
+          <line x1="69" y1="88" x2="168" y2="45" stroke="#47597a" stroke-width="2"/>
+          <line x1="69" y1="102" x2="168" y2="145" stroke="#47597a" stroke-width="2"/>
+          <circle cx="192" cy="40" r="24" fill="#bfdbfe" stroke="#22304a" stroke-width="2"/><text x="192" y="45" font-size="13" fill="#22304a" text-anchor="middle">jeans</text>
+          <circle cx="192" cy="150" r="24" fill="#f3f4f6" stroke="#22304a" stroke-width="2"/><text x="192" y="155" font-size="13" fill="#22304a" text-anchor="middle">branca</text>
+          <text x="228" y="45" font-size="13" fill="#22304a">azul + jeans</text>
+          <text x="228" y="155" font-size="13" fill="#22304a">azul + branca</text>
+        </svg>
+        <figcaption>A azul combina com as duas bermudas. Faça o mesmo com a rosa.</figcaption>
+      </figure>
+      <figure class="stepfig">
+        <h3>Por fim: conto os pares</h3>
+        <svg viewBox="0 0 300 210" width="300" height="210" role="img" aria-label="Árvore completa: camiseta azul e rosa ligadas às bermudas jeans e branca, formando quatro pares escritos por extenso">
+          <circle cx="42" cy="52" r="21" fill="#7dd3fc" stroke="#22304a" stroke-width="2"/><text x="42" y="57" font-size="12" fill="#22304a" text-anchor="middle">azul</text>
+          <circle cx="42" cy="158" r="21" fill="#f28bb1" stroke="#22304a" stroke-width="2"/><text x="42" y="163" font-size="12" fill="#22304a" text-anchor="middle">rosa</text>
+          <circle cx="150" cy="28" r="19" fill="#bfdbfe" stroke="#22304a" stroke-width="2"/><text x="150" y="32" font-size="11" fill="#22304a" text-anchor="middle">jeans</text>
+          <circle cx="150" cy="82" r="19" fill="#f3f4f6" stroke="#22304a" stroke-width="2"/><text x="150" y="86" font-size="11" fill="#22304a" text-anchor="middle">branca</text>
+          <circle cx="150" cy="128" r="19" fill="#bfdbfe" stroke="#22304a" stroke-width="2"/><text x="150" y="132" font-size="11" fill="#22304a" text-anchor="middle">jeans</text>
+          <circle cx="150" cy="182" r="19" fill="#f3f4f6" stroke="#22304a" stroke-width="2"/><text x="150" y="186" font-size="11" fill="#22304a" text-anchor="middle">branca</text>
+          <g stroke="#47597a" stroke-width="2">
+            <line x1="63" y1="48" x2="131" y2="30"/><line x1="63" y1="56" x2="131" y2="80"/>
+            <line x1="63" y1="154" x2="131" y2="126"/><line x1="63" y1="162" x2="131" y2="180"/>
+          </g>
+          <g font-size="12" fill="#22304a">
+            <text x="178" y="32">azul + jeans</text>
+            <text x="178" y="86">azul + branca</text>
+            <text x="178" y="132">rosa + jeans</text>
+            <text x="178" y="186">rosa + branca</text>
+          </g>
+        </svg>
+        <figcaption>Quatro pontas, quatro pares — escritos sem abreviar nada.</figcaption>
+      </figure>
+    </div>
     <ol class="steps">
-      <li>Desenho a árvore: de cada camiseta (A e B) saem galhos para as <strong>2 bermudas</strong>.<span class="why">Por quê: a árvore garante que nenhum par seja esquecido nem repetido.</span></li>
+      <li>Desenho a árvore nos três quadros acima: primeiro só as camisetas; depois cada uma abre galhos para as <strong>2 bermudas</strong> (jeans e branca).<span class="why">Por quê: a árvore garante que nenhum par seja esquecido nem repetido.</span></li>
       <li>Conto as pontas dos galhos na árvore: <strong>4 pontas</strong>, cada uma um par completo.<span class="why">Por quê: cada ponta é uma combinação distinta — nenhuma repetida, nenhuma esquecida.</span></li>
       <li>Confirmo pela multiplicação (acelerador “desenhe antes de multiplicar”): 2 × 2 = <span class="result">4 combinações</span>.<span class="why">Conferência: desenho e conta contam a mesma história por dois caminhos.</span></li>
     </ol>
